@@ -235,7 +235,7 @@ audio.moi{margin-top:14px;width:100%;max-width:340px}
 </div></div>
 <div class="wrap" id="app"></div>
 
-<script src="donnees.js?v=6ae525de7f"></script>
+<script src="donnees.js?v=64c7026c6a"></script>
 <script>
 "use strict";
 // ============================================================
@@ -439,7 +439,9 @@ document.addEventListener("click", e => { const b = e.target.closest("[data-go]"
 const phrasesDe = c => (c.groupes || []).filter(g => g.pratique !== false).flatMap(g => g.items);
 const exemplesDe = c => (c.notions || []).flatMap(n => n.exemples || []);
 const trousDe = c => (c.exercices || []).flatMap(e => e.items.filter(it => it.opts));
-const modesDe = c => MODES.filter(m => (m.id !== "dialogue" || c.dialogue) && (m.id !== "completer" || trousDe(c).length));
+// Un cours a un dialogue (« dialogue ») ou plusieurs (« dialogues »)
+const dialoguesDe = c => c.dialogues || (c.dialogue ? [c.dialogue] : []);
+const modesDe = c => MODES.filter(m => (m.id !== "dialogue" || dialoguesDe(c).length) && (m.id !== "completer" || trousDe(c).length));
 const ligneItem = (it, extra = "") => `<div class="item ${extra}">${boutons(it)}<div class="fr">${it._qui ? `<span class="who">${h(it._qui)}</span>` : ""}${it.forme ? `<span class="forme">${T(it.forme)}</span>` : ""}${T(it.fr)}</div><div class="tz"><div class="zh">${h(it.zh)}</div><div class="py">${h(it.py)}</div></div></div>`;
 const bi = d => `<span class="zh">${h(d.zh)}</span><span class="sub"> ${T(d.fr)}</span>`;
 
@@ -467,13 +469,14 @@ function vueCours(c) {
 
   (c.groupes || []).forEach(g => { o += `<h2><span class="zh">${h(g.titre.zh)}</span><span class="sub">${T(g.titre.fr)}</span></h2><div class="list ${g.colonnes === 2 ? "vocab" : ""}">${g.items.map(it => ligneItem(it)).join("")}</div>`; });
 
-  if (c.dialogue) {
-    const d = c.dialogue;
-    o += `<h2><span class="zh">对话：${h(d.titre.zh)}</span><span class="sub">Dialogue — ${T(d.titre.fr)}</span></h2>
+  const dlgs = dialoguesDe(c);
+  dlgs.forEach((d, k) => {
+    const num = dlgs.length > 1 ? ` ${k + 1}` : "";
+    o += `<h2><span class="zh">对话${num}：${h(d.titre.zh)}</span><span class="sub">Dialogue${num} — ${T(d.titre.fr)}</span></h2>
       ${photoDlg(d)}
       <div class="list">${d.lignes.map(it => ligneItem(Object.assign({}, it, { _qui: d.roles[it.qui].nom }), it.qui === d.eleve ? "eleve" : "")).join("")}</div>
-      <div class="row" style="justify-content:flex-start"><button class="btn pri" data-go="${c.id}/dialogue">${ICON.chat}<span class="zh">角色扮演</span><small>Jouer le dialogue</small></button></div>`;
-  }
+      <div class="row" style="justify-content:flex-start"><button class="btn pri" data-dlg="${k}">${ICON.chat}<span class="zh">角色扮演</span><small>Jouer le dialogue</small></button></div>`;
+  });
 
   if (c.exercices) {
     o += `<h2><span class="zh">练习</span><span class="sub">Exercices</span></h2>`;
@@ -504,14 +507,18 @@ function demarre(c, mode) {
   window.scrollTo(0, 0);
   const m = MODES.find(x => x.id === mode);
   S = { c, m, i: 0, ok: 0, etat: null };
-  if (mode === "dialogue") return c.dialogue ? dlgChoix() : (location.hash = c.id);
+  if (mode === "dialogue") {
+    if (!dialoguesDe(c).length) { location.hash = c.id; return; }
+    const k = dlgDemande; dlgDemande = null;
+    return (k != null || dialoguesDe(c).length === 1) ? dlgChoix(k || 0) : dlgListe();
+  }
   const ph = phrasesDe(c), exs = exemplesDe(c);
   const tousGroupes = (c.groupes || []).flatMap(g => g.items);
   if (mode === "repeter") S.items = ph;
   if (mode === "ecouter") S.items = melange(tousGroupes.concat(exs, c.vocab || [])).slice(0, 12);
   if (mode === "ordre") {
     const vus = new Set();
-    const tout = ph.concat(exs, c.dialogue ? c.dialogue.lignes : []).filter(it => { const k = it.fr; if (vus.has(k)) return false; vus.add(k); return tuiles(it).length >= 3; });
+    const tout = ph.concat(exs, dialoguesDe(c).flatMap(d => d.lignes)).filter(it => { const k = it.fr; if (vus.has(k)) return false; vus.add(k); return tuiles(it).length >= 3; });
     S.items = melange(tout).slice(0, 10);
   }
   if (mode === "parler") S.items = melange(ph.concat(exs)).slice(0, 12);
@@ -737,8 +744,29 @@ function photoDlg(d) {
   return `<figure class="photo"><img src="${h(d.image)}" alt="${h(d.legende ? d.legende.fr : d.titre.fr)}" loading="lazy">
     ${d.legende ? `<figcaption><span class="zh">${h(d.legende.zh)}</span><br><span class="sub">${T(d.legende.fr)}</span></figcaption>` : ""}</figure>`;
 }
-function dlgChoix() {
-  const d = S.c.dialogue, autre = Object.keys(d.roles).find(k => k !== d.eleve);
+// Bouton « Jouer le dialogue » d'un dialogue précis sur la page du cours
+let dlgDemande = null;
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-dlg]");
+  if (!b) return;
+  const cid = location.hash.replace(/^#\/?/, "").split("/")[0];
+  dlgDemande = +b.dataset.dlg;
+  if (location.hash === "#" + cid + "/dialogue") route(); else location.hash = cid + "/dialogue";
+});
+// Plusieurs dialogues : on choisit d'abord lequel
+function dlgListe() {
+  const c = S.c;
+  app.innerHTML = `<div class="ex">
+    <button class="back" data-go="${c.id}">${ICON.arrowLeft}<span class="zh">第 ${c.numero} 课</span> · ${T(c.titre.fr)}</button>
+    <div class="stage">
+      <div class="big-zh prompt">选一段对话</div><div class="sub">Choisis un dialogue</div>
+      <div class="opts">${dialoguesDe(c).map((d, k) => `<button class="opt" data-k="${k}"><b>${k + 1}.</b> ${h(d.titre.zh)}<br><span class="sub">${T(d.titre.fr)} · ${Object.values(d.roles).map(r => h(r.nom)).join(", ")}</span></button>`).join("")}</div>
+    </div></div>`;
+  app.querySelectorAll("[data-k]").forEach(b => b.onclick = () => dlgChoix(+b.dataset.k));
+}
+function dlgChoix(k) {
+  const d = dialoguesDe(S.c)[k]; S.d = d;
+  const autres = Object.keys(d.roles).filter(r => r !== d.eleve);
   app.innerHTML = `<div class="ex">
     <button class="back" data-go="${S.c.id}">${ICON.arrowLeft}<span class="zh">第 ${S.c.numero} 课</span> · ${T(S.c.titre.fr)}</button>
     <div class="stage">
@@ -748,14 +776,14 @@ function dlgChoix() {
       <div class="roles">
         <button class="btn" data-role="">${ICON.ear}<span class="zh">先听一遍</span><small>Tout écouter</small></button>
         <button class="btn pri" data-role="${d.eleve}">${ICON.mic}<span class="zh">我演 ${h(d.roles[d.eleve].nom)}</span><small>Je joue ${h(d.roles[d.eleve].nom)}</small></button>
-        <button class="btn" data-role="${autre}">${ICON.mic}<span class="zh">我演 ${h(d.roles[autre].nom)}</span><small>Je joue ${h(d.roles[autre].nom)}</small></button>
+        ${autres.map(r => `<button class="btn" data-role="${r}">${ICON.mic}<span class="zh">我演 ${h(d.roles[r].nom)}</span><small>Je joue ${h(d.roles[r].nom)}</small></button>`).join("")}
       </div>
       <div class="sub"><span class="zh">轮到你的时候：看中文提示，大声说法语，再听示范。</span></div>
     </div></div>`;
   app.querySelectorAll("[data-role]").forEach(b => b.onclick = () => dlgJoue(b.dataset.role));
 }
 async function dlgJoue(role) {
-  const c = S.c, d = c.dialogue, L = d.lignes, session = S;
+  const c = S.c, d = S.d, L = d.lignes, session = S;
   let i = 0; const montre = {};   // lignes de l'élève dont le français est révélé
   const vivant = () => S === session;
   const dessine = tour => {
@@ -802,7 +830,7 @@ async function dlgJoue(role) {
   app.querySelector(".ex").insertAdjacentHTML("beforeend", `<div class="tour"><span class="zh"><b>对话完成！</b></span> <span class="sub">Dialogue terminé.</span>
     <div class="row"><button class="btn" id="d-re">${ICON.repeat}<span class="zh">再来一次</span><small>Recommencer</small></button>
     <button class="btn pri" data-go="${c.id}"><span class="zh">返回课程</span><small>Retour au cours</small></button></div></div>`);
-  $("d-re").onclick = () => demarre(c, "dialogue");
+  $("d-re").onclick = () => dlgChoix(dialoguesDe(c).indexOf(d));
 }
 
 // ============================================================
@@ -810,7 +838,7 @@ async function dlgJoue(role) {
 // ============================================================
 // Mise à jour automatique : certains navigateurs (dont celui de WeChat) gardent une vieille copie de la page.
 // version.txt est réécrit à chaque publication ; s'il diffère, on recharge une fois avec une adresse neuve.
-const VERSION_APPLI = "6ae525de7f";
+const VERSION_APPLI = "64c7026c6a";
 (function () {
   if (location.protocol === "file:") return;
   fetch("version.txt?t=" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.text() : "").then(v => {

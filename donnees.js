@@ -2915,5 +2915,2613 @@ window.COURS = [
     "zh": "下节课之前：不看文字，把对话说出来。"
    }
   ]
+ },
+ {
+  "id": "c03",
+  "numero": 3,
+  "titre": {
+   "fr": "Sortir et aller au restaurant",
+   "zh": "出去玩，去餐厅"
+  },
+  "resume": {
+   "fr": "Prendre des nouvelles, inviter, parler de ses goûts et commander au restaurant — avec aller, faire et les verbes en -er.",
+   "zh": "问候朋友、邀请别人、谈自己的喜好、在餐厅点菜。学习 aller、faire 和第一组动词。"
+  },
+  "objectifs": [
+   {
+    "fr": "Prendre des nouvelles et répondre : Comment tu vas ? Ça va bien !",
+    "zh": "会问候别人，也会回答：Comment tu vas ? Ça va bien !"
+   },
+   {
+    "fr": "Inviter quelqu'un, accepter ou refuser une sortie.",
+    "zh": "会邀请别人出去玩，会接受或拒绝邀请。"
+   },
+   {
+    "fr": "Conjuguer aller et faire au présent, à toutes les personnes.",
+    "zh": "会说 aller（去）和 faire（做）现在时的全部人称变位。"
+   },
+   {
+    "fr": "Conjuguer les verbes en -er : aimer, adorer, manger, réserver…",
+    "zh": "会说第一组动词（-er）的变位：aimer、adorer、manger、réserver……"
+   },
+   {
+    "fr": "Parler de ses goûts : j'aime, j'adore, je préfère, je déteste.",
+    "zh": "会谈自己的喜好：j'aime、j'adore、je préfère、je déteste。"
+   },
+   {
+    "fr": "Utiliser du, de la, de l' pour boire et manger.",
+    "zh": "会用 du、de la、de l' 说“喝一些、吃一些”。"
+   },
+   {
+    "fr": "Réserver, commander et payer au restaurant.",
+    "zh": "会在餐厅订位、点菜和结账。"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "sortir",
+    "zh": "出去（玩）",
+    "py": "chūqù (wán)",
+    "a": "audio/7a37a874ad9548.mp3",
+    "l": "audio/fb4aeee691842d.mp3"
+   },
+   {
+    "fr": "inviter",
+    "zh": "邀请",
+    "py": "yāoqǐng",
+    "a": "audio/d6e5dd0af4aa03.mp3",
+    "l": "audio/b8089f8ae6a5a6.mp3"
+   },
+   {
+    "fr": "une sortie",
+    "zh": "外出活动",
+    "py": "wàichū huódòng",
+    "a": "audio/a5f0d934211fd6.mp3",
+    "l": "audio/a3490897a83cf8.mp3"
+   },
+   {
+    "fr": "la fête",
+    "zh": "聚会；节日",
+    "py": "jùhuì; jiérì",
+    "a": "audio/b5e299a369fc50.mp3",
+    "l": "audio/a8ffde4a63dccb.mp3"
+   },
+   {
+    "fr": "une soirée",
+    "zh": "晚会；晚上",
+    "py": "wǎnhuì; wǎnshang",
+    "a": "audio/04357da17f86dd.mp3",
+    "l": "audio/05436218233b32.mp3"
+   },
+   {
+    "fr": "un anniversaire",
+    "zh": "生日",
+    "py": "shēngrì",
+    "a": "audio/e3f7b6c98795c3.mp3",
+    "l": "audio/48c8c0d221bdc8.mp3"
+   },
+   {
+    "fr": "le cinéma",
+    "zh": "电影院",
+    "py": "diànyǐngyuàn",
+    "a": "audio/58fd64f1a4a35b.mp3",
+    "l": "audio/a1b4514045538d.mp3"
+   },
+   {
+    "fr": "un concert",
+    "zh": "音乐会",
+    "py": "yīnyuèhuì",
+    "a": "audio/2f6b3071565d0d.mp3",
+    "l": "audio/1f46c883dc728c.mp3"
+   },
+   {
+    "fr": "un bar",
+    "zh": "酒吧",
+    "py": "jiǔbā",
+    "a": "audio/39de07ecd275ce.mp3",
+    "l": "audio/46237bfcc335a9.mp3"
+   },
+   {
+    "fr": "danser",
+    "zh": "跳舞",
+    "py": "tiàowǔ",
+    "a": "audio/07d7aa8a44cfd2.mp3",
+    "l": "audio/3b3ad8560e7088.mp3"
+   },
+   {
+    "fr": "libre",
+    "zh": "有空的",
+    "py": "yǒu kòng de",
+    "a": "audio/dfc9ba6993cd0d.mp3",
+    "l": "audio/b47ff132ad9d1e.mp3"
+   },
+   {
+    "fr": "occupé / occupée",
+    "dire": "occupé, occupée",
+    "zh": "忙的（男 / 女）",
+    "py": "máng de",
+    "a": "audio/50f4c9f3aaf5a0.mp3",
+    "l": "audio/763113bf5c4a6d.mp3"
+   },
+   {
+    "fr": "ce soir",
+    "zh": "今天晚上",
+    "py": "jīntiān wǎnshang",
+    "a": "audio/6e356ff002997c.mp3",
+    "l": "audio/e99cd531a58892.mp3"
+   },
+   {
+    "fr": "demain",
+    "zh": "明天",
+    "py": "míngtiān",
+    "a": "audio/8754eab0992cf8.mp3",
+    "l": "audio/c4c42655855bd4.mp3"
+   },
+   {
+    "fr": "le week-end",
+    "zh": "周末",
+    "py": "zhōumò",
+    "a": "audio/a61ff7604bd2bc.mp3",
+    "l": "audio/2f2a1ea41219c2.mp3"
+   },
+   {
+    "fr": "le restaurant",
+    "zh": "餐厅",
+    "py": "cāntīng",
+    "a": "audio/d7f51846964496.mp3",
+    "l": "audio/7b4c56f1a08c85.mp3"
+   },
+   {
+    "fr": "un bouchon lyonnais",
+    "zh": "里昂传统小餐馆",
+    "py": "Lǐ'áng chuántǒng xiǎo cānguǎn",
+    "a": "audio/87de252ef9f504.mp3",
+    "l": "audio/d8fc94eca6b20a.mp3"
+   },
+   {
+    "fr": "réserver une table",
+    "zh": "订位",
+    "py": "dìng wèi",
+    "a": "audio/348e2bffa43596.mp3",
+    "l": "audio/999c514a683b0c.mp3"
+   },
+   {
+    "fr": "la carte",
+    "zh": "菜单",
+    "py": "càidān",
+    "a": "audio/e6875b2cbe8bae.mp3",
+    "l": "audio/2e7ed5d77748fd.mp3"
+   },
+   {
+    "fr": "le plat du jour",
+    "zh": "今日特色菜",
+    "py": "jīnrì tèsè cài",
+    "a": "audio/88f753ad492503.mp3",
+    "l": "audio/5ac482889139d5.mp3"
+   },
+   {
+    "fr": "l'entrée",
+    "zh": "前菜",
+    "py": "qiáncài",
+    "a": "audio/47dafab9863c31.mp3",
+    "l": "audio/c740b4d9aaafaa.mp3"
+   },
+   {
+    "fr": "le plat",
+    "zh": "主菜",
+    "py": "zhǔcài",
+    "a": "audio/52b0f2f35eba9b.mp3",
+    "l": "audio/4aaa2963d11c65.mp3"
+   },
+   {
+    "fr": "le dessert",
+    "zh": "甜点",
+    "py": "tiándiǎn",
+    "a": "audio/b3d6ac386f1727.mp3",
+    "l": "audio/b54b03821db5f2.mp3"
+   },
+   {
+    "fr": "le serveur / la serveuse",
+    "dire": "le serveur, la serveuse",
+    "zh": "服务员（男 / 女）",
+    "py": "fúwùyuán",
+    "a": "audio/ca7e59285938c7.mp3",
+    "l": "audio/1e98d7907e5859.mp3"
+   },
+   {
+    "fr": "commander",
+    "zh": "点菜；订购",
+    "py": "diǎncài; dìnggòu",
+    "a": "audio/ac545218f9d3be.mp3",
+    "l": "audio/460f98b972c489.mp3"
+   },
+   {
+    "fr": "l'addition",
+    "zh": "账单",
+    "py": "zhàngdān",
+    "a": "audio/40f41cf355ab96.mp3",
+    "l": "audio/14b6b23b5a5a24.mp3"
+   },
+   {
+    "fr": "payer par carte",
+    "zh": "刷卡付款",
+    "py": "shuākǎ fùkuǎn",
+    "a": "audio/3520ebf24eeb39.mp3",
+    "l": "audio/7af1117827e65d.mp3"
+   },
+   {
+    "fr": "délicieux / délicieuse",
+    "dire": "délicieux, délicieuse",
+    "zh": "好吃的；美味的",
+    "py": "hǎochī de; měiwèi de",
+    "a": "audio/d8b261be7f324a.mp3",
+    "l": "audio/d9e9fb5f8baf71.mp3"
+   },
+   {
+    "fr": "préféré / préférée",
+    "dire": "préféré, préférée",
+    "zh": "最喜欢的（阳性 / 阴性）",
+    "py": "zuì xǐhuan de",
+    "a": "audio/d88a2432bbc229.mp3",
+    "l": "audio/b96864fd5f2baf.mp3"
+   },
+   {
+    "fr": "le meilleur / la meilleure",
+    "dire": "le meilleur, la meilleure",
+    "zh": "最好的（阳性 / 阴性）",
+    "py": "zuì hǎo de",
+    "a": "audio/4bacc7b47e0cd9.mp3",
+    "l": "audio/cde7491f2e92ed.mp3"
+   }
+  ],
+  "notions": [
+   {
+    "titre": {
+     "fr": "Le verbe aller au présent",
+     "zh": "动词 aller（去）的现在时"
+    },
+    "texte": {
+     "fr": "Aller sert à dire où l'on va, et aussi à prendre des nouvelles (Comment tu vas ?). C'est un verbe irrégulier : à apprendre par cœur.",
+     "zh": "aller 用来说“去哪里”，也用来问候（Comment tu vas ? 你好吗？）。它是不规则动词，要整体背下来。"
+    },
+    "exemples": [
+     {
+      "forme": "je vais",
+      "fr": "Je vais au cinéma.",
+      "zh": "我去电影院。",
+      "py": "wǒ qù diànyǐngyuàn",
+      "a": "audio/11f50efdd517d0.mp3",
+      "l": "audio/b14cb12b4424b2.mp3"
+     },
+     {
+      "forme": "tu vas",
+      "fr": "Comment tu vas ?",
+      "zh": "你好吗？",
+      "py": "nǐ hǎo ma",
+      "a": "audio/0e085017803f7b.mp3",
+      "l": "audio/a43eed728da9c0.mp3"
+     },
+     {
+      "forme": "il va",
+      "fr": "Il va au restaurant.",
+      "zh": "他去餐厅。",
+      "py": "tā qù cāntīng",
+      "a": "audio/7278cea5c0fe4c.mp3",
+      "l": "audio/803aff73f2d146.mp3"
+     },
+     {
+      "forme": "elle va",
+      "fr": "Elle va à la fête de Camille.",
+      "zh": "她去参加卡米耶的聚会。",
+      "py": "tā qù cānjiā Kǎmǐyē de jùhuì",
+      "a": "audio/6172d6879da1fd.mp3",
+      "l": "audio/c53f2df0c64b20.mp3"
+     },
+     {
+      "forme": "nous allons",
+      "fr": "Nous allons au bar ce soir.",
+      "zh": "我们今晚去酒吧。",
+      "py": "wǒmen jīnwǎn qù jiǔbā",
+      "a": "audio/1659668239bb3b.mp3",
+      "l": "audio/9f7fb43fa51c24.mp3"
+     },
+     {
+      "forme": "vous allez",
+      "fr": "Vous allez où ce week-end ?",
+      "zh": "你们这个周末去哪里？",
+      "py": "nǐmen zhège zhōumò qù nǎlǐ",
+      "a": "audio/c2cc3d4a109a1f.mp3",
+      "l": "audio/22369b58e91b86.mp3"
+     },
+     {
+      "forme": "ils vont",
+      "fr": "Ils vont au concert.",
+      "zh": "他们去听音乐会。",
+      "py": "tāmen qù tīng yīnyuèhuì",
+      "a": "audio/37a77dc2d22f46.mp3",
+      "l": "audio/e83bb3edd0fca5.mp3"
+     },
+     {
+      "forme": "elles vont",
+      "fr": "Elles vont chez Camille.",
+      "zh": "她们去卡米耶家。",
+      "py": "tāmen qù Kǎmǐyē jiā",
+      "a": "audio/f72df3fb3db5c7.mp3",
+      "l": "audio/34d54ec018a0ba.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Aller à… : au, à la, à l', aux, chez",
+     "zh": "去某个地方：au、à la、à l'、aux、chez"
+    },
+    "texte": {
+     "fr": "Après aller, on utilise à. Mais à + le devient au, et à + les devient aux. Pour aller chez quelqu'un, on dit chez + la personne.",
+     "zh": "aller 后面用 à。但是 à + le 要变成 au，à + les 要变成 aux。去某人家里，用 chez + 人。"
+    },
+    "table": {
+     "entetes": [
+      "形式",
+      "什么时候用",
+      "例句"
+     ],
+     "lignes": [
+      [
+       "au (= à + le)",
+       "阳性名词",
+       "Je vais au restaurant."
+      ],
+      [
+       "à la",
+       "阴性名词",
+       "Je vais à la fête."
+      ],
+      [
+       "à l'",
+       "元音开头",
+       "Je vais à l'anniversaire de Paul."
+      ],
+      [
+       "aux (= à + les)",
+       "复数名词",
+       "Je vais aux toilettes."
+      ],
+      [
+       "chez",
+       "某人家里",
+       "Je vais chez Camille."
+      ]
+     ]
+    },
+    "exemples": [
+     {
+      "fr": "On va au restaurant ?",
+      "zh": "我们去餐厅吧？",
+      "py": "wǒmen qù cāntīng ba",
+      "a": "audio/bf28142ef326b2.mp3",
+      "l": "audio/12755966c81415.mp3"
+     },
+     {
+      "fr": "Tu vas à la fête samedi ?",
+      "zh": "你星期六去聚会吗？",
+      "py": "nǐ xīngqīliù qù jùhuì ma",
+      "a": "audio/9509d3b3b36097.mp3",
+      "l": "audio/5ecd7f580bb1cf.mp3"
+     },
+     {
+      "fr": "Où sont les toilettes, s'il vous plaît ?",
+      "zh": "请问洗手间在哪里？",
+      "py": "qǐngwèn xǐshǒujiān zài nǎlǐ",
+      "a": "audio/8359122e90dc3d.mp3",
+      "l": "audio/827634bc72d4c6.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Le verbe faire au présent",
+     "zh": "动词 faire（做）的现在时"
+    },
+    "texte": {
+     "fr": "Faire = 做. Très utile pour parler de ses projets : Tu fais quoi ce soir ? Attention : vous faites (jamais « vous faisez »).",
+     "zh": "faire = 做。谈计划时非常有用：Tu fais quoi ce soir ?（你今晚做什么？）注意：说 vous faites，不说 vous faisez。"
+    },
+    "exemples": [
+     {
+      "forme": "je fais",
+      "fr": "Je fais la fête avec mes amis.",
+      "zh": "我和朋友们一起开派对。",
+      "py": "wǒ hé péngyoumen yìqǐ kāi pàiduì",
+      "a": "audio/3e71b79ad2da4d.mp3",
+      "l": "audio/968f8533e22745.mp3"
+     },
+     {
+      "forme": "tu fais",
+      "fr": "Tu fais quoi ce soir ?",
+      "zh": "你今晚做什么？",
+      "py": "nǐ jīnwǎn zuò shénme",
+      "a": "audio/e8afd608f8e7f0.mp3",
+      "l": "audio/e059cdcc4cbeb0.mp3"
+     },
+     {
+      "forme": "il fait",
+      "fr": "Il fait la cuisine.",
+      "zh": "他做饭。",
+      "py": "tā zuò fàn",
+      "a": "audio/ba432850d5af84.mp3",
+      "l": "audio/2d5d053848ff03.mp3"
+     },
+     {
+      "forme": "elle fait",
+      "fr": "Elle fait un gâteau d'anniversaire.",
+      "zh": "她做一个生日蛋糕。",
+      "py": "tā zuò yí gè shēngrì dàngāo",
+      "a": "audio/3a6fb6af6cc5a5.mp3",
+      "l": "audio/e82e95e269a77b.mp3"
+     },
+     {
+      "forme": "nous faisons",
+      "fr": "Nous faisons une soirée samedi.",
+      "zh": "我们星期六办一个晚会。",
+      "py": "wǒmen xīngqīliù bàn yí gè wǎnhuì",
+      "a": "audio/e34f3b8cf76133.mp3",
+      "l": "audio/56120df84a073e.mp3"
+     },
+     {
+      "forme": "vous faites",
+      "fr": "Vous faites quoi ce week-end ?",
+      "zh": "你们这个周末做什么？",
+      "py": "nǐmen zhège zhōumò zuò shénme",
+      "a": "audio/a2b927e61506cd.mp3",
+      "l": "audio/f473df441b5cac.mp3"
+     },
+     {
+      "forme": "ils font",
+      "fr": "Ils font les courses.",
+      "zh": "他们去买东西。",
+      "py": "tāmen qù mǎi dōngxi",
+      "a": "audio/95a44e32bc8530.mp3",
+      "l": "audio/01774058afb8f0.mp3"
+     },
+     {
+      "forme": "elles font",
+      "fr": "Elles font du sport.",
+      "zh": "她们做运动。",
+      "py": "tāmen zuò yùndòng",
+      "a": "audio/16694e50655abf.mp3",
+      "l": "audio/fd5837fd893719.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Les verbes en -er au présent",
+     "zh": "第一组动词（-er）的现在时"
+    },
+    "texte": {
+     "fr": "La plupart des verbes finissent en -er : aimer, adorer, danser, manger, réserver… On enlève -er et on ajoute -e, -es, -e, -ons, -ez, -ent. À l'oral, je, tu, il et ils se prononcent pareil : le -es et le -ent sont muets !",
+     "zh": "大部分法语动词以 -er 结尾：aimer、adorer、danser、manger、réserver……去掉 -er，再加上 -e、-es、-e、-ons、-ez、-ent。口语里 je、tu、il、ils 的发音完全一样：-es 和 -ent 都不发音！"
+    },
+    "table": {
+     "entetes": [
+      "人称",
+      "aimer（喜欢）",
+      "manger（吃）"
+     ],
+     "lignes": [
+      [
+       "je / j'",
+       "j'aime",
+       "je mange"
+      ],
+      [
+       "tu",
+       "tu aimes",
+       "tu manges"
+      ],
+      [
+       "il / elle",
+       "il aime",
+       "elle mange"
+      ],
+      [
+       "nous",
+       "nous aimons",
+       "nous mangeons（注意 -geons）"
+      ],
+      [
+       "vous",
+       "vous aimez",
+       "vous mangez"
+      ],
+      [
+       "ils / elles",
+       "ils aiment",
+       "elles mangent"
+      ]
+     ]
+    },
+    "exemples": [
+     {
+      "forme": "j'aime",
+      "fr": "J'aime le vin blanc.",
+      "zh": "我喜欢白葡萄酒。",
+      "py": "wǒ xǐhuan bái pútáojiǔ",
+      "a": "audio/9b5b1337c2ed09.mp3",
+      "l": "audio/1b90f40a26cc0a.mp3"
+     },
+     {
+      "forme": "tu aimes",
+      "fr": "Tu aimes la cuisine française ?",
+      "zh": "你喜欢法国菜吗？",
+      "py": "nǐ xǐhuan Fǎguó cài ma",
+      "a": "audio/2d553220c104c7.mp3",
+      "l": "audio/3b925357c8ded1.mp3"
+     },
+     {
+      "forme": "il adore",
+      "fr": "Il adore le fromage.",
+      "zh": "他特别喜欢奶酪。",
+      "py": "tā tèbié xǐhuan nǎilào",
+      "a": "audio/8fc78493ba50fe.mp3",
+      "l": "audio/49bd28a542bfcf.mp3"
+     },
+     {
+      "forme": "elle danse",
+      "fr": "Elle danse très bien.",
+      "zh": "她跳舞跳得很好。",
+      "py": "tā tiàowǔ tiào de hěn hǎo",
+      "a": "audio/28259b1e62b768.mp3",
+      "l": "audio/b2fb78beef405b.mp3"
+     },
+     {
+      "forme": "nous mangeons",
+      "fr": "Nous mangeons au restaurant.",
+      "zh": "我们在餐厅吃饭。",
+      "py": "wǒmen zài cāntīng chīfàn",
+      "a": "audio/5d4eb753b6eaa3.mp3",
+      "l": "audio/1859318403d63a.mp3"
+     },
+     {
+      "forme": "vous réservez",
+      "fr": "Vous réservez une table ?",
+      "zh": "你们订位吗？",
+      "py": "nǐmen dìng wèi ma",
+      "a": "audio/093eeef747d40c.mp3",
+      "l": "audio/80855aebceb6b3.mp3"
+     },
+     {
+      "forme": "ils commandent",
+      "fr": "Ils commandent un dessert.",
+      "zh": "他们点了一份甜点。",
+      "py": "tāmen diǎn le yí fèn tiándiǎn",
+      "a": "audio/6bfe3f1a6a8ba9.mp3",
+      "l": "audio/3b4b9be8b6ef13.mp3"
+     },
+     {
+      "forme": "elles invitent",
+      "fr": "Elles invitent leurs amis.",
+      "zh": "她们邀请她们的朋友。",
+      "py": "tāmen yāoqǐng tāmen de péngyou",
+      "a": "audio/ffc6ddc44de530.mp3",
+      "l": "audio/c3549f703bf710.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Parler de ses goûts",
+     "zh": "谈自己的喜好"
+    },
+    "texte": {
+     "fr": "Aimer, adorer, préférer, détester + le / la / les + nom (j'aime le vin), ou + un verbe à l'infinitif (j'aime boire du vin). Attention : je préfère, mais nous préférons.",
+     "zh": "aimer、adorer、préférer、détester 后面可以加 le / la / les + 名词（j'aime le vin），也可以加动词原形（j'aime boire du vin）。注意 préférer 的变位：je préfère，但是 nous préférons。"
+    },
+    "table": {
+     "entetes": [
+      "程度",
+      "法语",
+      "例句"
+     ],
+     "lignes": [
+      [
+       "+++",
+       "adorer",
+       "J'adore la cuisine française."
+      ],
+      [
+       "++",
+       "aimer beaucoup",
+       "J'aime beaucoup le fromage."
+      ],
+      [
+       "+",
+       "aimer",
+       "J'aime boire du vin blanc."
+      ],
+      [
+       "→",
+       "préférer",
+       "Je préfère le vin rouge."
+      ],
+      [
+       "−",
+       "ne pas aimer",
+       "Je n'aime pas la bière."
+      ],
+      [
+       "− −",
+       "détester",
+       "Je déteste attendre."
+      ]
+     ]
+    },
+    "exemples": [
+     {
+      "fr": "J'aime boire du vin blanc.",
+      "zh": "我喜欢喝白葡萄酒。",
+      "py": "wǒ xǐhuan hē bái pútáojiǔ",
+      "a": "audio/3001ae2dbe34de.mp3",
+      "l": "audio/3b3dd97e8d4989.mp3"
+     },
+     {
+      "fr": "J'adore la cuisine française, c'est la meilleure au monde !",
+      "zh": "我特别喜欢法国菜，它是世界上最好的！",
+      "py": "wǒ tèbié xǐhuan Fǎguó cài, tā shì shìjiè shang zuì hǎo de",
+      "a": "audio/36721791ee889c.mp3",
+      "l": "audio/f8c58db9f77dbf.mp3"
+     },
+     {
+      "fr": "Je préfère le thé.",
+      "zh": "我更喜欢茶。",
+      "py": "wǒ gèng xǐhuan chá",
+      "a": "audio/34e3f4bfd5d25a.mp3",
+      "l": "audio/a0fe428ef53054.mp3"
+     },
+     {
+      "fr": "Je n'aime pas beaucoup la bière.",
+      "zh": "我不太喜欢啤酒。",
+      "py": "wǒ bú tài xǐhuan píjiǔ",
+      "a": "audio/2cb81d1bc90400.mp3",
+      "l": "audio/59f11eb28266c4.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Du, de la, de l' : boire et manger",
+     "zh": "du、de la、de l'：喝一些、吃一些"
+    },
+    "texte": {
+     "fr": "Pour une quantité qu'on ne compte pas (du vin, de l'eau), on utilise du, de la, de l', surtout après boire, manger, prendre, vouloir. Après aimer, adorer, détester, on garde le, la, les. Avec la négation : pas de (je ne bois pas de vin).",
+     "zh": "说“一些（不可数的东西）”时用 du、de la、de l'，常在 boire（喝）、manger（吃）、prendre（要）、vouloir（想要）后面。但是在 aimer、adorer、détester 后面，还是用 le、la、les。否定句里用 pas de：je ne bois pas de vin。"
+    },
+    "table": {
+     "entetes": [
+      "形式",
+      "什么时候用",
+      "例子"
+     ],
+     "lignes": [
+      [
+       "du",
+       "阳性",
+       "du vin, du pain, du fromage"
+      ],
+      [
+       "de la",
+       "阴性",
+       "de la bière, de la viande"
+      ],
+      [
+       "de l'",
+       "元音开头",
+       "de l'eau"
+      ],
+      [
+       "des",
+       "复数",
+       "des frites, des légumes"
+      ],
+      [
+       "pas de / d'",
+       "否定句",
+       "pas de vin, pas d'eau"
+      ]
+     ]
+    },
+    "exemples": [
+     {
+      "forme": "aimer → le",
+      "fr": "J'aime le vin.",
+      "zh": "我喜欢葡萄酒。",
+      "py": "wǒ xǐhuan pútáojiǔ",
+      "a": "audio/11f634eb585490.mp3",
+      "l": "audio/e382d9c42c29bb.mp3"
+     },
+     {
+      "forme": "boire → du",
+      "fr": "Je bois du vin.",
+      "zh": "我喝（一些）葡萄酒。",
+      "py": "wǒ hē (yìxiē) pútáojiǔ",
+      "a": "audio/236de07b32fdfb.mp3",
+      "l": "audio/c5e175f3710dde.mp3"
+     },
+     {
+      "forme": "pas de",
+      "fr": "Je ne bois pas de vin.",
+      "zh": "我不喝葡萄酒。",
+      "py": "wǒ bù hē pútáojiǔ",
+      "a": "audio/706d36d692a946.mp3",
+      "l": "audio/26afb67af74406.mp3"
+     },
+     {
+      "forme": "de l'",
+      "fr": "Tu veux de l'eau ?",
+      "zh": "你要喝点水吗？",
+      "py": "nǐ yào hē diǎn shuǐ ma",
+      "a": "audio/175ecd7103cca6.mp3",
+      "l": "audio/2038691e6b6a1c.mp3"
+     },
+     {
+      "forme": "de la",
+      "fr": "Elle mange de la viande.",
+      "zh": "她吃肉。",
+      "py": "tā chī ròu",
+      "a": "audio/066543bd513a03.mp3",
+      "l": "audio/96c7847269c3d2.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Inviter, accepter, refuser",
+     "zh": "邀请、接受、拒绝"
+    },
+    "texte": {
+     "fr": "À l'oral, pour proposer une sortie, on pose simplement une question avec « on » (= nous) : On va au restaurant ? Pour refuser poliment, on dit désolé(e) et on donne une raison.",
+     "zh": "口语里提议一起出去玩，常用 on（= 我们）加一个问句：On va au restaurant ?（我们去餐厅吧？）礼貌地拒绝时，先说 désolé(e)（对不起），再说原因。"
+    },
+    "table": {
+     "entetes": [
+      "意图",
+      "法语"
+     ],
+     "lignes": [
+      [
+       "提议",
+       "On va au restaurant ? / Tu es libre ce soir ? / Ça te dit ?"
+      ],
+      [
+       "接受",
+       "Oui, avec plaisir ! / D'accord ! / Bonne idée !"
+      ],
+      [
+       "拒绝",
+       "Désolée, je ne peux pas. / Je suis occupée. / Une autre fois ?"
+      ],
+      [
+       "约时间地点",
+       "On se retrouve où ? / À quelle heure ? / À ce soir !"
+      ]
+     ]
+    },
+    "exemples": [
+     {
+      "fr": "Tu es libre ce soir ?",
+      "zh": "你今晚有空吗？",
+      "py": "nǐ jīnwǎn yǒu kòng ma",
+      "a": "audio/1c82b63a9ef49f.mp3",
+      "l": "audio/cf93d9c6f34dd7.mp3"
+     },
+     {
+      "fr": "Oui, avec plaisir !",
+      "zh": "好啊，很乐意！",
+      "py": "hǎo a, hěn lèyì",
+      "a": "audio/177c2850cd5fbd.mp3",
+      "l": "audio/927f1773e09f08.mp3"
+     },
+     {
+      "fr": "Désolée, je ne peux pas. Une autre fois ?",
+      "zh": "对不起，我去不了。下次吧？",
+      "py": "duìbuqǐ, wǒ qù bù liǎo. xià cì ba",
+      "a": "audio/1bfc5a0dabaeaf.mp3",
+      "l": "audio/ba2c534132ad2a.mp3"
+     },
+     {
+      "fr": "On se retrouve à quelle heure ?",
+      "zh": "我们几点见面？",
+      "py": "wǒmen jǐ diǎn jiànmiàn",
+      "a": "audio/509507aaff6cf7.mp3",
+      "l": "audio/dd70a784231847.mp3"
+     },
+     {
+      "fr": "À huit heures, devant le restaurant.",
+      "zh": "八点，在餐厅门口。",
+      "py": "bā diǎn, zài cāntīng ménkǒu",
+      "a": "audio/5d02999a1784ea.mp3",
+      "l": "audio/244767bfe776b5.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Quel… ? Préféré, le meilleur",
+     "zh": "Quel……？最喜欢的、最好的"
+    },
+    "texte": {
+     "fr": "Quel s'accorde avec le nom : quel restaurant, quelle boisson. Préféré et meilleur s'accordent aussi : mon plat préféré, ma boisson préférée ; le meilleur restaurant, la meilleure cuisine.",
+     "zh": "quel 要跟后面名词的阴阳性一致：quel restaurant、quelle boisson。préféré（最喜欢的）和 meilleur（最好的）也一样：mon plat préféré、ma boisson préférée；le meilleur restaurant、la meilleure cuisine。"
+    },
+    "table": {
+     "entetes": [
+      "阳性",
+      "阴性",
+      "中文"
+     ],
+     "lignes": [
+      [
+       "quel restaurant ?",
+       "quelle boisson ?",
+       "哪个……？"
+      ],
+      [
+       "mon plat préféré",
+       "ma boisson préférée",
+       "我最喜欢的……"
+      ],
+      [
+       "le meilleur restaurant",
+       "la meilleure cuisine",
+       "最好的……"
+      ]
+     ]
+    },
+    "exemples": [
+     {
+      "fr": "Quel est ton restaurant préféré ?",
+      "zh": "你最喜欢哪家餐厅？",
+      "py": "nǐ zuì xǐhuan nǎ jiā cāntīng",
+      "a": "audio/2fc37fe6eb8f7e.mp3",
+      "l": "audio/b39bb1d52d4f5d.mp3"
+     },
+     {
+      "fr": "Quelle est ta boisson préférée ?",
+      "zh": "你最喜欢喝什么？",
+      "py": "nǐ zuì xǐhuan hē shénme",
+      "a": "audio/1e5a7d3289ed29.mp3",
+      "l": "audio/feaa5ef8fb397f.mp3"
+     },
+     {
+      "fr": "Mon restaurant préféré, c'est un petit bouchon à Lyon.",
+      "zh": "我最喜欢的餐厅是里昂的一家传统小餐馆。",
+      "py": "wǒ zuì xǐhuan de cāntīng shì Lǐ'áng de yì jiā chuántǒng xiǎo cānguǎn",
+      "a": "audio/7cb5d3de99944c.mp3",
+      "l": "audio/a12493795869c3.mp3"
+     },
+     {
+      "fr": "C'est le meilleur restaurant de Lyon !",
+      "zh": "这是里昂最好的餐厅！",
+      "py": "zhè shì Lǐ'áng zuì hǎo de cāntīng",
+      "a": "audio/77f8af4b173ac3.mp3",
+      "l": "audio/305f098abac218.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Au restaurant : la politesse",
+     "zh": "在餐厅：礼貌用语"
+    },
+    "texte": {
+     "fr": "Au restaurant, on ne dit pas « je veux » mais « je voudrais » (plus poli). Pour une question polie : vous pourriez… ? Et toujours : s'il vous plaît, merci.",
+     "zh": "在餐厅不说 je veux（我要），而说 je voudrais（我想要），更礼貌。礼貌地请求：vous pourriez…?（您可以……吗？）。别忘了 s'il vous plaît（请）和 merci（谢谢）。"
+    },
+    "exemples": [
+     {
+      "fr": "Je voudrais réserver une table pour deux.",
+      "zh": "我想订一张两个人的桌子。",
+      "py": "wǒ xiǎng dìng yì zhāng liǎng gè rén de zhuōzi",
+      "a": "audio/fd6766e52e1e00.mp3",
+      "l": "audio/b404347ca98035.mp3"
+     },
+     {
+      "fr": "Je voudrais le plat du jour, s'il vous plaît.",
+      "zh": "请给我今日特色菜。",
+      "py": "qǐng gěi wǒ jīnrì tèsè cài",
+      "a": "audio/24cb687013a931.mp3",
+      "l": "audio/7c7cfa3a913029.mp3"
+     },
+     {
+      "fr": "Un verre de vin blanc, s'il vous plaît.",
+      "zh": "请来一杯白葡萄酒。",
+      "py": "qǐng lái yì bēi bái pútáojiǔ",
+      "a": "audio/fef6275ff6e175.mp3",
+      "l": "audio/aac644e50ab77a.mp3"
+     },
+     {
+      "fr": "Vous pourriez m'apporter de l'eau, s'il vous plaît ?",
+      "zh": "您可以给我拿点水吗？",
+      "py": "nín kěyǐ gěi wǒ ná diǎn shuǐ ma",
+      "a": "audio/12add655b65c5f.mp3",
+      "l": "audio/30f05f200d249f.mp3"
+     },
+     {
+      "fr": "L'addition, s'il vous plaît.",
+      "zh": "请结账。",
+      "py": "qǐng jiézhàng",
+      "a": "audio/2f9f618495ed8f.mp3",
+      "l": "audio/7c81f94242ac18.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Fixer l'heure d'un rendez-vous",
+     "zh": "约见面的时间"
+    },
+    "texte": {
+     "fr": "Pour l'heure : à + nombre + heure(s). On utilise souvent l'heure sur 24 heures (à vingt heures = 20 h). Ce soir, demain soir, samedi soir : pas de préposition.",
+     "zh": "说几点：à + 数字 + heure(s)。法国人常用 24 小时制（à vingt heures = 晚上八点）。ce soir（今晚）、demain soir（明晚）、samedi soir（星期六晚上）前面不加介词。"
+    },
+    "table": {
+     "entetes": [
+      "法语",
+      "中文"
+     ],
+     "lignes": [
+      [
+       "à sept heures / à dix-neuf heures",
+       "七点 / 十九点（晚上七点）"
+      ],
+      [
+       "à huit heures et demie",
+       "八点半"
+      ],
+      [
+       "ce soir / demain soir",
+       "今晚 / 明晚"
+      ],
+      [
+       "samedi soir",
+       "星期六晚上"
+      ]
+     ]
+    },
+    "exemples": [
+     {
+      "fr": "Rendez-vous à vingt heures.",
+      "zh": "晚上八点见。",
+      "py": "wǎnshang bā diǎn jiàn",
+      "a": "audio/4531bb145f3066.mp3",
+      "l": "audio/f86f5d2ad14122.mp3"
+     },
+     {
+      "fr": "On se retrouve samedi soir ?",
+      "zh": "我们星期六晚上见面吗？",
+      "py": "wǒmen xīngqīliù wǎnshang jiànmiàn ma",
+      "a": "audio/0edb5eb0e27fc4.mp3",
+      "l": "audio/8bd27cb613b66c.mp3"
+     }
+    ]
+   }
+  ],
+  "groupes": [
+   {
+    "titre": {
+     "fr": "Prendre des nouvelles",
+     "zh": "问候"
+    },
+    "voix": "F",
+    "items": [
+     {
+      "fr": "Salut ! Comment tu vas ?",
+      "zh": "嗨！你好吗？",
+      "py": "hāi! nǐ hǎo ma",
+      "voix": "F2",
+      "a": "audio/d8719e23428e25.mp3",
+      "l": "audio/0c056295bfde90.mp3"
+     },
+     {
+      "fr": "Bonjour, comment allez-vous ?",
+      "zh": "您好，您好吗？",
+      "py": "nín hǎo, nín hǎo ma",
+      "voix": "H",
+      "a": "audio/e88255f35ff675.mp3",
+      "l": "audio/d7dffd09caad65.mp3"
+     },
+     {
+      "fr": "Ça va bien, merci. Et toi ?",
+      "zh": "我很好，谢谢。你呢？",
+      "py": "wǒ hěn hǎo, xièxie. nǐ ne",
+      "a": "audio/26718a80158b2f.mp3",
+      "l": "audio/5325ba73b331e9.mp3"
+     },
+     {
+      "fr": "Très bien, merci. Et vous ?",
+      "zh": "很好，谢谢。您呢？",
+      "py": "hěn hǎo, xièxie. nín ne",
+      "a": "audio/04722749114224.mp3",
+      "l": "audio/c45bee15f3aefc.mp3"
+     },
+     {
+      "fr": "Pas mal !",
+      "zh": "还不错！",
+      "py": "hái búcuò",
+      "a": "audio/d9f35944a8e4e0.mp3",
+      "l": "audio/6a336aaaa743d9.mp3"
+     },
+     {
+      "fr": "Comme ci, comme ça.",
+      "zh": "马马虎虎。",
+      "py": "mǎmǎhūhū",
+      "a": "audio/054e6d053bd096.mp3",
+      "l": "audio/f37946c2e43dae.mp3"
+     },
+     {
+      "fr": "Je suis un peu fatiguée.",
+      "zh": "我有点累。",
+      "py": "wǒ yǒudiǎn lèi",
+      "a": "audio/4f6994e98173f1.mp3",
+      "l": "audio/c6c766aae3e1b8.mp3"
+     },
+     {
+      "fr": "Je suis en pleine forme !",
+      "zh": "我精神特别好！",
+      "py": "wǒ jīngshen tèbié hǎo",
+      "a": "audio/c9bd6bf3d8fb17.mp3",
+      "l": "audio/a0aea83adfab02.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Inviter et organiser une sortie",
+     "zh": "邀请和安排外出"
+    },
+    "voix": "F2",
+    "items": [
+     {
+      "fr": "Tu fais quoi ce soir ?",
+      "zh": "你今晚做什么？",
+      "py": "nǐ jīnwǎn zuò shénme",
+      "a": "audio/f0981d4b193e13.mp3",
+      "l": "audio/e08b4817f0c6e0.mp3"
+     },
+     {
+      "fr": "Tu es libre samedi ?",
+      "zh": "你星期六有空吗？",
+      "py": "nǐ xīngqīliù yǒu kòng ma",
+      "a": "audio/e50c5dfe9f7e48.mp3",
+      "l": "audio/fd35eb2fdada10.mp3"
+     },
+     {
+      "fr": "On va au restaurant ?",
+      "zh": "我们去餐厅吧？",
+      "py": "wǒmen qù cāntīng ba",
+      "a": "audio/3ecfe9db5a6a29.mp3",
+      "l": "audio/2199e7b02e5c4f.mp3"
+     },
+     {
+      "fr": "Ça te dit d'aller au cinéma ?",
+      "zh": "你想去看电影吗？",
+      "py": "nǐ xiǎng qù kàn diànyǐng ma",
+      "a": "audio/07499eb188c7c7.mp3",
+      "l": "audio/d0f51c1c95089a.mp3"
+     },
+     {
+      "fr": "Tu veux venir à ma fête d'anniversaire ?",
+      "zh": "你想来参加我的生日聚会吗？",
+      "py": "nǐ xiǎng lái cānjiā wǒ de shēngrì jùhuì ma",
+      "a": "audio/46495c68d70339.mp3",
+      "l": "audio/dae8c146a0361f.mp3"
+     },
+     {
+      "fr": "Oui, avec plaisir !",
+      "zh": "好啊，很乐意！",
+      "py": "hǎo a, hěn lèyì",
+      "voix": "F",
+      "a": "audio/177c2850cd5fbd.mp3",
+      "l": "audio/927f1773e09f08.mp3"
+     },
+     {
+      "fr": "Désolée, je ne peux pas, je travaille.",
+      "zh": "对不起，我去不了，我要工作。",
+      "py": "duìbuqǐ, wǒ qù bù liǎo, wǒ yào gōngzuò",
+      "voix": "F",
+      "a": "audio/cb81c543b691f2.mp3",
+      "l": "audio/74faaf2eefcaf1.mp3"
+     },
+     {
+      "fr": "On se retrouve où ?",
+      "zh": "我们在哪里见面？",
+      "py": "wǒmen zài nǎlǐ jiànmiàn",
+      "voix": "F",
+      "a": "audio/785451a5d866a1.mp3",
+      "l": "audio/c17998c5fb6bfd.mp3"
+     },
+     {
+      "fr": "On se retrouve à quelle heure ?",
+      "zh": "我们几点见面？",
+      "py": "wǒmen jǐ diǎn jiànmiàn",
+      "voix": "F",
+      "a": "audio/509507aaff6cf7.mp3",
+      "l": "audio/dd70a784231847.mp3"
+     },
+     {
+      "fr": "À ce soir !",
+      "zh": "今晚见！",
+      "py": "jīnwǎn jiàn",
+      "a": "audio/82540e4ed418f9.mp3",
+      "l": "audio/56c472d353f9cd.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Parler de ses goûts",
+     "zh": "谈喜好"
+    },
+    "voix": "F",
+    "items": [
+     {
+      "fr": "Quel est ton restaurant préféré ?",
+      "zh": "你最喜欢哪家餐厅？",
+      "py": "nǐ zuì xǐhuan nǎ jiā cāntīng",
+      "voix": "F2",
+      "a": "audio/5648790107d6fc.mp3",
+      "l": "audio/a1aae892ff4b80.mp3"
+     },
+     {
+      "fr": "Mon restaurant préféré, c'est un petit bouchon à Lyon.",
+      "zh": "我最喜欢的餐厅是里昂的一家传统小餐馆。",
+      "py": "wǒ zuì xǐhuan de cāntīng shì Lǐ'áng de yì jiā chuántǒng xiǎo cānguǎn",
+      "a": "audio/7cb5d3de99944c.mp3",
+      "l": "audio/a12493795869c3.mp3"
+     },
+     {
+      "fr": "Tu aimes la cuisine chinoise ?",
+      "zh": "你喜欢中国菜吗？",
+      "py": "nǐ xǐhuan Zhōngguó cài ma",
+      "voix": "F2",
+      "a": "audio/05628ea0664142.mp3",
+      "l": "audio/dc6c8148a8e5f2.mp3"
+     },
+     {
+      "fr": "J'aime boire du vin blanc.",
+      "zh": "我喜欢喝白葡萄酒。",
+      "py": "wǒ xǐhuan hē bái pútáojiǔ",
+      "a": "audio/3001ae2dbe34de.mp3",
+      "l": "audio/3b3dd97e8d4989.mp3"
+     },
+     {
+      "fr": "Je préfère le vin rouge.",
+      "zh": "我更喜欢红葡萄酒。",
+      "py": "wǒ gèng xǐhuan hóng pútáojiǔ",
+      "voix": "F2",
+      "a": "audio/9b9122012b4506.mp3",
+      "l": "audio/a018dd71f014ae.mp3"
+     },
+     {
+      "fr": "J'adore la cuisine française, c'est la meilleure au monde !",
+      "zh": "我特别喜欢法国菜，它是世界上最好的！",
+      "py": "wǒ tèbié xǐhuan Fǎguó cài, tā shì shìjiè shang zuì hǎo de",
+      "a": "audio/36721791ee889c.mp3",
+      "l": "audio/f8c58db9f77dbf.mp3"
+     },
+     {
+      "fr": "Je n'aime pas beaucoup la bière.",
+      "zh": "我不太喜欢啤酒。",
+      "py": "wǒ bú tài xǐhuan píjiǔ",
+      "a": "audio/2cb81d1bc90400.mp3",
+      "l": "audio/59f11eb28266c4.mp3"
+     },
+     {
+      "fr": "Je déteste attendre !",
+      "zh": "我最讨厌等！",
+      "py": "wǒ zuì tǎoyàn děng",
+      "a": "audio/f0b4d7a15d6a74.mp3",
+      "l": "audio/0c5a03b51217c0.mp3"
+     },
+     {
+      "fr": "Quelle est ta boisson préférée ?",
+      "zh": "你最喜欢喝什么？",
+      "py": "nǐ zuì xǐhuan hē shénme",
+      "voix": "F2",
+      "a": "audio/80fb716e85b8d9.mp3",
+      "l": "audio/780120c2cd0026.mp3"
+     },
+     {
+      "fr": "C'est délicieux !",
+      "zh": "真好吃！",
+      "py": "zhēn hǎochī",
+      "a": "audio/49db8eb9e5422d.mp3",
+      "l": "audio/954566b5d10919.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Au restaurant",
+     "zh": "在餐厅"
+    },
+    "voix": "F",
+    "items": [
+     {
+      "fr": "Bonsoir, nous avons une réservation au nom de Chen.",
+      "zh": "晚上好，我们用陈的名字订了位。",
+      "py": "wǎnshang hǎo, wǒmen yòng Chén de míngzi dìng le wèi",
+      "a": "audio/2ee10b04df5282.mp3",
+      "l": "audio/af60749455a40d.mp3"
+     },
+     {
+      "fr": "Une table pour deux, s'il vous plaît.",
+      "zh": "请给我们一张两个人的桌子。",
+      "py": "qǐng gěi wǒmen yì zhāng liǎng gè rén de zhuōzi",
+      "a": "audio/2e758c11930bf3.mp3",
+      "l": "audio/eb0d69400ecd4e.mp3"
+     },
+     {
+      "fr": "La carte, s'il vous plaît.",
+      "zh": "请给我菜单。",
+      "py": "qǐng gěi wǒ càidān",
+      "a": "audio/336c4962fc6fd5.mp3",
+      "l": "audio/edabf7e5255867.mp3"
+     },
+     {
+      "fr": "Qu'est-ce que vous nous conseillez ?",
+      "zh": "您推荐什么？",
+      "py": "nín tuījiàn shénme",
+      "a": "audio/225b7c5840a2cd.mp3",
+      "l": "audio/79005035ec4075.mp3"
+     },
+     {
+      "fr": "Je voudrais le plat du jour.",
+      "zh": "我想要今日特色菜。",
+      "py": "wǒ xiǎng yào jīnrì tèsè cài",
+      "a": "audio/55900416f1170c.mp3",
+      "l": "audio/dfc7640d56bb26.mp3"
+     },
+     {
+      "fr": "Comme boisson, un verre de vin blanc.",
+      "zh": "饮料要一杯白葡萄酒。",
+      "py": "yǐnliào yào yì bēi bái pútáojiǔ",
+      "a": "audio/7bb306d233fe49.mp3",
+      "l": "audio/1180357107175b.mp3"
+     },
+     {
+      "fr": "Une carafe d'eau, s'il vous plaît.",
+      "zh": "请来一壶水。",
+      "py": "qǐng lái yì hú shuǐ",
+      "a": "audio/bbec12bdc385f6.mp3",
+      "l": "audio/ab5bc70f70bd1e.mp3"
+     },
+     {
+      "fr": "C'était délicieux !",
+      "zh": "刚才的菜真好吃！",
+      "py": "gāngcái de cài zhēn hǎochī",
+      "a": "audio/56cb3e1af6d610.mp3",
+      "l": "audio/d6af8ef14d9c61.mp3"
+     },
+     {
+      "fr": "L'addition, s'il vous plaît.",
+      "zh": "请结账。",
+      "py": "qǐng jiézhàng",
+      "a": "audio/2f9f618495ed8f.mp3",
+      "l": "audio/7c81f94242ac18.mp3"
+     },
+     {
+      "fr": "On peut payer par carte ?",
+      "zh": "可以刷卡吗？",
+      "py": "kěyǐ shuākǎ ma",
+      "a": "audio/e0e8a853bb1902.mp3",
+      "l": "audio/4a8c309859fbb3.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Boire et manger",
+     "zh": "喝的和吃的"
+    },
+    "voix": "F",
+    "colonnes": 2,
+    "pratique": false,
+    "items": [
+     {
+      "fr": "le vin blanc",
+      "zh": "白葡萄酒",
+      "py": "bái pútáojiǔ",
+      "a": "audio/782852145adb07.mp3",
+      "l": "audio/717c9b35c99605.mp3"
+     },
+     {
+      "fr": "le vin rouge",
+      "zh": "红葡萄酒",
+      "py": "hóng pútáojiǔ",
+      "a": "audio/56ebc1064c908b.mp3",
+      "l": "audio/f1c33ef6c998f4.mp3"
+     },
+     {
+      "fr": "le champagne",
+      "zh": "香槟",
+      "py": "xiāngbīn",
+      "a": "audio/691cb5efdd66d4.mp3",
+      "l": "audio/27e3646d03d8a7.mp3"
+     },
+     {
+      "fr": "la bière",
+      "zh": "啤酒",
+      "py": "píjiǔ",
+      "a": "audio/cbc1002dd174e8.mp3",
+      "l": "audio/1ca7540223217e.mp3"
+     },
+     {
+      "fr": "l'eau plate / gazeuse",
+      "dire": "l'eau plate, l'eau gazeuse",
+      "zh": "矿泉水 / 气泡水",
+      "py": "kuàngquánshuǐ / qìpàoshuǐ",
+      "a": "audio/dab91ccba06bcb.mp3",
+      "l": "audio/c6d7621ea3a437.mp3"
+     },
+     {
+      "fr": "le jus d'orange",
+      "zh": "橙汁",
+      "py": "chéngzhī",
+      "a": "audio/446627dd568e8a.mp3",
+      "l": "audio/ee1153f8899eea.mp3"
+     },
+     {
+      "fr": "le café",
+      "zh": "咖啡",
+      "py": "kāfēi",
+      "a": "audio/eabf0011cecfb7.mp3",
+      "l": "audio/37e05e7d19e175.mp3"
+     },
+     {
+      "fr": "le thé",
+      "zh": "茶",
+      "py": "chá",
+      "a": "audio/816394f095b589.mp3",
+      "l": "audio/eef409300bf652.mp3"
+     },
+     {
+      "fr": "un verre",
+      "zh": "一杯",
+      "py": "yì bēi",
+      "a": "audio/95762ef7a9f42c.mp3",
+      "l": "audio/47433cc1e05ee2.mp3"
+     },
+     {
+      "fr": "une bouteille",
+      "zh": "一瓶",
+      "py": "yì píng",
+      "a": "audio/4ce4aaf239cf9a.mp3",
+      "l": "audio/dd4f4ccfd1ef86.mp3"
+     },
+     {
+      "fr": "le pain",
+      "zh": "面包",
+      "py": "miànbāo",
+      "a": "audio/296399422d9be8.mp3",
+      "l": "audio/e5b63ec8fae6a1.mp3"
+     },
+     {
+      "fr": "le fromage",
+      "zh": "奶酪",
+      "py": "nǎilào",
+      "a": "audio/8be7abcffcce83.mp3",
+      "l": "audio/184c19c16e312e.mp3"
+     },
+     {
+      "fr": "la viande",
+      "zh": "肉",
+      "py": "ròu",
+      "a": "audio/33afaa18b5950d.mp3",
+      "l": "audio/6ca5677bc5c0ad.mp3"
+     },
+     {
+      "fr": "le poulet",
+      "zh": "鸡肉",
+      "py": "jīròu",
+      "a": "audio/74689a540637ec.mp3",
+      "l": "audio/07f7b3870ec532.mp3"
+     },
+     {
+      "fr": "le poisson",
+      "zh": "鱼",
+      "py": "yú",
+      "a": "audio/e4e65684be0d08.mp3",
+      "l": "audio/f2b3d6658d8129.mp3"
+     },
+     {
+      "fr": "les légumes",
+      "zh": "蔬菜",
+      "py": "shūcài",
+      "a": "audio/b494f231a67974.mp3",
+      "l": "audio/3bca7cba021103.mp3"
+     },
+     {
+      "fr": "la salade",
+      "zh": "沙拉；生菜",
+      "py": "shālā; shēngcài",
+      "a": "audio/0206d5a50644ef.mp3",
+      "l": "audio/69db579b540052.mp3"
+     },
+     {
+      "fr": "les frites",
+      "zh": "薯条",
+      "py": "shǔtiáo",
+      "a": "audio/871501ae63ead2.mp3",
+      "l": "audio/6d8c449b38175b.mp3"
+     },
+     {
+      "fr": "le gâteau",
+      "zh": "蛋糕",
+      "py": "dàngāo",
+      "a": "audio/43f383ae19f5f5.mp3",
+      "l": "audio/f23a76188b3c19.mp3"
+     },
+     {
+      "fr": "la glace",
+      "zh": "冰淇淋",
+      "py": "bīngqílín",
+      "a": "audio/4404fae2048e33.mp3",
+      "l": "audio/8281a78a9e86bd.mp3"
+     },
+     {
+      "fr": "sucré / salé",
+      "dire": "sucré, salé",
+      "zh": "甜的 / 咸的",
+      "py": "tián de / xián de",
+      "a": "audio/ae99eaa5876838.mp3",
+      "l": "audio/8131c3557a2496.mp3"
+     },
+     {
+      "fr": "épicé",
+      "zh": "辣的",
+      "py": "là de",
+      "a": "audio/7123b85b2c1528.mp3",
+      "l": "audio/72788b9c7a415a.mp3"
+     },
+     {
+      "fr": "cher / pas cher",
+      "dire": "cher, pas cher",
+      "zh": "贵 / 不贵",
+      "py": "guì / bú guì",
+      "a": "audio/4ee7fa21458b31.mp3",
+      "l": "audio/d0e839301c2f2a.mp3"
+     },
+     {
+      "fr": "Bon appétit !",
+      "zh": "祝你胃口好！",
+      "py": "zhù nǐ wèikǒu hǎo",
+      "a": "audio/4586cc83fd1b81.mp3",
+      "l": "audio/74d9f5289187c4.mp3"
+     }
+    ]
+   }
+  ],
+  "dialogues": [
+   {
+    "titre": {
+     "fr": "Tu es libre ce soir ?",
+     "zh": "你今晚有空吗？"
+    },
+    "roles": {
+     "C": {
+      "nom": "Camille",
+      "voix": "F2"
+     },
+     "L": {
+      "nom": "Lin",
+      "voix": "F"
+     }
+    },
+    "eleve": "L",
+    "lignes": [
+     {
+      "qui": "C",
+      "fr": "Salut Lin ! Comment tu vas ?",
+      "zh": "嗨，琳！你好吗？",
+      "py": "hāi, Lín! nǐ hǎo ma",
+      "a": "audio/059ab7f12d6349.mp3",
+      "l": "audio/4a45b7c5af568b.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Salut Camille ! Ça va bien, merci. Et toi ?",
+      "zh": "嗨，卡米耶！我很好，谢谢。你呢？",
+      "py": "hāi, Kǎmǐyē! wǒ hěn hǎo, xièxie. nǐ ne",
+      "a": "audio/305b0ccea3b506.mp3",
+      "l": "audio/bb3c1a8eea6dda.mp3"
+     },
+     {
+      "qui": "C",
+      "fr": "Très bien ! Dis, tu fais quoi ce soir ?",
+      "zh": "很好！对了，你今晚做什么？",
+      "py": "hěn hǎo! duì le, nǐ jīnwǎn zuò shénme",
+      "a": "audio/e93b22e60b1844.mp3",
+      "l": "audio/287a6bbc5bb29b.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Rien de spécial. Pourquoi ?",
+      "zh": "没什么特别的。怎么了？",
+      "py": "méi shénme tèbié de. zěnme le",
+      "a": "audio/8b3c1dba74cd75.mp3",
+      "l": "audio/be2ce71b20b22f.mp3"
+     },
+     {
+      "qui": "C",
+      "fr": "Tu es libre ? On va au restaurant ?",
+      "zh": "你有空吗？我们去餐厅吧？",
+      "py": "nǐ yǒu kòng ma? wǒmen qù cāntīng ba",
+      "a": "audio/41af210f6da6ce.mp3",
+      "l": "audio/b745bed17a97b2.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Oui, avec plaisir ! Quel restaurant ?",
+      "zh": "好啊，很乐意！去哪家餐厅？",
+      "py": "hǎo a, hěn lèyì! qù nǎ jiā cāntīng",
+      "a": "audio/721d892c3cb20c.mp3",
+      "l": "audio/2a5100dcc21b51.mp3"
+     },
+     {
+      "qui": "C",
+      "fr": "Tu aimes la cuisine lyonnaise ?",
+      "zh": "你喜欢里昂菜吗？",
+      "py": "nǐ xǐhuan Lǐ'áng cài ma",
+      "a": "audio/0d377d0ff02df5.mp3",
+      "l": "audio/8e4655e46b10a9.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Je ne connais pas bien, mais j'adore la cuisine française. C'est la meilleure au monde !",
+      "zh": "我不太了解，但是我特别喜欢法国菜。它是世界上最好的！",
+      "py": "wǒ bú tài liǎojiě, dànshì wǒ tèbié xǐhuan Fǎguó cài. tā shì shìjiè shang zuì hǎo de",
+      "a": "audio/87eb24141306e4.mp3",
+      "l": "audio/4e6b7d145d6aaf.mp3"
+     },
+     {
+      "qui": "C",
+      "fr": "Alors on va dans un bouchon. C'est mon restaurant préféré !",
+      "zh": "那我们去一家传统小餐馆。那是我最喜欢的餐厅！",
+      "py": "nà wǒmen qù yì jiā chuántǒng xiǎo cānguǎn. nà shì wǒ zuì xǐhuan de cāntīng",
+      "a": "audio/06c57bf37d9645.mp3",
+      "l": "audio/bc3b95fdf010e2.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Super ! On se retrouve à quelle heure ?",
+      "zh": "太好了！我们几点见面？",
+      "py": "tài hǎo le! wǒmen jǐ diǎn jiànmiàn",
+      "a": "audio/942fad4ea9907a.mp3",
+      "l": "audio/a3e2cefb318ec7.mp3"
+     },
+     {
+      "qui": "C",
+      "fr": "À huit heures, devant le restaurant. Ça te va ?",
+      "zh": "八点，在餐厅门口。可以吗？",
+      "py": "bā diǎn, zài cāntīng ménkǒu. kěyǐ ma",
+      "a": "audio/02758f05265bd9.mp3",
+      "l": "audio/496997b00a756c.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Parfait ! Je réserve une table ?",
+      "zh": "好极了！我来订位吗？",
+      "py": "hǎo jí le! wǒ lái dìng wèi ma",
+      "a": "audio/362056412c9eb6.mp3",
+      "l": "audio/7059e8e7ab5f9f.mp3"
+     },
+     {
+      "qui": "C",
+      "fr": "Non, c'est bon, je réserve pour deux.",
+      "zh": "不用，我来订两个人的位子。",
+      "py": "bú yòng, wǒ lái dìng liǎng gè rén de wèizi",
+      "a": "audio/791e7606745229.mp3",
+      "l": "audio/6cdd2568bbe820.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Merci, Camille ! À ce soir !",
+      "zh": "谢谢你，卡米耶！今晚见！",
+      "py": "xièxie nǐ, Kǎmǐyē! jīnwǎn jiàn",
+      "a": "audio/8e71e3c2fb3fb7.mp3",
+      "l": "audio/4fd44a3e8f1c99.mp3"
+     },
+     {
+      "qui": "C",
+      "fr": "À ce soir !",
+      "zh": "今晚见！",
+      "py": "jīnwǎn jiàn",
+      "a": "audio/82540e4ed418f9.mp3",
+      "l": "audio/56c472d353f9cd.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Au restaurant",
+     "zh": "在餐厅"
+    },
+    "roles": {
+     "S": {
+      "nom": "Serveur",
+      "voix": "H2"
+     },
+     "C": {
+      "nom": "Camille",
+      "voix": "F2"
+     },
+     "L": {
+      "nom": "Lin",
+      "voix": "F"
+     }
+    },
+    "eleve": "L",
+    "lignes": [
+     {
+      "qui": "S",
+      "fr": "Bonsoir mesdames ! Vous avez une réservation ?",
+      "zh": "两位女士晚上好！你们订位了吗？",
+      "py": "liǎng wèi nǚshì wǎnshang hǎo! nǐmen dìng wèi le ma",
+      "a": "audio/22467174508bd8.mp3",
+      "l": "audio/fef9dfbebb1265.mp3"
+     },
+     {
+      "qui": "C",
+      "fr": "Bonsoir. Oui, au nom de Martin, pour deux personnes.",
+      "zh": "晚上好。订了，用马丁的名字，两个人。",
+      "py": "wǎnshang hǎo. dìng le, yòng Mǎdīng de míngzi, liǎng gè rén",
+      "a": "audio/c6f81ec852168c.mp3",
+      "l": "audio/ddc7a4d8218d5d.mp3"
+     },
+     {
+      "qui": "S",
+      "fr": "Très bien, suivez-moi. Voici la carte.",
+      "zh": "好的，请跟我来。这是菜单。",
+      "py": "hǎo de, qǐng gēn wǒ lái. zhè shì càidān",
+      "a": "audio/985b685875ed1b.mp3",
+      "l": "audio/88b01725d0141b.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Merci. Qu'est-ce que vous nous conseillez ?",
+      "zh": "谢谢。您推荐什么？",
+      "py": "xièxie. nín tuījiàn shénme",
+      "a": "audio/432d5570e20c3c.mp3",
+      "l": "audio/a77b0eae9c8330.mp3"
+     },
+     {
+      "qui": "S",
+      "fr": "Le plat du jour : du poulet à la crème. C'est délicieux !",
+      "zh": "今日特色菜是奶油鸡。非常好吃！",
+      "py": "jīnrì tèsè cài shì nǎiyóu jī. fēicháng hǎochī",
+      "a": "audio/6253fdc9aa64f6.mp3",
+      "l": "audio/2f28de3265e484.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Alors je voudrais le plat du jour, s'il vous plaît.",
+      "zh": "那我要今日特色菜，谢谢。",
+      "py": "nà wǒ yào jīnrì tèsè cài, xièxie",
+      "a": "audio/fe09a3d608d32a.mp3",
+      "l": "audio/6e07ab0d0b8307.mp3"
+     },
+     {
+      "qui": "C",
+      "fr": "Et pour moi, le poisson avec des légumes.",
+      "zh": "我要鱼配蔬菜。",
+      "py": "wǒ yào yú pèi shūcài",
+      "a": "audio/1e4041cf468595.mp3",
+      "l": "audio/b60c5fb125d2d6.mp3"
+     },
+     {
+      "qui": "S",
+      "fr": "Et comme boisson ?",
+      "zh": "饮料要什么？",
+      "py": "yǐnliào yào shénme",
+      "a": "audio/dab01e5443e8bb.mp3",
+      "l": "audio/e89b6bddaa4d82.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "J'aime boire du vin blanc. Un verre de vin blanc, s'il vous plaît.",
+      "zh": "我喜欢喝白葡萄酒。请来一杯白葡萄酒。",
+      "py": "wǒ xǐhuan hē bái pútáojiǔ. qǐng lái yì bēi bái pútáojiǔ",
+      "a": "audio/e84347e7e90201.mp3",
+      "l": "audio/6814e625bd66ce.mp3"
+     },
+     {
+      "qui": "C",
+      "fr": "Moi aussi. Et une carafe d'eau, s'il vous plaît.",
+      "zh": "我也一样。再来一壶水，谢谢。",
+      "py": "wǒ yě yíyàng. zài lái yì hú shuǐ, xièxie",
+      "a": "audio/f1e4f8b155024e.mp3",
+      "l": "audio/d05e837a428269.mp3"
+     },
+     {
+      "qui": "S",
+      "fr": "Voilà ! Bon appétit !",
+      "zh": "菜来了！祝你们胃口好！",
+      "py": "cài lái le! zhù nǐmen wèikǒu hǎo",
+      "a": "audio/ea7b289b550830.mp3",
+      "l": "audio/0089cfa5752281.mp3"
+     },
+     {
+      "qui": "C",
+      "fr": "Alors, tu aimes ?",
+      "zh": "怎么样，你喜欢吗？",
+      "py": "zěnmeyàng, nǐ xǐhuan ma",
+      "a": "audio/691cdb45ae3cac.mp3",
+      "l": "audio/9282aa1a08349f.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "J'adore ! C'est délicieux !",
+      "zh": "我太喜欢了！真好吃！",
+      "py": "wǒ tài xǐhuan le! zhēn hǎochī",
+      "a": "audio/66a2b48683770f.mp3",
+      "l": "audio/483d471676c6b9.mp3"
+     },
+     {
+      "qui": "S",
+      "fr": "Vous prenez un dessert ?",
+      "zh": "你们要甜点吗？",
+      "py": "nǐmen yào tiándiǎn ma",
+      "a": "audio/36d47c6839e60e.mp3",
+      "l": "audio/689ff3adfba768.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Non merci. L'addition, s'il vous plaît.",
+      "zh": "不用了，谢谢。请结账。",
+      "py": "bú yòng le, xièxie. qǐng jiézhàng",
+      "a": "audio/9aa2929794582c.mp3",
+      "l": "audio/4c4763086f3387.mp3"
+     },
+     {
+      "qui": "S",
+      "fr": "Voilà. Vous payez par carte ?",
+      "zh": "给您账单。你们刷卡吗？",
+      "py": "gěi nín zhàngdān. nǐmen shuākǎ ma",
+      "a": "audio/ae43551a6222b7.mp3",
+      "l": "audio/ff7145b9baa189.mp3"
+     },
+     {
+      "qui": "C",
+      "fr": "Oui, par carte.",
+      "zh": "对，刷卡。",
+      "py": "duì, shuākǎ",
+      "a": "audio/cbd82954537b3c.mp3",
+      "l": "audio/3538c89a5ffc60.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Merci, c'était très bon !",
+      "zh": "谢谢，菜很好吃！",
+      "py": "xièxie, cài hěn hǎochī",
+      "a": "audio/83bf10b6edf69d.mp3",
+      "l": "audio/49b65cd7606100.mp3"
+     },
+     {
+      "qui": "S",
+      "fr": "Merci à vous. Bonne soirée !",
+      "zh": "也谢谢你们。祝你们晚上愉快！",
+      "py": "yě xièxie nǐmen. zhù nǐmen wǎnshang yúkuài",
+      "a": "audio/08d2fad83492fd.mp3",
+      "l": "audio/6e5811d73e79b2.mp3"
+     }
+    ]
+   }
+  ],
+  "exercices": [
+   {
+    "titre": {
+     "fr": "Aller ou faire ?",
+     "zh": "aller 还是 faire？"
+    },
+    "consigne": {
+     "fr": "Choisis la bonne forme du verbe.",
+     "zh": "选择正确的动词形式。"
+    },
+    "items": [
+     {
+      "fr": "Tu ▢ quoi ce soir ?",
+      "rep": "fais",
+      "opts": [
+       "fais",
+       "vas",
+       "fait",
+       "faites"
+      ],
+      "zh": "你今晚做什么？",
+      "dire": "Tu fais quoi ce soir ?",
+      "a": "audio/e8afd608f8e7f0.mp3",
+      "l": "audio/e059cdcc4cbeb0.mp3"
+     },
+     {
+      "fr": "On ▢ au restaurant ?",
+      "rep": "va",
+      "opts": [
+       "va",
+       "fait",
+       "vas",
+       "allons"
+      ],
+      "zh": "我们去餐厅吧？",
+      "note": {
+       "zh": "on 的动词变位和 il / elle 一样：on va。",
+       "fr": "on se conjugue comme il : on va."
+      },
+      "dire": "On va au restaurant ?",
+      "a": "audio/bf28142ef326b2.mp3",
+      "l": "audio/12755966c81415.mp3"
+     },
+     {
+      "fr": "Nous ▢ une fête samedi.",
+      "rep": "faisons",
+      "opts": [
+       "faisons",
+       "allons",
+       "faites",
+       "font"
+      ],
+      "zh": "我们星期六办一个聚会。",
+      "dire": "Nous faisons une fête samedi.",
+      "a": "audio/a3e8b14822639f.mp3",
+      "l": "audio/6033f0cfdefe67.mp3"
+     },
+     {
+      "fr": "Ils ▢ au cinéma.",
+      "rep": "vont",
+      "opts": [
+       "vont",
+       "font",
+       "va",
+       "allez"
+      ],
+      "zh": "他们去电影院。",
+      "dire": "Ils vont au cinéma.",
+      "a": "audio/1a137a052ff053.mp3",
+      "l": "audio/294af5951959aa.mp3"
+     },
+     {
+      "fr": "Je ▢ bien, merci.",
+      "rep": "vais",
+      "opts": [
+       "vais",
+       "fais",
+       "va",
+       "vas"
+      ],
+      "zh": "我很好，谢谢。",
+      "note": {
+       "zh": "问候用 aller：Comment tu vas ? — Je vais bien.",
+       "fr": "Pour les nouvelles, on utilise aller."
+      },
+      "dire": "Je vais bien, merci.",
+      "a": "audio/9d22b4b7d70ab2.mp3",
+      "l": "audio/87c98e9a09fbcb.mp3"
+     },
+     {
+      "fr": "Vous ▢ quoi ce week-end ?",
+      "rep": "faites",
+      "opts": [
+       "faites",
+       "faisez",
+       "allez",
+       "fait"
+      ],
+      "zh": "你们这个周末做什么？",
+      "note": {
+       "zh": "vous faites，没有 faisez 这个形式！",
+       "fr": "vous faites — « faisez » n'existe pas !"
+      },
+      "dire": "Vous faites quoi ce week-end ?",
+      "a": "audio/a2b927e61506cd.mp3",
+      "l": "audio/f473df441b5cac.mp3"
+     },
+     {
+      "fr": "Paul ▢ la cuisine.",
+      "rep": "fait",
+      "opts": [
+       "fait",
+       "va",
+       "fais",
+       "font"
+      ],
+      "zh": "保罗做饭。",
+      "dire": "Paul fait la cuisine.",
+      "a": "audio/0ade24445887a8.mp3",
+      "l": "audio/e1331a7116178b.mp3"
+     },
+     {
+      "fr": "Comment ▢-vous ?",
+      "rep": "allez",
+      "opts": [
+       "allez",
+       "faites",
+       "vont",
+       "allons"
+      ],
+      "zh": "您好吗？",
+      "dire": "Comment allez-vous ?",
+      "a": "audio/277aec04b7b201.mp3",
+      "l": "audio/5fbcf588c1f708.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Au, à la, à l', aux ou chez ?",
+     "zh": "au、à la、à l'、aux 还是 chez？"
+    },
+    "consigne": {
+     "fr": "Complète avec la bonne préposition.",
+     "zh": "选出正确的介词。"
+    },
+    "items": [
+     {
+      "fr": "Je vais ▢ restaurant.",
+      "rep": "au",
+      "opts": [
+       "au",
+       "à la",
+       "à l'",
+       "aux"
+      ],
+      "zh": "我去餐厅。",
+      "note": {
+       "zh": "restaurant 是阳性：à + le = au。",
+       "fr": "à + le = au"
+      },
+      "dire": "Je vais au restaurant.",
+      "a": "audio/0e3230542f50e5.mp3",
+      "l": "audio/b1b1daea6f6cff.mp3"
+     },
+     {
+      "fr": "On va ▢ fête de Camille ?",
+      "rep": "à la",
+      "opts": [
+       "à la",
+       "au",
+       "aux",
+       "chez"
+      ],
+      "zh": "我们去卡米耶的聚会吧？",
+      "dire": "On va à la fête de Camille ?",
+      "a": "audio/f6198ecd52ce6e.mp3",
+      "l": "audio/f20fec5a27c74e.mp3"
+     },
+     {
+      "fr": "Tu vas ▢ cinéma ce soir ?",
+      "rep": "au",
+      "opts": [
+       "au",
+       "à la",
+       "chez",
+       "à l'"
+      ],
+      "zh": "你今晚去电影院吗？",
+      "dire": "Tu vas au cinéma ce soir ?",
+      "a": "audio/a7f225cada5f93.mp3",
+      "l": "audio/ec6e91eea49974.mp3"
+     },
+     {
+      "fr": "Elles vont ▢ Camille.",
+      "rep": "chez",
+      "opts": [
+       "chez",
+       "à la",
+       "au",
+       "aux"
+      ],
+      "zh": "她们去卡米耶家。",
+      "note": {
+       "zh": "去某人家里用 chez。",
+       "fr": "Chez + une personne."
+      },
+      "dire": "Elles vont chez Camille.",
+      "a": "audio/f72df3fb3db5c7.mp3",
+      "l": "audio/34d54ec018a0ba.mp3"
+     },
+     {
+      "fr": "Je vais ▢ anniversaire de Paul.",
+      "rep": "à l'",
+      "opts": [
+       "à l'",
+       "au",
+       "à la",
+       "aux"
+      ],
+      "zh": "我去参加保罗的生日会。",
+      "note": {
+       "zh": "anniversaire 以元音开头：à l'。",
+       "fr": "Devant une voyelle : à l'."
+      },
+      "dire": "Je vais à l' anniversaire de Paul.",
+      "a": "audio/da00d33f097193.mp3",
+      "l": "audio/d69b1cf75c79a7.mp3"
+     },
+     {
+      "fr": "Excusez-moi, je vais ▢ toilettes.",
+      "rep": "aux",
+      "opts": [
+       "aux",
+       "au",
+       "à la",
+       "à l'"
+      ],
+      "zh": "不好意思，我去一下洗手间。",
+      "note": {
+       "zh": "les toilettes 是复数：à + les = aux。",
+       "fr": "à + les = aux"
+      },
+      "dire": "Excusez-moi, je vais aux toilettes.",
+      "a": "audio/98b1e2cd07a96a.mp3",
+      "l": "audio/465549e87c536b.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Le, la ou du, de la, de l' ?",
+     "zh": "le、la 还是 du、de la、de l'？"
+    },
+    "consigne": {
+     "fr": "Aimer → le, la. Boire, manger, vouloir → du, de la, de l'.",
+     "zh": "aimer 后面用 le、la；boire、manger、vouloir 后面用 du、de la、de l'。"
+    },
+    "items": [
+     {
+      "fr": "Je bois ▢ vin blanc.",
+      "rep": "du",
+      "opts": [
+       "du",
+       "le",
+       "de la",
+       "des"
+      ],
+      "zh": "我喝白葡萄酒。",
+      "dire": "Je bois du vin blanc.",
+      "a": "audio/f8b1e3a941c386.mp3",
+      "l": "audio/c9cd68fb816b97.mp3"
+     },
+     {
+      "fr": "J'aime ▢ vin blanc.",
+      "rep": "le",
+      "opts": [
+       "le",
+       "du",
+       "de",
+       "la"
+      ],
+      "zh": "我喜欢白葡萄酒。",
+      "note": {
+       "zh": "aimer 后面用 le / la / les。",
+       "fr": "Après aimer : le, la, les."
+      },
+      "dire": "J'aime le vin blanc.",
+      "a": "audio/9b5b1337c2ed09.mp3",
+      "l": "audio/1b90f40a26cc0a.mp3"
+     },
+     {
+      "fr": "Tu veux ▢ eau ?",
+      "rep": "de l'",
+      "opts": [
+       "de l'",
+       "du",
+       "de la",
+       "le"
+      ],
+      "zh": "你要喝点水吗？",
+      "dire": "Tu veux de l' eau ?",
+      "a": "audio/4b75e6829b0d43.mp3",
+      "l": "audio/42955bfdc7815e.mp3"
+     },
+     {
+      "fr": "Je ne bois pas ▢ bière.",
+      "rep": "de",
+      "opts": [
+       "de",
+       "de la",
+       "la",
+       "du"
+      ],
+      "zh": "我不喝啤酒。",
+      "note": {
+       "zh": "否定句里用 pas de。",
+       "fr": "Avec la négation : pas de."
+      },
+      "dire": "Je ne bois pas de bière.",
+      "a": "audio/631df9755641c3.mp3",
+      "l": "audio/e94dfa6b03dbd4.mp3"
+     },
+     {
+      "fr": "Il mange ▢ fromage.",
+      "rep": "du",
+      "opts": [
+       "du",
+       "le",
+       "de la",
+       "de l'"
+      ],
+      "zh": "他吃奶酪。",
+      "dire": "Il mange du fromage.",
+      "a": "audio/47c9a3342c0aaf.mp3",
+      "l": "audio/24fa3a6ac3fe9c.mp3"
+     },
+     {
+      "fr": "J'adore ▢ cuisine française.",
+      "rep": "la",
+      "opts": [
+       "la",
+       "de la",
+       "du",
+       "le"
+      ],
+      "zh": "我特别喜欢法国菜。",
+      "dire": "J'adore la cuisine française.",
+      "a": "audio/d6a7299aa355a0.mp3",
+      "l": "audio/0e57b4e66eff31.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Quel, préféré, meilleur ?",
+     "zh": "quel、préféré、meilleur"
+    },
+    "consigne": {
+     "fr": "Fais attention au masculin et au féminin.",
+     "zh": "注意阴阳性。"
+    },
+    "items": [
+     {
+      "fr": "▢ est ton restaurant préféré ?",
+      "rep": "Quel",
+      "opts": [
+       "Quel",
+       "Quelle",
+       "Quels",
+       "Quelles"
+      ],
+      "zh": "你最喜欢哪家餐厅？",
+      "dire": "Quel est ton restaurant préféré ?",
+      "a": "audio/2fc37fe6eb8f7e.mp3",
+      "l": "audio/b39bb1d52d4f5d.mp3"
+     },
+     {
+      "fr": "▢ est ta boisson préférée ?",
+      "rep": "Quelle",
+      "opts": [
+       "Quelle",
+       "Quel",
+       "Quels",
+       "Quelles"
+      ],
+      "zh": "你最喜欢喝什么？",
+      "note": {
+       "zh": "boisson 是阴性 → quelle。",
+       "fr": "boisson est féminin → quelle."
+      },
+      "dire": "Quelle est ta boisson préférée ?",
+      "a": "audio/1e5a7d3289ed29.mp3",
+      "l": "audio/feaa5ef8fb397f.mp3"
+     },
+     {
+      "fr": "Le poulet, c'est mon plat ▢.",
+      "rep": "préféré",
+      "opts": [
+       "préféré",
+       "préférée",
+       "préférés",
+       "préférées"
+      ],
+      "zh": "鸡肉是我最喜欢的菜。",
+      "dire": "Le poulet, c'est mon plat préféré.",
+      "a": "audio/4a5e2357adb296.mp3",
+      "l": "audio/7a781b20a9e324.mp3"
+     },
+     {
+      "fr": "Le thé, c'est ma boisson ▢.",
+      "rep": "préférée",
+      "opts": [
+       "préférée",
+       "préféré",
+       "préférés",
+       "préférées"
+      ],
+      "zh": "茶是我最喜欢的饮料。",
+      "dire": "Le thé, c'est ma boisson préférée.",
+      "a": "audio/293c5f76ee46ba.mp3",
+      "l": "audio/2cc3b1ae9f6db9.mp3"
+     },
+     {
+      "fr": "La cuisine française, c'est la ▢ au monde !",
+      "rep": "meilleure",
+      "opts": [
+       "meilleure",
+       "meilleur",
+       "mieux",
+       "plus bonne"
+      ],
+      "zh": "法国菜是世界上最好的！",
+      "note": {
+       "zh": "cuisine 是阴性 → la meilleure。不说 plus bonne。",
+       "fr": "la meilleure (jamais « plus bonne »)."
+      },
+      "dire": "La cuisine française, c'est la meilleure au monde !",
+      "a": "audio/5221235c850556.mp3",
+      "l": "audio/3a502510229b3e.mp3"
+     },
+     {
+      "fr": "C'est le ▢ restaurant de Lyon.",
+      "rep": "meilleur",
+      "opts": [
+       "meilleur",
+       "meilleure",
+       "mieux",
+       "plus bon"
+      ],
+      "zh": "这是里昂最好的餐厅。",
+      "dire": "C'est le meilleur restaurant de Lyon.",
+      "a": "audio/71c3edfab7b891.mp3",
+      "l": "audio/9a63d8957c4389.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Réponds à l'invitation",
+     "zh": "回答邀请"
+    },
+    "consigne": {
+     "fr": "Écoute la question et réponds à voix haute. Accepte ou refuse !",
+     "zh": "听问题，大声回答。可以接受，也可以拒绝！"
+    },
+    "voix": "F2",
+    "items": [
+     {
+      "fr": "Tu es libre ce soir ?",
+      "zh": "你今晚有空吗？",
+      "rep": {
+       "fr": "Oui, je suis libre !",
+       "zh": "有，我有空！",
+       "a": "audio/09182c02bb8a47.mp3",
+       "l": "audio/7e86aac5885f21.mp3"
+      },
+      "a": "audio/fbdc881b95e79b.mp3",
+      "l": "audio/4a2ea8235812af.mp3"
+     },
+     {
+      "fr": "On va au restaurant samedi ?",
+      "zh": "我们星期六去餐厅吧？",
+      "rep": {
+       "fr": "Oui, avec plaisir ! Bonne idée !",
+       "zh": "好啊，很乐意！好主意！",
+       "a": "audio/60780e8eb02eda.mp3",
+       "l": "audio/d1d590d695a03c.mp3"
+      },
+      "a": "audio/e839d373de6527.mp3",
+      "l": "audio/a38c791e9c25df.mp3"
+     },
+     {
+      "fr": "Tu veux venir à ma fête d'anniversaire ?",
+      "zh": "你想来参加我的生日聚会吗？",
+      "rep": {
+       "fr": "Désolée, je ne peux pas, je travaille. Une autre fois ?",
+       "zh": "对不起，我去不了，我要工作。下次吧？",
+       "a": "audio/07726bb65eea71.mp3",
+       "l": "audio/09e8bc90cf3b44.mp3"
+      },
+      "a": "audio/46495c68d70339.mp3",
+      "l": "audio/dae8c146a0361f.mp3"
+     },
+     {
+      "fr": "On se retrouve à quelle heure ?",
+      "zh": "我们几点见面？",
+      "rep": {
+       "fr": "À huit heures, devant le restaurant.",
+       "zh": "八点，在餐厅门口。",
+       "a": "audio/5d02999a1784ea.mp3",
+       "l": "audio/244767bfe776b5.mp3"
+      },
+      "a": "audio/243bfa7eca26f2.mp3",
+      "l": "audio/f1ace8824f1694.mp3"
+     },
+     {
+      "fr": "Quel est ton restaurant préféré ?",
+      "zh": "你最喜欢哪家餐厅？",
+      "rep": {
+       "fr": "Mon restaurant préféré, c'est un restaurant chinois à Dubaï.",
+       "zh": "我最喜欢的餐厅是迪拜的一家中餐厅。",
+       "a": "audio/96f504c97cb468.mp3",
+       "l": "audio/ee236deb0e83bf.mp3"
+      },
+      "a": "audio/5648790107d6fc.mp3",
+      "l": "audio/a1aae892ff4b80.mp3"
+     },
+     {
+      "fr": "Tu aimes le vin ?",
+      "zh": "你喜欢葡萄酒吗？",
+      "rep": {
+       "fr": "Oui, j'aime boire du vin blanc.",
+       "zh": "喜欢，我喜欢喝白葡萄酒。",
+       "a": "audio/a4b96d4a41967d.mp3",
+       "l": "audio/eb18ccfec9978f.mp3"
+      },
+      "a": "audio/06e2f12b51ae60.mp3",
+      "l": "audio/3052e8bcc10a54.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Au restaurant : qu'est-ce que tu dis ?",
+     "zh": "在餐厅：你怎么说？"
+    },
+    "consigne": {
+     "fr": "Lis la situation et dis la phrase en français.",
+     "zh": "看情景，用法语说出来。"
+    },
+    "voix": "H",
+    "items": [
+     {
+      "fr": "Tu veux la carte.",
+      "zh": "你想要菜单。",
+      "rep": {
+       "fr": "La carte, s'il vous plaît.",
+       "zh": "请给我菜单。",
+       "a": "audio/336c4962fc6fd5.mp3",
+       "l": "audio/edabf7e5255867.mp3"
+      },
+      "a": "audio/47f590181412ca.mp3",
+      "l": "audio/728203c52cead2.mp3"
+     },
+     {
+      "fr": "Tu veux le plat du jour.",
+      "zh": "你想点今日特色菜。",
+      "rep": {
+       "fr": "Je voudrais le plat du jour, s'il vous plaît.",
+       "zh": "请给我今日特色菜。",
+       "a": "audio/24cb687013a931.mp3",
+       "l": "audio/7c7cfa3a913029.mp3"
+      },
+      "a": "audio/cffde72184accf.mp3",
+      "l": "audio/db892868f70605.mp3"
+     },
+     {
+      "fr": "Tu veux un verre de vin blanc.",
+      "zh": "你想要一杯白葡萄酒。",
+      "rep": {
+       "fr": "Un verre de vin blanc, s'il vous plaît.",
+       "zh": "请来一杯白葡萄酒。",
+       "a": "audio/fef6275ff6e175.mp3",
+       "l": "audio/aac644e50ab77a.mp3"
+      },
+      "a": "audio/2c263421d6329c.mp3",
+      "l": "audio/de77f1c7d71cf2.mp3"
+     },
+     {
+      "fr": "Tu veux de l'eau.",
+      "zh": "你想要水。",
+      "rep": {
+       "fr": "Une carafe d'eau, s'il vous plaît.",
+       "zh": "请来一壶水。",
+       "a": "audio/bbec12bdc385f6.mp3",
+       "l": "audio/ab5bc70f70bd1e.mp3"
+      },
+      "a": "audio/2228652cc4801b.mp3",
+      "l": "audio/796a78636cf5f7.mp3"
+     },
+     {
+      "fr": "Le repas est très bon.",
+      "zh": "饭菜很好吃。",
+      "rep": {
+       "fr": "C'est délicieux !",
+       "zh": "真好吃！",
+       "a": "audio/49db8eb9e5422d.mp3",
+       "l": "audio/954566b5d10919.mp3"
+      },
+      "a": "audio/14405896ec0ca3.mp3",
+      "l": "audio/84a5ea0e12bc50.mp3"
+     },
+     {
+      "fr": "Tu veux payer.",
+      "zh": "你想结账。",
+      "rep": {
+       "fr": "L'addition, s'il vous plaît.",
+       "zh": "请结账。",
+       "a": "audio/2f9f618495ed8f.mp3",
+       "l": "audio/7c81f94242ac18.mp3"
+      },
+      "a": "audio/a2b65a485c31a9.mp3",
+      "l": "audio/2409bf579ae1a2.mp3"
+     },
+     {
+      "fr": "Tu veux payer par carte.",
+      "zh": "你想刷卡。",
+      "rep": {
+       "fr": "On peut payer par carte ?",
+       "zh": "可以刷卡吗？",
+       "a": "audio/e0e8a853bb1902.mp3",
+       "l": "audio/4a8c309859fbb3.mp3"
+      },
+      "a": "audio/3e9daa01684f7d.mp3",
+      "l": "audio/c3b7e484261162.mp3"
+     }
+    ]
+   }
+  ],
+  "prononciation": [
+   {
+    "son": "vont / font / sont / ont",
+    "conseil": {
+     "fr": "Quatre verbes très proches : ils vont (aller), ils font (faire), ils sont (être), ils ont (avoir, avec liaison en [z]).",
+     "zh": "四个很像的动词：ils vont（去）、ils font（做）、ils sont（是）、ils ont（有，要连读成 [z]）。v、f、s、z 要分清楚！"
+    },
+    "mots": [
+     {
+      "fr": "ils vont",
+      "a": "audio/5b5fba92c24f4c.mp3",
+      "l": "audio/3122eb994d21b5.mp3"
+     },
+     {
+      "fr": "ils font",
+      "a": "audio/a8ca483fef0311.mp3",
+      "l": "audio/c281e1e3d9dba7.mp3"
+     },
+     {
+      "fr": "ils sont",
+      "a": "audio/e0fcac91e37289.mp3",
+      "l": "audio/25fd06398d4f7b.mp3"
+     },
+     {
+      "fr": "ils ont",
+      "a": "audio/61889f4b06649a.mp3",
+      "l": "audio/35a94270b38f2e.mp3"
+     }
+    ]
+   },
+   {
+    "son": "-ent muet",
+    "conseil": {
+     "fr": "À la fin des verbes, -ent ne se prononce pas : ils aiment = il aime.",
+     "zh": "动词词尾的 -ent 不发音：ils aiment 和 il aime 读音一样。"
+    },
+    "mots": [
+     {
+      "fr": "ils aiment",
+      "a": "audio/285fd6fd59abc8.mp3",
+      "l": "audio/7aba7840267684.mp3"
+     },
+     {
+      "fr": "elles mangent",
+      "a": "audio/731d0483b37012.mp3",
+      "l": "audio/a856321f2fab96.mp3"
+     },
+     {
+      "fr": "ils dansent",
+      "a": "audio/1d16eb5e6984f4.mp3",
+      "l": "audio/5146754bc4439c.mp3"
+     },
+     {
+      "fr": "elles commandent",
+      "a": "audio/394591eaa2b3ab.mp3",
+      "l": "audio/42666b2084c1bd.mp3"
+     }
+    ]
+   },
+   {
+    "son": "du / de / des",
+    "conseil": {
+     "fr": "du [dy] : lèvres rondes. de [də] : bouche détendue. des [de] : sourire.",
+     "zh": "du [dy]：嘴唇圆（像“ü”）；de [də]：嘴巴放松；des [de]：嘴角向两边，像微笑。"
+    },
+    "mots": [
+     {
+      "fr": "du vin",
+      "a": "audio/2532186b0a36b3.mp3",
+      "l": "audio/d4ea4b4ef436ba.mp3"
+     },
+     {
+      "fr": "pas de vin",
+      "a": "audio/7a9f4013b6615b.mp3",
+      "l": "audio/5bc97add6c7131.mp3"
+     },
+     {
+      "fr": "des frites",
+      "a": "audio/90c84a5fe29a2a.mp3",
+      "l": "audio/c5ec1868e525ef.mp3"
+     }
+    ]
+   },
+   {
+    "son": "eu / eur",
+    "conseil": {
+     "fr": "Comme « e » mais avec les lèvres arrondies.",
+     "zh": "像发“e”的时候把嘴唇撅圆。"
+    },
+    "mots": [
+     {
+      "fr": "meilleur",
+      "a": "audio/b917f2113bdf8e.mp3",
+      "l": "audio/24a9ecefd29024.mp3"
+     },
+     {
+      "fr": "à huit heures",
+      "a": "audio/03dbaefd0d4969.mp3",
+      "l": "audio/bcbd395adb08a0.mp3"
+     },
+     {
+      "fr": "le serveur",
+      "a": "audio/cf5dc0bb057e25.mp3",
+      "l": "audio/df8d0501e421e1.mp3"
+     },
+     {
+      "fr": "deux",
+      "a": "audio/0a99ac51bd89c8.mp3",
+      "l": "audio/b313067e971197.mp3"
+     }
+    ]
+   },
+   {
+    "son": "an / on / in",
+    "conseil": {
+     "fr": "Voyelles nasales : on ne prononce pas le n.",
+     "zh": "鼻化元音：不要发出 n 的音。vin（in）、blanc（an）、bon（on）。"
+    },
+    "mots": [
+     {
+      "fr": "un vin blanc",
+      "a": "audio/45c43096de58dc.mp3",
+      "l": "audio/5e87c5c253a5ee.mp3"
+     },
+     {
+      "fr": "c'est bon",
+      "a": "audio/7688d9b1379797.mp3",
+      "l": "audio/74a590bc87c9e1.mp3"
+     },
+     {
+      "fr": "le restaurant",
+      "a": "audio/d7f51846964496.mp3",
+      "l": "audio/7b4c56f1a08c85.mp3"
+     },
+     {
+      "fr": "le pain",
+      "a": "audio/296399422d9be8.mp3",
+      "l": "audio/e5b63ec8fae6a1.mp3"
+     }
+    ]
+   }
+  ],
+  "devoirs": [
+   {
+    "fr": "Chaque jour, 10 minutes : écoute les deux dialogues et répète les phrases de Lin.",
+    "zh": "每天 10 分钟：听两段对话，跟读琳的台词。"
+   },
+   {
+    "fr": "Récite à voix haute la conjugaison de aller, faire et aimer.",
+    "zh": "大声背出 aller、faire 和 aimer 的变位。"
+   },
+   {
+    "fr": "Dans l'application, fais les exercices « Compléter », « Écouter » et « Ordre ».",
+    "zh": "在应用里做“填空”“听力”和“排序”练习。"
+   },
+   {
+    "fr": "Envoie-moi un vocal WeChat : présente ton restaurant préféré et dis ce que tu aimes boire et manger (5 phrases).",
+    "zh": "用微信给老师发一条语音：介绍你最喜欢的餐厅，说说你喜欢喝什么、吃什么（5 个句子）。"
+   },
+   {
+    "fr": "Avant le prochain cours : joue le dialogue « Au restaurant » sans regarder le texte.",
+    "zh": "下节课之前：不看文字，把“在餐厅”的对话说出来。"
+   }
+  ]
  }
 ];
