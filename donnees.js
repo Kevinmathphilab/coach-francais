@@ -5523,5 +5523,2236 @@ window.COURS = [
     "zh": "下节课之前：不看文字，把“在餐厅”的对话说出来。"
    }
   ]
+ },
+ {
+  "id": "c04",
+  "numero": 4,
+  "titre": {
+   "fr": "Se déplacer en ville",
+   "zh": "在城市里出行"
+  },
+  "resume": {
+   "fr": "Les lieux de la ville, les transports, demander son chemin et le comprendre, acheter un ticket — avec prendre, il y a, l'impératif.",
+   "zh": "城市里的地点、交通工具、问路和听懂指路、买票。学习 prendre、il y a 和命令式。"
+  },
+  "objectifs": [
+   {
+    "fr": "Nommer les lieux de la ville et les transports.",
+    "zh": "会说城市里的地点和交通工具。"
+   },
+   {
+    "fr": "Demander son chemin poliment : Excusez-moi, je cherche la gare.",
+    "zh": "会礼貌地问路：Excusez-moi, je cherche la gare.（打扰一下，我在找火车站。）"
+   },
+   {
+    "fr": "Comprendre des directions : tout droit, à droite, la deuxième rue à gauche.",
+    "zh": "能听懂指路：一直走、往右、第二条街往左。"
+   },
+   {
+    "fr": "Conjuguer prendre au présent, à toutes les personnes.",
+    "zh": "会说 prendre（乘坐、拿）现在时的全部人称变位。"
+   },
+   {
+    "fr": "Dire comment on se déplace : en bus, en métro, à pied.",
+    "zh": "会说怎么出行：坐公交、坐地铁、走路。"
+   },
+   {
+    "fr": "Situer un lieu : à côté de, en face de, près de, entre.",
+    "zh": "会说地点的位置：在……旁边、在……对面、在……附近、在……之间。"
+   },
+   {
+    "fr": "Acheter un ticket et poser des questions dans les transports.",
+    "zh": "会买票，会在交通工具上问问题。"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "la ville",
+    "zh": "城市",
+    "py": "chéngshì",
+    "a": "audio/913e9ea78511ef.mp3",
+    "l": "audio/e4d22602aa3a5e.mp3"
+   },
+   {
+    "fr": "le quartier",
+    "zh": "街区",
+    "py": "jiēqū",
+    "a": "audio/c4663e40646895.mp3",
+    "l": "audio/e49a7607154c8d.mp3"
+   },
+   {
+    "fr": "la rue",
+    "zh": "街；马路",
+    "py": "jiē; mǎlù",
+    "a": "audio/e4c29a2362059d.mp3",
+    "l": "audio/6bd7b1879c071f.mp3"
+   },
+   {
+    "fr": "la place",
+    "zh": "广场",
+    "py": "guǎngchǎng",
+    "a": "audio/141c76eb5c15f6.mp3",
+    "l": "audio/e358d1edffcca8.mp3"
+   },
+   {
+    "fr": "le carrefour",
+    "zh": "十字路口",
+    "py": "shízì lùkǒu",
+    "a": "audio/188c70882c6627.mp3",
+    "l": "audio/c7db265eeb357a.mp3"
+   },
+   {
+    "fr": "le feu (rouge)",
+    "dire": "le feu rouge",
+    "zh": "红绿灯",
+    "py": "hónglǜdēng",
+    "a": "audio/2f455a37825e82.mp3",
+    "l": "audio/ae34d5c534630a.mp3"
+   },
+   {
+    "fr": "le pont",
+    "zh": "桥",
+    "py": "qiáo",
+    "a": "audio/634f3c8ffc78e4.mp3",
+    "l": "audio/a9fcfb61ea52c4.mp3"
+   },
+   {
+    "fr": "le plan",
+    "zh": "地图（城市平面图）",
+    "py": "dìtú",
+    "a": "audio/68bf94949868d2.mp3",
+    "l": "audio/0f7a0dabb307f1.mp3"
+   },
+   {
+    "fr": "le bus",
+    "zh": "公交车",
+    "py": "gōngjiāochē",
+    "a": "audio/e7a33db283f8b5.mp3",
+    "l": "audio/83906bc6dd12cb.mp3"
+   },
+   {
+    "fr": "le métro",
+    "zh": "地铁",
+    "py": "dìtiě",
+    "a": "audio/49596c5f674e87.mp3",
+    "l": "audio/9f30a07e2961e7.mp3"
+   },
+   {
+    "fr": "le tramway",
+    "zh": "有轨电车",
+    "py": "yǒuguǐ diànchē",
+    "a": "audio/8340fa09a17bfd.mp3",
+    "l": "audio/b20d2eaae123b4.mp3"
+   },
+   {
+    "fr": "le train",
+    "zh": "火车",
+    "py": "huǒchē",
+    "a": "audio/5da53a4d9754a8.mp3",
+    "l": "audio/a211151f62872c.mp3"
+   },
+   {
+    "fr": "le taxi",
+    "zh": "出租车",
+    "py": "chūzūchē",
+    "a": "audio/a28ec296752849.mp3",
+    "l": "audio/7ea8c27c03814b.mp3"
+   },
+   {
+    "fr": "le vélo",
+    "zh": "自行车",
+    "py": "zìxíngchē",
+    "a": "audio/00f197b7c22d1b.mp3",
+    "l": "audio/18fd26bda655a6.mp3"
+   },
+   {
+    "fr": "la voiture",
+    "zh": "汽车",
+    "py": "qìchē",
+    "a": "audio/36715518f8250a.mp3",
+    "l": "audio/95fc9a7d31af7e.mp3"
+   },
+   {
+    "fr": "à pied",
+    "zh": "走路；步行",
+    "py": "zǒulù; bùxíng",
+    "a": "audio/3313db49fb2b5f.mp3",
+    "l": "audio/0f0b826f7e29a2.mp3"
+   },
+   {
+    "fr": "la ligne",
+    "zh": "（地铁、公交）线路",
+    "py": "xiànlù",
+    "a": "audio/e872a9f953af0e.mp3",
+    "l": "audio/dea3c725eae7ca.mp3"
+   },
+   {
+    "fr": "un ticket",
+    "zh": "一张票",
+    "py": "yì zhāng piào",
+    "a": "audio/9eb28202c9d966.mp3",
+    "l": "audio/8e2cb812cbc0f1.mp3"
+   },
+   {
+    "fr": "l'arrêt de bus",
+    "zh": "公交站",
+    "py": "gōngjiāo zhàn",
+    "a": "audio/9eaac3a54f3704.mp3",
+    "l": "audio/a703b14591f356.mp3"
+   },
+   {
+    "fr": "la station de métro",
+    "zh": "地铁站",
+    "py": "dìtiě zhàn",
+    "a": "audio/586355f000b03e.mp3",
+    "l": "audio/72c8f6b5718929.mp3"
+   },
+   {
+    "fr": "changer",
+    "zh": "换乘",
+    "py": "huànchéng",
+    "a": "audio/6d8a57d16833ac.mp3",
+    "l": "audio/951c8b72178790.mp3"
+   },
+   {
+    "fr": "descendre",
+    "zh": "下车",
+    "py": "xià chē",
+    "a": "audio/7a9e1fbe76cf3a.mp3",
+    "l": "audio/986768fb9c9ec2.mp3"
+   },
+   {
+    "fr": "chercher",
+    "zh": "找",
+    "py": "zhǎo",
+    "a": "audio/a2131296f3c96b.mp3",
+    "l": "audio/e86b1dee942b03.mp3"
+   },
+   {
+    "fr": "tourner",
+    "zh": "转弯",
+    "py": "zhuǎnwān",
+    "a": "audio/655bd374bb0b39.mp3",
+    "l": "audio/5f4a1396285e3f.mp3"
+   },
+   {
+    "fr": "traverser",
+    "zh": "穿过；过（马路）",
+    "py": "chuānguò; guò (mǎlù)",
+    "a": "audio/2e7e233ae07483.mp3",
+    "l": "audio/b6a526d6ae846d.mp3"
+   },
+   {
+    "fr": "à droite",
+    "zh": "往右；在右边",
+    "py": "wǎng yòu; zài yòubian",
+    "a": "audio/2ba1cc294a1361.mp3",
+    "l": "audio/7f6fe3ce706249.mp3"
+   },
+   {
+    "fr": "à gauche",
+    "zh": "往左；在左边",
+    "py": "wǎng zuǒ; zài zuǒbian",
+    "a": "audio/8a4467267439f4.mp3",
+    "l": "audio/94c610926e481f.mp3"
+   },
+   {
+    "fr": "tout droit",
+    "zh": "一直往前",
+    "py": "yìzhí wǎng qián",
+    "a": "audio/65cbddde270cb3.mp3",
+    "l": "audio/0f4b2e3dfb7efc.mp3"
+   },
+   {
+    "fr": "loin / près",
+    "dire": "loin, près",
+    "zh": "远 / 近",
+    "py": "yuǎn / jìn",
+    "a": "audio/bea296e0d1b884.mp3",
+    "l": "audio/0273382b0cc328.mp3"
+   },
+   {
+    "fr": "avant / après",
+    "dire": "avant, après",
+    "zh": "在……之前 / 在……之后",
+    "py": "zài … zhīqián / zài … zhīhòu",
+    "a": "audio/acdd49d07ae166.mp3",
+    "l": "audio/b1763fd1747db1.mp3"
+   }
+  ],
+  "notions": [
+   {
+    "titre": {
+     "fr": "Le verbe prendre au présent",
+     "zh": "动词 prendre（乘坐；拿）的现在时"
+    },
+    "texte": {
+     "fr": "Prendre sert pour les transports (prendre le bus) et pour commander (je prends un café). Attention à la prononciation : il prend [pʁɑ̃], ils prennent [pʁɛn], nous prenons [pʁənɔ̃].",
+     "zh": "prendre 用来说乘坐交通工具（prendre le bus 坐公交），也用来点东西（je prends un café 我要一杯咖啡）。注意发音：il prend [pʁɑ̃]，ils prennent [pʁɛn]，nous prenons [pʁənɔ̃]。"
+    },
+    "exemples": [
+     {
+      "forme": "je prends",
+      "fr": "Je prends le métro.",
+      "zh": "我坐地铁。",
+      "py": "wǒ zuò dìtiě",
+      "a": "audio/0a7b5ea8bccf05.mp3",
+      "l": "audio/4550421c70c2a4.mp3"
+     },
+     {
+      "forme": "tu prends",
+      "fr": "Tu prends le bus ?",
+      "zh": "你坐公交车吗？",
+      "py": "nǐ zuò gōngjiāochē ma",
+      "a": "audio/2c9daf6136259d.mp3",
+      "l": "audio/c36a6a3cb4e8e8.mp3"
+     },
+     {
+      "forme": "il prend",
+      "fr": "Il prend un taxi.",
+      "zh": "他打出租车。",
+      "py": "tā dǎ chūzūchē",
+      "a": "audio/4fecfdf5fccaf7.mp3",
+      "l": "audio/59238cea47a9b0.mp3"
+     },
+     {
+      "forme": "elle prend",
+      "fr": "Elle prend le train pour Paris.",
+      "zh": "她坐火车去巴黎。",
+      "py": "tā zuò huǒchē qù Bālí",
+      "a": "audio/152d05b5bd8b9b.mp3",
+      "l": "audio/5e5e6e23666309.mp3"
+     },
+     {
+      "forme": "nous prenons",
+      "fr": "Nous prenons le tramway.",
+      "zh": "我们坐有轨电车。",
+      "py": "wǒmen zuò yǒuguǐ diànchē",
+      "a": "audio/7c88ba28b57e09.mp3",
+      "l": "audio/b0dbd68f6f1b25.mp3"
+     },
+     {
+      "forme": "vous prenez",
+      "fr": "Vous prenez quelle ligne ?",
+      "zh": "您坐哪条线？",
+      "py": "nín zuò nǎ tiáo xiàn",
+      "a": "audio/81412ef82c75cf.mp3",
+      "l": "audio/3994457619f013.mp3"
+     },
+     {
+      "forme": "ils prennent",
+      "fr": "Ils prennent leur vélo.",
+      "zh": "他们骑自行车。",
+      "py": "tāmen qí zìxíngchē",
+      "a": "audio/71acf0026c4a21.mp3",
+      "l": "audio/db1444fd9c2085.mp3"
+     },
+     {
+      "forme": "elles prennent",
+      "fr": "Elles prennent deux tickets.",
+      "zh": "她们买两张票。",
+      "py": "tāmen mǎi liǎng zhāng piào",
+      "a": "audio/b80bce01e2df4e.mp3",
+      "l": "audio/e8de12e73359b4.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "En bus, à pied : en ou à ?",
+     "zh": "en bus、à pied：用 en 还是 à？"
+    },
+    "texte": {
+     "fr": "On est dedans → en (en bus, en métro, en voiture). On est dessus, ou on marche → à (à pied, à vélo). Avec prendre, on dit le / la : je prends le bus.",
+     "zh": "坐在交通工具里面 → 用 en（en bus、en métro、en voiture）。骑在上面或者走路 → 用 à（à pied、à vélo）。用 prendre 的时候说 le / la：je prends le bus。"
+    },
+    "table": {
+     "entetes": [
+      "en（在里面）",
+      "à（在上面 / 走路）",
+      "prendre + le / la"
+     ],
+     "lignes": [
+      [
+       "en bus, en métro",
+       "à pied",
+       "prendre le bus"
+      ],
+      [
+       "en train, en avion",
+       "à vélo",
+       "prendre le métro"
+      ],
+      [
+       "en voiture, en taxi",
+       "à moto",
+       "prendre un taxi"
+      ]
+     ]
+    },
+    "exemples": [
+     {
+      "fr": "Je vais au travail en métro.",
+      "zh": "我坐地铁去上班。",
+      "py": "wǒ zuò dìtiě qù shàngbān",
+      "a": "audio/e58e6bcf373724.mp3",
+      "l": "audio/d88547e7195df9.mp3"
+     },
+     {
+      "fr": "Elle va à l'école à pied.",
+      "zh": "她走路去学校。",
+      "py": "tā zǒulù qù xuéxiào",
+      "a": "audio/f5b6d0d378203d.mp3",
+      "l": "audio/e06f96c499f5a8.mp3"
+     },
+     {
+      "fr": "Comment tu vas au travail ?",
+      "zh": "你怎么去上班？",
+      "py": "nǐ zěnme qù shàngbān",
+      "a": "audio/67eaa07f026caa.mp3",
+      "l": "audio/a9fd2c23f830cd.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Il y a… ? Où est… ?",
+     "zh": "Il y a……？Où est……？（有……吗？……在哪里？）"
+    },
+    "texte": {
+     "fr": "Il y a = 有 (pour dire qu'une chose existe quelque part). Ne change jamais : il y a un café, il y a deux cafés. Pour un lieu précis, on demande : Où est… ? / Où sont… ?",
+     "zh": "il y a = “（某处）有……”，形式永远不变：il y a un café（有一家咖啡馆），il y a deux cafés（有两家咖啡馆）。问一个具体的地方在哪里：Où est… ?（单数）/ Où sont… ?（复数）。"
+    },
+    "exemples": [
+     {
+      "fr": "Est-ce qu'il y a une pharmacie près d'ici ?",
+      "zh": "这附近有药店吗？",
+      "py": "zhè fùjìn yǒu yàodiàn ma",
+      "a": "audio/f6d32d8330c2c1.mp3",
+      "l": "audio/9abd1c8d5c4493.mp3"
+     },
+     {
+      "fr": "Il y a une pharmacie rue Gasparin.",
+      "zh": "加斯帕兰街有一家药店。",
+      "py": "Jiāsīpàlán jiē yǒu yì jiā yàodiàn",
+      "a": "audio/4773732d578dc2.mp3",
+      "l": "audio/8e42276c564dc7.mp3"
+     },
+     {
+      "fr": "Il n'y a pas de métro ici.",
+      "zh": "这里没有地铁。",
+      "py": "zhèlǐ méiyǒu dìtiě",
+      "a": "audio/43145067fe3fd5.mp3",
+      "l": "audio/8e2f9b3b271087.mp3"
+     },
+     {
+      "fr": "Où est la gare, s'il vous plaît ?",
+      "zh": "请问火车站在哪里？",
+      "py": "qǐngwèn huǒchēzhàn zài nǎlǐ",
+      "a": "audio/96e346539de457.mp3",
+      "l": "audio/4157d2260213f5.mp3"
+     },
+     {
+      "fr": "Où sont les toilettes ?",
+      "zh": "洗手间在哪里？",
+      "py": "xǐshǒujiān zài nǎlǐ",
+      "a": "audio/0401866acf0ba1.mp3",
+      "l": "audio/6cf2b34e301811.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Situer un lieu",
+     "zh": "说明地点的位置"
+    },
+    "texte": {
+     "fr": "Beaucoup de prépositions se terminent par de. Attention : de + le = du, de + les = des. On dit à côté du parc, en face de la banque, près de l'hôpital.",
+     "zh": "很多表示位置的词组最后都有 de。注意：de + le = du，de + les = des。所以说 à côté du parc（在公园旁边）、en face de la banque（在银行对面）、près de l'hôpital（在医院附近）。"
+    },
+    "table": {
+     "entetes": [
+      "法语",
+      "中文",
+      "例句"
+     ],
+     "lignes": [
+      [
+       "à côté de",
+       "在……旁边",
+       "La boulangerie est à côté de la banque."
+      ],
+      [
+       "en face de",
+       "在……对面",
+       "La pharmacie est en face de la banque."
+      ],
+      [
+       "près de / loin de",
+       "在……附近 / 离……远",
+       "La gare est près du centre."
+      ],
+      [
+       "devant / derrière",
+       "在……前面 / 在……后面",
+       "Je t'attends devant la gare."
+      ],
+      [
+       "entre … et …",
+       "在……和……之间",
+       "Le café est entre la place et la rue du Plat."
+      ],
+      [
+       "au coin de",
+       "在……拐角",
+       "Le métro est au coin de la place."
+      ]
+     ]
+    },
+    "exemples": [
+     {
+      "fr": "La pharmacie est en face de la banque.",
+      "zh": "药店在银行对面。",
+      "py": "yàodiàn zài yínháng duìmiàn",
+      "a": "audio/83b9993ded1f71.mp3",
+      "l": "audio/df762b6dc4ef9e.mp3"
+     },
+     {
+      "fr": "Le café est à côté du parc.",
+      "zh": "咖啡馆在公园旁边。",
+      "py": "kāfēiguǎn zài gōngyuán pángbiān",
+      "a": "audio/237390854a1526.mp3",
+      "l": "audio/c8d9fd30fb507f.mp3"
+     },
+     {
+      "fr": "L'arrêt de bus est près de l'hôpital.",
+      "zh": "公交站在医院附近。",
+      "py": "gōngjiāo zhàn zài yīyuàn fùjìn",
+      "a": "audio/a1a5bd86e1fa0b.mp3",
+      "l": "audio/ced5a0f8bb96a8.mp3"
+     },
+     {
+      "fr": "Je t'attends devant la gare.",
+      "zh": "我在火车站前面等你。",
+      "py": "wǒ zài huǒchēzhàn qiánmiàn děng nǐ",
+      "a": "audio/2bb5ab2be3c40e.mp3",
+      "l": "audio/98ecc84d45b094.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Donner des directions : l'impératif",
+     "zh": "指路：命令式"
+    },
+    "texte": {
+     "fr": "Pour donner une direction, on utilise l'impératif : le verbe sans sujet. Avec vous : Allez, Tournez, Prenez. Avec tu : Va, Tourne, Prends (pas de -s pour les verbes en -er).",
+     "zh": "指路时用命令式：动词前面不加主语。对“您 / 你们”：Allez、Tournez、Prenez。对“你”：Va、Tourne、Prends（-er 动词去掉 -s）。"
+    },
+    "table": {
+     "entetes": [
+      "vous（您）",
+      "tu（你）",
+      "中文"
+     ],
+     "lignes": [
+      [
+       "Allez tout droit.",
+       "Va tout droit.",
+       "一直往前走。"
+      ],
+      [
+       "Tournez à droite.",
+       "Tourne à droite.",
+       "往右拐。"
+      ],
+      [
+       "Prenez la deuxième rue.",
+       "Prends la deuxième rue.",
+       "走第二条街。"
+      ],
+      [
+       "Continuez jusqu'à la place.",
+       "Continue jusqu'à la place.",
+       "一直走到广场。"
+      ],
+      [
+       "Traversez le pont.",
+       "Traverse le pont.",
+       "过桥。"
+      ],
+      [
+       "Descendez à Bellecour.",
+       "Descends à Bellecour.",
+       "在白莱果广场站下车。"
+      ]
+     ]
+    },
+    "exemples": [
+     {
+      "fr": "Allez tout droit jusqu'à la place.",
+      "zh": "一直往前走到广场。",
+      "py": "yìzhí wǎng qián zǒu dào guǎngchǎng",
+      "a": "audio/b063af65673222.mp3",
+      "l": "audio/9d7489c652b45f.mp3"
+     },
+     {
+      "fr": "Ensuite, tournez à gauche.",
+      "zh": "然后往左拐。",
+      "py": "ránhòu wǎng zuǒ guǎi",
+      "a": "audio/464bda7db883c1.mp3",
+      "l": "audio/74f8fe6162d027.mp3"
+     },
+     {
+      "fr": "Prenez la deuxième rue à droite.",
+      "zh": "走右边第二条街。",
+      "py": "zǒu yòubian dì èr tiáo jiē",
+      "a": "audio/5c2a71151835c7.mp3",
+      "l": "audio/f71593f917f6e7.mp3"
+     },
+     {
+      "fr": "Traversez au feu rouge.",
+      "zh": "在红绿灯那里过马路。",
+      "py": "zài hónglǜdēng nàlǐ guò mǎlù",
+      "a": "audio/6281be79f3a94c.mp3",
+      "l": "audio/0f0947e969b7ce.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Premier, deuxième… : les nombres ordinaux",
+     "zh": "第一、第二……：序数词"
+    },
+    "texte": {
+     "fr": "On ajoute -ième au nombre : deux → deuxième, trois → troisième. Exceptions : premier / première, cinq → cinquième, neuf → neuvième.",
+     "zh": "在数字后面加 -ième：deux → deuxième（第二），trois → troisième（第三）。特殊的：premier / première（第一，分阳性 / 阴性），cinq → cinquième，neuf → neuvième。"
+    },
+    "table": {
+     "entetes": [
+      "法语",
+      "中文",
+      "例子"
+     ],
+     "lignes": [
+      [
+       "premier / première",
+       "第一",
+       "la première rue"
+      ],
+      [
+       "deuxième",
+       "第二",
+       "le deuxième arrêt"
+      ],
+      [
+       "troisième",
+       "第三",
+       "la troisième station"
+      ],
+      [
+       "cinquième",
+       "第五",
+       "le cinquième étage"
+      ],
+      [
+       "dernier / dernière",
+       "最后一个",
+       "la dernière rue à gauche"
+      ]
+     ]
+    },
+    "exemples": [
+     {
+      "fr": "C'est la première rue à droite.",
+      "zh": "是右边第一条街。",
+      "py": "shì yòubian dì yī tiáo jiē",
+      "a": "audio/7b8f5359cbc176.mp3",
+      "l": "audio/35c0279b757039.mp3"
+     },
+     {
+      "fr": "Descendez au troisième arrêt.",
+      "zh": "在第三站下车。",
+      "py": "zài dì sān zhàn xià chē",
+      "a": "audio/dfa80e15dad49a.mp3",
+      "l": "audio/6dc682a20ecd09.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Demander son chemin poliment",
+     "zh": "礼貌地问路"
+    },
+    "texte": {
+     "fr": "On commence toujours par Excusez-moi ou Pardon, avec Madame ou Monsieur. Puis on dit ce qu'on cherche. Si on ne comprend pas, on demande de répéter.",
+     "zh": "问路时先说 Excusez-moi（打扰一下）或 Pardon，再加 Madame（女士）或 Monsieur（先生）。然后说你在找什么。听不懂的时候，请对方再说一遍。"
+    },
+    "table": {
+     "entetes": [
+      "意图",
+      "法语"
+     ],
+     "lignes": [
+      [
+       "开头",
+       "Excusez-moi, madame. / Pardon, monsieur."
+      ],
+      [
+       "说要找什么",
+       "Je cherche la gare. / Pour aller à la gare, s'il vous plaît ?"
+      ],
+      [
+       "问远近",
+       "C'est loin ? / C'est à combien de minutes ?"
+      ],
+      [
+       "没听懂",
+       "Vous pouvez répéter plus lentement, s'il vous plaît ?"
+      ],
+      [
+       "感谢",
+       "Merci beaucoup ! — Je vous en prie."
+      ]
+     ]
+    },
+    "exemples": [
+     {
+      "fr": "Excusez-moi, madame. Je cherche la gare.",
+      "zh": "打扰一下，女士。我在找火车站。",
+      "py": "dǎrǎo yíxià, nǚshì. wǒ zài zhǎo huǒchēzhàn",
+      "a": "audio/623a1a38e04cca.mp3",
+      "l": "audio/ad1bf3743f60cb.mp3"
+     },
+     {
+      "fr": "Pour aller à la place Bellecour, s'il vous plaît ?",
+      "zh": "请问去白莱果广场怎么走？",
+      "py": "qǐngwèn qù Báiláiguǒ guǎngchǎng zěnme zǒu",
+      "a": "audio/06b74dffccd244.mp3",
+      "l": "audio/bbe077a0c6621e.mp3"
+     },
+     {
+      "fr": "C'est loin d'ici ?",
+      "zh": "离这里远吗？",
+      "py": "lí zhèlǐ yuǎn ma",
+      "a": "audio/3fd76c728eb176.mp3",
+      "l": "audio/52174ac066c426.mp3"
+     },
+     {
+      "fr": "Je vous en prie.",
+      "zh": "不客气。",
+      "py": "bú kèqi",
+      "a": "audio/78a3c4f7635409.mp3",
+      "l": "audio/9b3ae36b5b6d14.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Il faut… : la durée et l'obligation",
+     "zh": "Il faut……：需要（多长时间）、必须"
+    },
+    "texte": {
+     "fr": "Il faut + durée = le temps nécessaire (il faut dix minutes). Il faut + verbe = ce qu'on doit faire (il faut changer). Comme il y a, il faut ne change jamais.",
+     "zh": "il faut + 时间 = 需要多长时间（il faut dix minutes 需要十分钟）。il faut + 动词原形 = 必须做什么（il faut changer 必须换乘）。和 il y a 一样，il faut 的形式永远不变。"
+    },
+    "exemples": [
+     {
+      "fr": "Il faut dix minutes à pied.",
+      "zh": "走路需要十分钟。",
+      "py": "zǒulù xūyào shí fēnzhōng",
+      "a": "audio/0944cb50d468e0.mp3",
+      "l": "audio/4c339300526e73.mp3"
+     },
+     {
+      "fr": "Il faut prendre la ligne D.",
+      "zh": "要坐 D 线。",
+      "py": "yào zuò D xiàn",
+      "a": "audio/6382c8e338ad11.mp3",
+      "l": "audio/1464ee218f1d3c.mp3"
+     },
+     {
+      "fr": "Il faut changer à Vieux Lyon.",
+      "zh": "要在老里昂站换乘。",
+      "py": "yào zài Lǎo Lǐ'áng zhàn huànchéng",
+      "a": "audio/6d8a2699d4c549.mp3",
+      "l": "audio/c34f703bd35f58.mp3"
+     },
+     {
+      "fr": "Combien de temps il faut ?",
+      "zh": "需要多长时间？",
+      "py": "xūyào duō cháng shíjiān",
+      "a": "audio/92a6a1a939fd4c.mp3",
+      "l": "audio/86a86d7c53de81.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Acheter un ticket",
+     "zh": "买票"
+    },
+    "texte": {
+     "fr": "Au guichet ou au distributeur : un ticket, un aller simple, un aller-retour. Pour le prix : C'est combien ? Ça coûte deux euros.",
+     "zh": "在售票窗口或者自动售票机：un ticket（一张票）、un aller simple（单程票）、un aller-retour（往返票）。问价钱：C'est combien ?（多少钱？）回答：Ça coûte deux euros.（两欧元。）"
+    },
+    "exemples": [
+     {
+      "fr": "Je voudrais deux tickets, s'il vous plaît.",
+      "zh": "我想要两张票，谢谢。",
+      "py": "wǒ xiǎng yào liǎng zhāng piào, xièxie",
+      "a": "audio/14c4b8093d3bff.mp3",
+      "l": "audio/f07108dd8bc869.mp3"
+     },
+     {
+      "fr": "Un aller-retour pour Paris, s'il vous plaît.",
+      "zh": "一张去巴黎的往返票，谢谢。",
+      "py": "yì zhāng qù Bālí de wǎngfǎn piào, xièxie",
+      "a": "audio/6c8e2773ac05e4.mp3",
+      "l": "audio/9522538010fac3.mp3"
+     },
+     {
+      "fr": "C'est combien ?",
+      "zh": "多少钱？",
+      "py": "duōshao qián",
+      "a": "audio/f722136a1a3103.mp3",
+      "l": "audio/8bc5fa0ea34653.mp3"
+     },
+     {
+      "fr": "Le prochain bus est à quelle heure ?",
+      "zh": "下一班公交车几点？",
+      "py": "xià yì bān gōngjiāochē jǐ diǎn",
+      "a": "audio/7c222f0bf520e8.mp3",
+      "l": "audio/6207efeb3d080c.mp3"
+     }
+    ]
+   }
+  ],
+  "groupes": [
+   {
+    "titre": {
+     "fr": "Demander son chemin",
+     "zh": "问路"
+    },
+    "voix": "F",
+    "items": [
+     {
+      "fr": "Excusez-moi, monsieur.",
+      "zh": "打扰一下，先生。",
+      "py": "dǎrǎo yíxià, xiānsheng",
+      "a": "audio/565523ff775432.mp3",
+      "l": "audio/27c5c4b21df932.mp3"
+     },
+     {
+      "fr": "Je cherche la station de métro.",
+      "zh": "我在找地铁站。",
+      "py": "wǒ zài zhǎo dìtiě zhàn",
+      "a": "audio/98bdf2cf0feba8.mp3",
+      "l": "audio/100fa571e691f8.mp3"
+     },
+     {
+      "fr": "Est-ce qu'il y a une pharmacie près d'ici ?",
+      "zh": "这附近有药店吗？",
+      "py": "zhè fùjìn yǒu yàodiàn ma",
+      "a": "audio/f6d32d8330c2c1.mp3",
+      "l": "audio/9abd1c8d5c4493.mp3"
+     },
+     {
+      "fr": "Où est l'arrêt de bus, s'il vous plaît ?",
+      "zh": "请问公交站在哪里？",
+      "py": "qǐngwèn gōngjiāo zhàn zài nǎlǐ",
+      "a": "audio/400fa0e5ac624f.mp3",
+      "l": "audio/1e307566e9857b.mp3"
+     },
+     {
+      "fr": "Pour aller à la gare, s'il vous plaît ?",
+      "zh": "请问去火车站怎么走？",
+      "py": "qǐngwèn qù huǒchēzhàn zěnme zǒu",
+      "a": "audio/70c32c5717358e.mp3",
+      "l": "audio/ecc6635b74945a.mp3"
+     },
+     {
+      "fr": "C'est loin d'ici ?",
+      "zh": "离这里远吗？",
+      "py": "lí zhèlǐ yuǎn ma",
+      "a": "audio/3fd76c728eb176.mp3",
+      "l": "audio/52174ac066c426.mp3"
+     },
+     {
+      "fr": "C'est à combien de minutes à pied ?",
+      "zh": "走路要几分钟？",
+      "py": "zǒulù yào jǐ fēnzhōng",
+      "a": "audio/e66033cb6ae482.mp3",
+      "l": "audio/a81abf0e153707.mp3"
+     },
+     {
+      "fr": "Vous pouvez répéter plus lentement, s'il vous plaît ?",
+      "zh": "您可以说慢一点，再说一遍吗？",
+      "py": "nín kěyǐ shuō màn yìdiǎn, zài shuō yí biàn ma",
+      "a": "audio/5fd4c9bdb720d8.mp3",
+      "l": "audio/ddac6f9139590d.mp3"
+     },
+     {
+      "fr": "Vous pouvez me montrer sur le plan ?",
+      "zh": "您可以在地图上指给我看吗？",
+      "py": "nín kěyǐ zài dìtú shang zhǐ gěi wǒ kàn ma",
+      "a": "audio/c16c0b7cfe686a.mp3",
+      "l": "audio/d2877802487df9.mp3"
+     },
+     {
+      "fr": "Merci beaucoup, bonne journée !",
+      "zh": "非常感谢，祝您今天愉快！",
+      "py": "fēicháng gǎnxiè, zhù nín jīntiān yúkuài",
+      "a": "audio/17c579dda5a916.mp3",
+      "l": "audio/85eef54016fccd.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Comprendre les directions",
+     "zh": "听懂指路"
+    },
+    "voix": "H2",
+    "items": [
+     {
+      "fr": "C'est tout près.",
+      "zh": "很近。",
+      "py": "hěn jìn",
+      "a": "audio/f7f34b163d7d6a.mp3",
+      "l": "audio/b3e1561e1fb98c.mp3"
+     },
+     {
+      "fr": "C'est assez loin. Prenez le bus.",
+      "zh": "有点远。您坐公交车吧。",
+      "py": "yǒudiǎn yuǎn. nín zuò gōngjiāochē ba",
+      "a": "audio/3f5ae1dce3c221.mp3",
+      "l": "audio/302b32e3e83526.mp3"
+     },
+     {
+      "fr": "Allez tout droit.",
+      "zh": "一直往前走。",
+      "py": "yìzhí wǎng qián zǒu",
+      "a": "audio/a3e51133911506.mp3",
+      "l": "audio/1eb97a50f24dff.mp3"
+     },
+     {
+      "fr": "Tournez à droite au carrefour.",
+      "zh": "在十字路口往右拐。",
+      "py": "zài shízì lùkǒu wǎng yòu guǎi",
+      "a": "audio/7cfef894313625.mp3",
+      "l": "audio/e8703f73348c2d.mp3"
+     },
+     {
+      "fr": "Prenez la première rue à gauche.",
+      "zh": "走左边第一条街。",
+      "py": "zǒu zuǒbian dì yī tiáo jiē",
+      "a": "audio/ba44d3f1c6ac53.mp3",
+      "l": "audio/31ff6d27503d2a.mp3"
+     },
+     {
+      "fr": "Continuez jusqu'au feu rouge.",
+      "zh": "一直走到红绿灯。",
+      "py": "yìzhí zǒu dào hónglǜdēng",
+      "a": "audio/4967a434c4f5c6.mp3",
+      "l": "audio/9989b2ca067bfd.mp3"
+     },
+     {
+      "fr": "Traversez la place.",
+      "zh": "穿过广场。",
+      "py": "chuānguò guǎngchǎng",
+      "a": "audio/4433c36217f397.mp3",
+      "l": "audio/9bbecee8c4154a.mp3"
+     },
+     {
+      "fr": "C'est sur votre droite.",
+      "zh": "在您的右边。",
+      "py": "zài nín de yòubian",
+      "a": "audio/3e3ed23f6b0c38.mp3",
+      "l": "audio/de8ea1a326ed66.mp3"
+     },
+     {
+      "fr": "C'est en face de la banque.",
+      "zh": "在银行对面。",
+      "py": "zài yínháng duìmiàn",
+      "a": "audio/085c47d8447114.mp3",
+      "l": "audio/97ed7b76e19df6.mp3"
+     },
+     {
+      "fr": "Vous ne pouvez pas vous tromper !",
+      "zh": "您不会走错的！",
+      "py": "nín bú huì zǒu cuò de",
+      "a": "audio/b905afb4a2998d.mp3",
+      "l": "audio/9045e6528dbba3.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Dans les transports",
+     "zh": "坐公共交通"
+    },
+    "voix": "F",
+    "items": [
+     {
+      "fr": "Je voudrais un ticket, s'il vous plaît.",
+      "zh": "我想要一张票，谢谢。",
+      "py": "wǒ xiǎng yào yì zhāng piào, xièxie",
+      "a": "audio/9ed3254e3a1316.mp3",
+      "l": "audio/42943487b1178d.mp3"
+     },
+     {
+      "fr": "C'est quelle ligne pour aller à Bellecour ?",
+      "zh": "去白莱果广场坐哪条线？",
+      "py": "qù Báiláiguǒ guǎngchǎng zuò nǎ tiáo xiàn",
+      "a": "audio/89af3701dfa43e.mp3",
+      "l": "audio/44288191fa2c8d.mp3"
+     },
+     {
+      "fr": "Il faut changer ?",
+      "zh": "要换乘吗？",
+      "py": "yào huànchéng ma",
+      "a": "audio/920338a35e9598.mp3",
+      "l": "audio/ace7326c71d47f.mp3"
+     },
+     {
+      "fr": "C'est le bon bus pour la gare ?",
+      "zh": "这是去火车站的车吗？",
+      "py": "zhè shì qù huǒchēzhàn de chē ma",
+      "a": "audio/a5916ca01ae736.mp3",
+      "l": "audio/32fed1eb6d173a.mp3"
+     },
+     {
+      "fr": "Le bus passe toutes les dix minutes.",
+      "zh": "公交车每十分钟一班。",
+      "py": "gōngjiāochē měi shí fēnzhōng yì bān",
+      "voix": "H",
+      "a": "audio/96626db531f468.mp3",
+      "l": "audio/d4db046e896d70.mp3"
+     },
+     {
+      "fr": "Je descends au prochain arrêt.",
+      "zh": "我在下一站下车。",
+      "py": "wǒ zài xià yí zhàn xià chē",
+      "a": "audio/2ef8b03f1d620d.mp3",
+      "l": "audio/2947d48da90705.mp3"
+     },
+     {
+      "fr": "Pardon, je descends !",
+      "zh": "不好意思，我要下车！",
+      "py": "bù hǎoyìsi, wǒ yào xià chē",
+      "a": "audio/08ec28f30488bd.mp3",
+      "l": "audio/cb83973e7b3a32.mp3"
+     },
+     {
+      "fr": "Cette place est libre ?",
+      "zh": "这个座位有人吗？",
+      "py": "zhège zuòwèi yǒu rén ma",
+      "a": "audio/7555a228fa3930.mp3",
+      "l": "audio/6ffb28961381fc.mp3"
+     },
+     {
+      "fr": "Je vais à l'aéroport en taxi.",
+      "zh": "我坐出租车去机场。",
+      "py": "wǒ zuò chūzūchē qù jīchǎng",
+      "a": "audio/832cf38badcda8.mp3",
+      "l": "audio/49d1a0a8daf69b.mp3"
+     },
+     {
+      "fr": "À Dubaï, je prends souvent le métro.",
+      "zh": "在迪拜，我经常坐地铁。",
+      "py": "zài Díbài, wǒ jīngcháng zuò dìtiě",
+      "a": "audio/997d0918a0bc4f.mp3",
+      "l": "audio/eee1d639f5c471.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Les lieux de la ville",
+     "zh": "城市里的地点"
+    },
+    "voix": "F",
+    "colonnes": 2,
+    "pratique": false,
+    "items": [
+     {
+      "fr": "la gare",
+      "zh": "火车站",
+      "py": "huǒchēzhàn",
+      "a": "audio/f66a886c7481ac.mp3",
+      "l": "audio/8efd6f351a2475.mp3"
+     },
+     {
+      "fr": "l'aéroport",
+      "zh": "机场",
+      "py": "jīchǎng",
+      "a": "audio/3ad9b1ad5c0234.mp3",
+      "l": "audio/8735ab48960c5e.mp3"
+     },
+     {
+      "fr": "la pharmacie",
+      "zh": "药店",
+      "py": "yàodiàn",
+      "a": "audio/6016254beac9ad.mp3",
+      "l": "audio/3742c579726fd5.mp3"
+     },
+     {
+      "fr": "l'hôpital",
+      "zh": "医院",
+      "py": "yīyuàn",
+      "a": "audio/b9f0d636aa2bd9.mp3",
+      "l": "audio/ebac5daa3db6ad.mp3"
+     },
+     {
+      "fr": "la banque",
+      "zh": "银行",
+      "py": "yínháng",
+      "a": "audio/44a9bfda340464.mp3",
+      "l": "audio/da430276981e2d.mp3"
+     },
+     {
+      "fr": "la poste",
+      "zh": "邮局",
+      "py": "yóujú",
+      "a": "audio/7d351acdc1efbd.mp3",
+      "l": "audio/f18dd3346f6ab6.mp3"
+     },
+     {
+      "fr": "la mairie",
+      "zh": "市政府",
+      "py": "shìzhèngfǔ",
+      "a": "audio/e398f6d21d134b.mp3",
+      "l": "audio/47244331e36b1c.mp3"
+     },
+     {
+      "fr": "la préfecture",
+      "zh": "省政府（办居留的地方）",
+      "py": "shěng zhèngfǔ",
+      "a": "audio/282188bd24729b.mp3",
+      "l": "audio/948a62346a1b4f.mp3"
+     },
+     {
+      "fr": "le supermarché",
+      "zh": "超市",
+      "py": "chāoshì",
+      "a": "audio/09cd3f1cf75a25.mp3",
+      "l": "audio/871bf1e638d0af.mp3"
+     },
+     {
+      "fr": "le marché",
+      "zh": "（露天）市场",
+      "py": "shìchǎng",
+      "a": "audio/601378039fe972.mp3",
+      "l": "audio/ae7e0de8bab0f2.mp3"
+     },
+     {
+      "fr": "la boulangerie",
+      "zh": "面包店",
+      "py": "miànbāodiàn",
+      "a": "audio/9dcceea404f191.mp3",
+      "l": "audio/1eb19563d6c624.mp3"
+     },
+     {
+      "fr": "le café",
+      "zh": "咖啡馆",
+      "py": "kāfēiguǎn",
+      "a": "audio/eabf0011cecfb7.mp3",
+      "l": "audio/37e05e7d19e175.mp3"
+     },
+     {
+      "fr": "le restaurant",
+      "zh": "餐厅",
+      "py": "cāntīng",
+      "a": "audio/d7f51846964496.mp3",
+      "l": "audio/7b4c56f1a08c85.mp3"
+     },
+     {
+      "fr": "l'hôtel",
+      "zh": "酒店",
+      "py": "jiǔdiàn",
+      "a": "audio/310bcb05ae5092.mp3",
+      "l": "audio/caae207d8978a5.mp3"
+     },
+     {
+      "fr": "le cinéma",
+      "zh": "电影院",
+      "py": "diànyǐngyuàn",
+      "a": "audio/58fd64f1a4a35b.mp3",
+      "l": "audio/a1b4514045538d.mp3"
+     },
+     {
+      "fr": "le musée",
+      "zh": "博物馆",
+      "py": "bówùguǎn",
+      "a": "audio/5e9734c2e77500.mp3",
+      "l": "audio/f0a9a096d1c62b.mp3"
+     },
+     {
+      "fr": "le parc",
+      "zh": "公园",
+      "py": "gōngyuán",
+      "a": "audio/d338d4a8e6462c.mp3",
+      "l": "audio/68125ea8827d69.mp3"
+     },
+     {
+      "fr": "l'école",
+      "zh": "学校",
+      "py": "xuéxiào",
+      "a": "audio/969502b1609ff2.mp3",
+      "l": "audio/655f2fdb748fd8.mp3"
+     },
+     {
+      "fr": "l'église",
+      "zh": "教堂",
+      "py": "jiàotáng",
+      "a": "audio/ef11ebff84eab7.mp3",
+      "l": "audio/b622e454810b03.mp3"
+     },
+     {
+      "fr": "le centre-ville",
+      "zh": "市中心",
+      "py": "shì zhōngxīn",
+      "a": "audio/ded17518adf2ca.mp3",
+      "l": "audio/4abbd7ab11015e.mp3"
+     }
+    ]
+   }
+  ],
+  "dialogues": [
+   {
+    "titre": {
+     "fr": "Où est la pharmacie ?",
+     "zh": "药店在哪里？"
+    },
+    "image": "images/plan_quartier.png",
+    "legende": {
+     "fr": "Le plan du quartier : le chemin de Lin jusqu'à la pharmacie (en rouge).",
+     "zh": "街区地图：红线是琳去药店的路线。"
+    },
+    "roles": {
+     "P": {
+      "nom": "Passant",
+      "voix": "H2"
+     },
+     "L": {
+      "nom": "Lin",
+      "voix": "F"
+     }
+    },
+    "eleve": "L",
+    "lignes": [
+     {
+      "qui": "L",
+      "fr": "Excusez-moi, monsieur. Je cherche une pharmacie.",
+      "zh": "打扰一下，先生。我在找药店。",
+      "py": "dǎrǎo yíxià, xiānsheng. wǒ zài zhǎo yàodiàn",
+      "a": "audio/e01b5b009d4135.mp3",
+      "l": "audio/e3a5b0a1c67dd3.mp3"
+     },
+     {
+      "qui": "P",
+      "fr": "Une pharmacie ? Il y a une pharmacie rue Gasparin.",
+      "zh": "药店？加斯帕兰街有一家。",
+      "py": "yàodiàn? Jiāsīpàlán jiē yǒu yì jiā",
+      "a": "audio/d6eaf1a457e5fb.mp3",
+      "l": "audio/ef5265ad80833b.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "C'est loin d'ici ?",
+      "zh": "离这里远吗？",
+      "py": "lí zhèlǐ yuǎn ma",
+      "a": "audio/3fd76c728eb176.mp3",
+      "l": "audio/52174ac066c426.mp3"
+     },
+     {
+      "qui": "P",
+      "fr": "Non, c'est tout près. Il faut cinq minutes à pied.",
+      "zh": "不远，很近。走路五分钟。",
+      "py": "bù yuǎn, hěn jìn. zǒulù wǔ fēnzhōng",
+      "a": "audio/b733a11320c700.mp3",
+      "l": "audio/c39b6784e513f6.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Pour aller à la pharmacie, s'il vous plaît ?",
+      "zh": "请问去药店怎么走？",
+      "py": "qǐngwèn qù yàodiàn zěnme zǒu",
+      "a": "audio/27668b67ab4924.mp3",
+      "l": "audio/63282a35de11bd.mp3"
+     },
+     {
+      "qui": "P",
+      "fr": "Allez tout droit jusqu'à la place. Ensuite, tournez à gauche.",
+      "zh": "一直往前走到广场。然后往左拐。",
+      "py": "yìzhí wǎng qián zǒu dào guǎngchǎng. ránhòu wǎng zuǒ guǎi",
+      "a": "audio/6d02c9247cfac2.mp3",
+      "l": "audio/3d2a6d0ee4d96d.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Tout droit, puis à gauche…",
+      "zh": "一直走，然后往左……",
+      "py": "yìzhí zǒu, ránhòu wǎng zuǒ",
+      "a": "audio/540d26e5d434f2.mp3",
+      "l": "audio/15eb999abd2d7d.mp3"
+     },
+     {
+      "qui": "P",
+      "fr": "Oui. Puis prenez la deuxième rue à droite.",
+      "zh": "对。然后走右边第二条街。",
+      "py": "duì. ránhòu zǒu yòubian dì èr tiáo jiē",
+      "a": "audio/b027970415f816.mp3",
+      "l": "audio/f3b64152541aa5.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Pardon, vous pouvez répéter plus lentement ?",
+      "zh": "不好意思，您可以说慢一点吗？",
+      "py": "bù hǎoyìsi, nín kěyǐ shuō màn yìdiǎn ma",
+      "a": "audio/59379db0205aea.mp3",
+      "l": "audio/43ce9bff89cb27.mp3"
+     },
+     {
+      "qui": "P",
+      "fr": "Bien sûr. Tout droit, à gauche, puis la deuxième rue à droite.",
+      "zh": "当然。一直走，往左，然后右边第二条街。",
+      "py": "dāngrán. yìzhí zǒu, wǎng zuǒ, ránhòu yòubian dì èr tiáo jiē",
+      "a": "audio/9205b8111211f5.mp3",
+      "l": "audio/c950a9d9d028b4.mp3"
+     },
+     {
+      "qui": "P",
+      "fr": "La pharmacie est à gauche, en face de la banque.",
+      "zh": "药店在左边，在银行对面。",
+      "py": "yàodiàn zài zuǒbian, zài yínháng duìmiàn",
+      "a": "audio/e2bcaf6ad8fc61.mp3",
+      "l": "audio/595c6edb2a17ed.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "En face de la banque. D'accord, j'ai compris !",
+      "zh": "在银行对面。好的，我明白了！",
+      "py": "zài yínháng duìmiàn. hǎo de, wǒ míngbai le",
+      "a": "audio/68467139a155bb.mp3",
+      "l": "audio/a7adbcb495b79e.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Merci beaucoup, monsieur !",
+      "zh": "非常感谢，先生！",
+      "py": "fēicháng gǎnxiè, xiānsheng",
+      "a": "audio/38afbc36a71608.mp3",
+      "l": "audio/8e0b2cea471276.mp3"
+     },
+     {
+      "qui": "P",
+      "fr": "Je vous en prie. Bonne journée !",
+      "zh": "不客气。祝您今天愉快！",
+      "py": "bú kèqi. zhù nín jīntiān yúkuài",
+      "a": "audio/68848d08015e84.mp3",
+      "l": "audio/4d1aa10ed9c01f.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Bonne journée !",
+      "zh": "祝您今天愉快！",
+      "py": "zhù nín jīntiān yúkuài",
+      "a": "audio/30fdf67ecd757d.mp3",
+      "l": "audio/3fb404bcdd0a0d.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Au guichet du métro",
+     "zh": "在地铁售票处"
+    },
+    "roles": {
+     "A": {
+      "nom": "Agent",
+      "voix": "H"
+     },
+     "L": {
+      "nom": "Lin",
+      "voix": "F"
+     }
+    },
+    "eleve": "L",
+    "lignes": [
+     {
+      "qui": "L",
+      "fr": "Bonjour, monsieur. Je voudrais aller à Fourvière. Quel métro je prends ?",
+      "zh": "您好，先生。我想去富维耶山。我坐哪条地铁？",
+      "py": "nín hǎo, xiānsheng. wǒ xiǎng qù Fùwéiyē shān. wǒ zuò nǎ tiáo dìtiě",
+      "a": "audio/2656d552473f6d.mp3",
+      "l": "audio/ec84feec5c8224.mp3"
+     },
+     {
+      "qui": "A",
+      "fr": "Prenez la ligne D jusqu'à Vieux Lyon.",
+      "zh": "坐 D 线到老里昂站。",
+      "py": "zuò D xiàn dào Lǎo Lǐ'áng zhàn",
+      "a": "audio/6e7a70917c85af.mp3",
+      "l": "audio/4912ad2803e098.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Il faut changer ?",
+      "zh": "要换乘吗？",
+      "py": "yào huànchéng ma",
+      "a": "audio/920338a35e9598.mp3",
+      "l": "audio/ace7326c71d47f.mp3"
+     },
+     {
+      "qui": "A",
+      "fr": "Oui. À Vieux Lyon, il faut prendre le funiculaire.",
+      "zh": "要。在老里昂站要换乘缆车。",
+      "py": "yào. zài Lǎo Lǐ'áng zhàn yào huànchéng lǎnchē",
+      "a": "audio/23a73554951a4e.mp3",
+      "l": "audio/11c5a9c9bf2f6e.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "D'accord. C'est combien, un ticket ?",
+      "zh": "好的。一张票多少钱？",
+      "py": "hǎo de. yì zhāng piào duōshao qián",
+      "a": "audio/3eb03246275dad.mp3",
+      "l": "audio/c6ee13f9c8f220.mp3"
+     },
+     {
+      "qui": "A",
+      "fr": "Deux euros. Le même ticket marche pour le métro et le funiculaire.",
+      "zh": "两欧元。同一张票可以坐地铁，也可以坐缆车。",
+      "py": "liǎng ōuyuán. tóng yì zhāng piào kěyǐ zuò dìtiě, yě kěyǐ zuò lǎnchē",
+      "a": "audio/89f4b5a4888fc5.mp3",
+      "l": "audio/1c73bbeba95ab1.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Parfait. Je voudrais deux tickets, s'il vous plaît.",
+      "zh": "太好了。我要两张票，谢谢。",
+      "py": "tài hǎo le. wǒ yào liǎng zhāng piào, xièxie",
+      "a": "audio/ed3f4eac6615a7.mp3",
+      "l": "audio/a41b0f53d8a5b0.mp3"
+     },
+     {
+      "qui": "A",
+      "fr": "Ça fait quatre euros.",
+      "zh": "一共四欧元。",
+      "py": "yígòng sì ōuyuán",
+      "a": "audio/a1de5fb3ea6dac.mp3",
+      "l": "audio/3632c8a42e137c.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Je peux payer par carte ?",
+      "zh": "可以刷卡吗？",
+      "py": "kěyǐ shuākǎ ma",
+      "a": "audio/87c402e8de4e22.mp3",
+      "l": "audio/3b2ce915805297.mp3"
+     },
+     {
+      "qui": "A",
+      "fr": "Oui, bien sûr. Voilà vos tickets.",
+      "zh": "当然可以。这是您的票。",
+      "py": "dāngrán kěyǐ. zhè shì nín de piào",
+      "a": "audio/4eda5058094dd5.mp3",
+      "l": "audio/81bb7a24a8ae66.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Merci. Le métro passe souvent ?",
+      "zh": "谢谢。地铁班次多吗？",
+      "py": "xièxie. dìtiě bāncì duō ma",
+      "a": "audio/d3bab20289aafb.mp3",
+      "l": "audio/edeaa46b32b3c2.mp3"
+     },
+     {
+      "qui": "A",
+      "fr": "Oui, toutes les cinq minutes.",
+      "zh": "多，每五分钟一班。",
+      "py": "duō, měi wǔ fēnzhōng yì bān",
+      "a": "audio/352cf134ccdcc4.mp3",
+      "l": "audio/42da1ef35d7192.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Et combien de temps il faut pour aller à Fourvière ?",
+      "zh": "去富维耶山需要多长时间？",
+      "py": "qù Fùwéiyē shān xūyào duō cháng shíjiān",
+      "a": "audio/442aa913de3a4e.mp3",
+      "l": "audio/4eefe6d26acbe8.mp3"
+     },
+     {
+      "qui": "A",
+      "fr": "Il faut environ vingt minutes.",
+      "zh": "大概二十分钟。",
+      "py": "dàgài èrshí fēnzhōng",
+      "a": "audio/11ab7bcfda8cf3.mp3",
+      "l": "audio/3de7fa469c5d35.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Merci beaucoup !",
+      "zh": "非常感谢！",
+      "py": "fēicháng gǎnxiè",
+      "a": "audio/7a81a339a80a06.mp3",
+      "l": "audio/c682ba0f2cee52.mp3"
+     },
+     {
+      "qui": "A",
+      "fr": "Je vous en prie. Bonne visite !",
+      "zh": "不客气。祝您参观愉快！",
+      "py": "bú kèqi. zhù nín cānguān yúkuài",
+      "a": "audio/788fc315e9a836.mp3",
+      "l": "audio/8671a37ee8fc29.mp3"
+     }
+    ]
+   }
+  ],
+  "exercices": [
+   {
+    "titre": {
+     "fr": "Le verbe prendre",
+     "zh": "动词 prendre"
+    },
+    "consigne": {
+     "fr": "Choisis la bonne forme de prendre.",
+     "zh": "选择 prendre 的正确形式。"
+    },
+    "items": [
+     {
+      "fr": "Je ▢ le métro.",
+      "rep": "prends",
+      "opts": [
+       "prends",
+       "prend",
+       "prenons",
+       "prennent"
+      ],
+      "zh": "我坐地铁。",
+      "dire": "Je prends le métro.",
+      "a": "audio/0a7b5ea8bccf05.mp3",
+      "l": "audio/4550421c70c2a4.mp3"
+     },
+     {
+      "fr": "Tu ▢ le bus ?",
+      "rep": "prends",
+      "opts": [
+       "prends",
+       "prend",
+       "prenez",
+       "prenons"
+      ],
+      "zh": "你坐公交车吗？",
+      "dire": "Tu prends le bus ?",
+      "a": "audio/2c9daf6136259d.mp3",
+      "l": "audio/c36a6a3cb4e8e8.mp3"
+     },
+     {
+      "fr": "Lin ▢ un taxi.",
+      "rep": "prend",
+      "opts": [
+       "prend",
+       "prends",
+       "prennent",
+       "prenez"
+      ],
+      "zh": "琳打出租车。",
+      "dire": "Lin prend un taxi.",
+      "a": "audio/1057ed2c3985d5.mp3",
+      "l": "audio/66a5a18839b67f.mp3"
+     },
+     {
+      "fr": "Nous ▢ le tramway.",
+      "rep": "prenons",
+      "opts": [
+       "prenons",
+       "prenez",
+       "prennent",
+       "prendons"
+      ],
+      "zh": "我们坐有轨电车。",
+      "note": {
+       "zh": "nous prenons（只有一个 n），不说 prendons。",
+       "fr": "nous prenons — « prendons » n'existe pas."
+      },
+      "dire": "Nous prenons le tramway.",
+      "a": "audio/7c88ba28b57e09.mp3",
+      "l": "audio/b0dbd68f6f1b25.mp3"
+     },
+     {
+      "fr": "Vous ▢ quelle ligne ?",
+      "rep": "prenez",
+      "opts": [
+       "prenez",
+       "prennez",
+       "prenons",
+       "prennent"
+      ],
+      "zh": "您坐哪条线？",
+      "note": {
+       "zh": "vous prenez 只有一个 n。",
+       "fr": "vous prenez : un seul n."
+      },
+      "dire": "Vous prenez quelle ligne ?",
+      "a": "audio/81412ef82c75cf.mp3",
+      "l": "audio/3994457619f013.mp3"
+     },
+     {
+      "fr": "Les enfants ▢ le train.",
+      "rep": "prennent",
+      "opts": [
+       "prennent",
+       "prenent",
+       "prend",
+       "prenons"
+      ],
+      "zh": "孩子们坐火车。",
+      "note": {
+       "zh": "ils prennent 有两个 n，读 [pʁɛn]。",
+       "fr": "ils prennent : deux n, prononcé [pʁɛn]."
+      },
+      "dire": "Les enfants prennent le train.",
+      "a": "audio/720db1f396c5ee.mp3",
+      "l": "audio/9ea73811130797.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "En ou à ?",
+     "zh": "en 还是 à？"
+    },
+    "consigne": {
+     "fr": "Dedans → en. À pied → à.",
+     "zh": "坐在里面 → en；走路 → à。"
+    },
+    "items": [
+     {
+      "fr": "Je vais au travail ▢ métro.",
+      "rep": "en",
+      "opts": [
+       "en",
+       "à",
+       "au",
+       "par"
+      ],
+      "zh": "我坐地铁去上班。",
+      "dire": "Je vais au travail en métro.",
+      "a": "audio/e58e6bcf373724.mp3",
+      "l": "audio/d88547e7195df9.mp3"
+     },
+     {
+      "fr": "Elle va au parc ▢ pied.",
+      "rep": "à",
+      "opts": [
+       "à",
+       "en",
+       "au",
+       "par"
+      ],
+      "zh": "她走路去公园。",
+      "note": {
+       "zh": "走路要说 à pied。",
+       "fr": "On dit toujours à pied."
+      },
+      "dire": "Elle va au parc à pied.",
+      "a": "audio/51136fe282428a.mp3",
+      "l": "audio/66977fde033568.mp3"
+     },
+     {
+      "fr": "Nous allons à Paris ▢ train.",
+      "rep": "en",
+      "opts": [
+       "en",
+       "à",
+       "au",
+       "dans"
+      ],
+      "zh": "我们坐火车去巴黎。",
+      "dire": "Nous allons à Paris en train.",
+      "a": "audio/acf5cda487206d.mp3",
+      "l": "audio/c23e96b8c353d3.mp3"
+     },
+     {
+      "fr": "Ils vont à l'aéroport ▢ taxi.",
+      "rep": "en",
+      "opts": [
+       "en",
+       "à",
+       "au",
+       "par"
+      ],
+      "zh": "他们坐出租车去机场。",
+      "dire": "Ils vont à l'aéroport en taxi.",
+      "a": "audio/6e6da21564b9d0.mp3",
+      "l": "audio/02f692ca36fe4b.mp3"
+     },
+     {
+      "fr": "Tu viens ▢ voiture ?",
+      "rep": "en",
+      "opts": [
+       "en",
+       "à",
+       "au",
+       "à la"
+      ],
+      "zh": "你开车来吗？",
+      "dire": "Tu viens en voiture ?",
+      "a": "audio/cfc3276c97ef48.mp3",
+      "l": "audio/37a58e088f8986.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Où est-ce ? Situer un lieu",
+     "zh": "在哪里？说明位置"
+    },
+    "consigne": {
+     "fr": "Regarde le chinois et choisis la bonne forme. Attention : de + le = du.",
+     "zh": "看中文，选择正确的形式。注意：de + le = du。"
+    },
+    "items": [
+     {
+      "fr": "La pharmacie est en face ▢ banque.",
+      "rep": "de la",
+      "opts": [
+       "de la",
+       "du",
+       "de",
+       "à la"
+      ],
+      "zh": "药店在银行对面。",
+      "dire": "La pharmacie est en face de la banque.",
+      "a": "audio/83b9993ded1f71.mp3",
+      "l": "audio/df762b6dc4ef9e.mp3"
+     },
+     {
+      "fr": "Le café est à côté ▢ parc.",
+      "rep": "du",
+      "opts": [
+       "du",
+       "de le",
+       "de la",
+       "au"
+      ],
+      "zh": "咖啡馆在公园旁边。",
+      "note": {
+       "zh": "de + le = du，不说 de le。",
+       "fr": "de + le = du (jamais « de le »)."
+      },
+      "dire": "Le café est à côté du parc.",
+      "a": "audio/237390854a1526.mp3",
+      "l": "audio/c8d9fd30fb507f.mp3"
+     },
+     {
+      "fr": "L'arrêt de bus est près ▢ hôpital.",
+      "rep": "de l'",
+      "opts": [
+       "de l'",
+       "du",
+       "de la",
+       "des"
+      ],
+      "zh": "公交站在医院附近。",
+      "dire": "L'arrêt de bus est près de l' hôpital.",
+      "a": "audio/147043022cb2d0.mp3",
+      "l": "audio/66853009e8ddc6.mp3"
+     },
+     {
+      "fr": "La boulangerie est ▢ la banque et la place.",
+      "rep": "entre",
+      "opts": [
+       "entre",
+       "devant",
+       "à côté",
+       "en face"
+      ],
+      "zh": "面包店在银行和广场之间。",
+      "dire": "La boulangerie est entre la banque et la place.",
+      "a": "audio/bc459da57b4aaf.mp3",
+      "l": "audio/c8a054d641848a.mp3"
+     },
+     {
+      "fr": "Je t'attends ▢ la gare.",
+      "rep": "devant",
+      "opts": [
+       "devant",
+       "derrière",
+       "entre",
+       "loin"
+      ],
+      "zh": "我在火车站前面等你。",
+      "dire": "Je t'attends devant la gare.",
+      "a": "audio/2bb5ab2be3c40e.mp3",
+      "l": "audio/98ecc84d45b094.mp3"
+     },
+     {
+      "fr": "La gare est loin ▢ centre-ville ?",
+      "rep": "du",
+      "opts": [
+       "du",
+       "de",
+       "de la",
+       "au"
+      ],
+      "zh": "火车站离市中心远吗？",
+      "dire": "La gare est loin du centre-ville ?",
+      "a": "audio/715908d2520315.mp3",
+      "l": "audio/6559f946676804.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Donner des directions",
+     "zh": "指路"
+    },
+    "consigne": {
+     "fr": "On parle poliment à un inconnu (vous). Choisis le bon mot.",
+     "zh": "礼貌地对陌生人说话（用 vous）。选择正确的词。"
+    },
+    "items": [
+     {
+      "fr": "▢ tout droit.",
+      "rep": "Allez",
+      "opts": [
+       "Allez",
+       "Aller",
+       "Allé",
+       "Vas"
+      ],
+      "zh": "（请您）一直往前走。",
+      "note": {
+       "zh": "命令式（vous）：Allez，没有主语。",
+       "fr": "Impératif avec vous : Allez."
+      },
+      "dire": "Allez tout droit.",
+      "a": "audio/eaedacfcbf6441.mp3",
+      "l": "audio/d2d0c9dbae944a.mp3"
+     },
+     {
+      "fr": "Prenez la ▢ rue à droite.",
+      "rep": "deuxième",
+      "opts": [
+       "deuxième",
+       "deux",
+       "second",
+       "deuxièmes"
+      ],
+      "zh": "走右边第二条街。",
+      "dire": "Prenez la deuxième rue à droite.",
+      "a": "audio/5c2a71151835c7.mp3",
+      "l": "audio/f71593f917f6e7.mp3"
+     },
+     {
+      "fr": "Tournez à ▢ au carrefour.",
+      "rep": "gauche",
+      "opts": [
+       "gauche",
+       "la gauche",
+       "le gauche",
+       "gauches"
+      ],
+      "zh": "在十字路口往左拐。",
+      "note": {
+       "zh": "固定说法：à gauche、à droite。",
+       "fr": "On dit à gauche, à droite."
+      },
+      "dire": "Tournez à gauche au carrefour.",
+      "a": "audio/dd6ec2599c383e.mp3",
+      "l": "audio/a21d56252fc2f1.mp3"
+     },
+     {
+      "fr": "C'est la ▢ rue à gauche.",
+      "rep": "première",
+      "opts": [
+       "première",
+       "premier",
+       "une",
+       "un"
+      ],
+      "zh": "是左边第一条街。",
+      "note": {
+       "zh": "rue 是阴性 → première。",
+       "fr": "rue est féminin → première."
+      },
+      "dire": "C'est la première rue à gauche.",
+      "a": "audio/3eba399a0ca3c3.mp3",
+      "l": "audio/b7f5345d5d4e56.mp3"
+     },
+     {
+      "fr": "▢ le pont.",
+      "rep": "Traversez",
+      "opts": [
+       "Traversez",
+       "Traverser",
+       "Traversé",
+       "Traverses"
+      ],
+      "zh": "（请您）过桥。",
+      "dire": "Traversez le pont.",
+      "a": "audio/6cb26080ca7442.mp3",
+      "l": "audio/c9f1fab7906add.mp3"
+     },
+     {
+      "fr": "Il ▢ dix minutes à pied.",
+      "rep": "faut",
+      "opts": [
+       "faut",
+       "fait",
+       "va",
+       "a"
+      ],
+      "zh": "走路需要十分钟。",
+      "note": {
+       "zh": "需要多长时间：il faut + 时间。",
+       "fr": "Durée nécessaire : il faut + durée."
+      },
+      "dire": "Il faut dix minutes à pied.",
+      "a": "audio/0944cb50d468e0.mp3",
+      "l": "audio/4c339300526e73.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Demande ton chemin",
+     "zh": "问路"
+    },
+    "consigne": {
+     "fr": "Lis la situation et dis la phrase en français.",
+     "zh": "看情景，用法语说出来。"
+    },
+    "voix": "H",
+    "items": [
+     {
+      "fr": "Tu cherches la gare.",
+      "zh": "你在找火车站。",
+      "rep": {
+       "fr": "Excusez-moi, je cherche la gare.",
+       "zh": "打扰一下，我在找火车站。",
+       "a": "audio/74c702f186fcb5.mp3",
+       "l": "audio/e71109de9e28d0.mp3"
+      },
+      "a": "audio/0cd63844e24f27.mp3",
+      "l": "audio/6a0b3897a6d867.mp3"
+     },
+     {
+      "fr": "Tu veux savoir si c'est loin.",
+      "zh": "你想知道远不远。",
+      "rep": {
+       "fr": "C'est loin d'ici ?",
+       "zh": "离这里远吗？",
+       "a": "audio/3fd76c728eb176.mp3",
+       "l": "audio/52174ac066c426.mp3"
+      },
+      "a": "audio/f3aead00130167.mp3",
+      "l": "audio/5a118ea7d5956c.mp3"
+     },
+     {
+      "fr": "Tu ne comprends pas : il parle trop vite.",
+      "zh": "你没听懂：他说得太快了。",
+      "rep": {
+       "fr": "Vous pouvez répéter plus lentement, s'il vous plaît ?",
+       "zh": "您可以说慢一点，再说一遍吗？",
+       "a": "audio/5fd4c9bdb720d8.mp3",
+       "l": "audio/ddac6f9139590d.mp3"
+      },
+      "a": "audio/8d2e89913d1693.mp3",
+      "l": "audio/d129579415c26c.mp3"
+     },
+     {
+      "fr": "Tu veux acheter deux tickets.",
+      "zh": "你想买两张票。",
+      "rep": {
+       "fr": "Je voudrais deux tickets, s'il vous plaît.",
+       "zh": "我想要两张票，谢谢。",
+       "a": "audio/14c4b8093d3bff.mp3",
+       "l": "audio/f07108dd8bc869.mp3"
+      },
+      "a": "audio/b8993e5588402a.mp3",
+      "l": "audio/c82bf804d258e5.mp3"
+     },
+     {
+      "fr": "Tu veux savoir s'il faut changer.",
+      "zh": "你想知道要不要换乘。",
+      "rep": {
+       "fr": "Il faut changer ?",
+       "zh": "要换乘吗？",
+       "a": "audio/920338a35e9598.mp3",
+       "l": "audio/ace7326c71d47f.mp3"
+      },
+      "a": "audio/7ecd3c5cbbca97.mp3",
+      "l": "audio/2bd4799ea34832.mp3"
+     },
+     {
+      "fr": "Tu es dans le bus et tu veux descendre.",
+      "zh": "你在公交车上，要下车。",
+      "rep": {
+       "fr": "Pardon, je descends !",
+       "zh": "不好意思，我要下车！",
+       "a": "audio/08ec28f30488bd.mp3",
+       "l": "audio/cb83973e7b3a32.mp3"
+      },
+      "a": "audio/61599122edb6e1.mp3",
+      "l": "audio/2f4fad3f87f7e1.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Explique le chemin avec le plan",
+     "zh": "看地图指路"
+    },
+    "consigne": {
+     "fr": "Regarde le plan du dialogue 1. Tu es à l'étoile (Vous êtes ici). Explique le chemin à voix haute.",
+     "zh": "看对话 1 的地图。你在星号的位置（Vous êtes ici 你在这里）。大声说出怎么走。"
+    },
+    "voix": "F2",
+    "items": [
+     {
+      "fr": "Pour aller à la gare, s'il vous plaît ?",
+      "zh": "请问去火车站怎么走？",
+      "rep": {
+       "fr": "C'est tout près : la gare est à gauche.",
+       "zh": "很近：火车站就在左边。",
+       "a": "audio/420c1ad8ed6934.mp3",
+       "l": "audio/c1966a0685c83e.mp3"
+      },
+      "a": "audio/fc9a70e57cdeb8.mp3",
+      "l": "audio/52724be0afd852.mp3"
+     },
+     {
+      "fr": "Pour aller au café, s'il vous plaît ?",
+      "zh": "请问去咖啡馆怎么走？",
+      "rep": {
+       "fr": "Allez tout droit jusqu'à la place. Le café est à droite.",
+       "zh": "一直往前走到广场。咖啡馆在右边。",
+       "a": "audio/ff52d53f8f90c0.mp3",
+       "l": "audio/23017c5c60fe98.mp3"
+      },
+      "a": "audio/e785c1a838cfe5.mp3",
+      "l": "audio/2b0e3d519efde7.mp3"
+     },
+     {
+      "fr": "Où est la station de métro ?",
+      "zh": "地铁站在哪里？",
+      "rep": {
+       "fr": "Allez tout droit. La station de métro est à droite, juste avant la place.",
+       "zh": "一直往前走。地铁站在右边，广场前面一点。",
+       "a": "audio/ef5e442d41294b.mp3",
+       "l": "audio/1de4f76dd6c3df.mp3"
+      },
+      "a": "audio/a74702b4db8be8.mp3",
+      "l": "audio/bab9158369dce3.mp3"
+     },
+     {
+      "fr": "Où est le cinéma ?",
+      "zh": "电影院在哪里？",
+      "rep": {
+       "fr": "Allez tout droit. Après le carrefour, le cinéma est à gauche.",
+       "zh": "一直往前走。过了十字路口，电影院在左边。",
+       "a": "audio/214645c8665be0.mp3",
+       "l": "audio/d1b9eac2335b1b.mp3"
+      },
+      "a": "audio/2f0b30fb02941d.mp3",
+      "l": "audio/7c63003728c263.mp3"
+     },
+     {
+      "fr": "Pour aller au parc, s'il vous plaît ?",
+      "zh": "请问去公园怎么走？",
+      "rep": {
+       "fr": "Allez tout droit, traversez la place et continuez tout droit. Le parc est à droite.",
+       "zh": "一直往前走，穿过广场，继续往前。公园在右边。",
+       "a": "audio/690c48fe832aae.mp3",
+       "l": "audio/6701f1a5eb7341.mp3"
+      },
+      "a": "audio/83b32a1091cd95.mp3",
+      "l": "audio/825ace3cc28c53.mp3"
+     },
+     {
+      "fr": "Pour aller à la poste, s'il vous plaît ?",
+      "zh": "请问去邮局怎么走？",
+      "rep": {
+       "fr": "Allez jusqu'à la place et tournez à droite. Prenez la première rue à gauche. La poste est à droite.",
+       "zh": "走到广场往右拐。走左边第一条街。邮局在右边。",
+       "a": "audio/e245961ced4c67.mp3",
+       "l": "audio/a8b0582272e447.mp3"
+      },
+      "a": "audio/e88c92f339c843.mp3",
+      "l": "audio/4b93e5140208e6.mp3"
+     }
+    ]
+   }
+  ],
+  "prononciation": [
+   {
+    "son": "prend / prennent / prenons",
+    "conseil": {
+     "fr": "il prend [pʁɑ̃] (son nasal), ils prennent [pʁɛn] (on entend le n), nous prenons [pʁənɔ̃].",
+     "zh": "il prend [pʁɑ̃]：鼻化元音，不发 d；ils prennent [pʁɛn]：能听到 n；nous prenons [pʁənɔ̃]：中间的 e 很轻。"
+    },
+    "mots": [
+     {
+      "fr": "il prend",
+      "a": "audio/0d991dd92a8769.mp3",
+      "l": "audio/776e907b2d575d.mp3"
+     },
+     {
+      "fr": "ils prennent",
+      "a": "audio/fa9d77d93c91cd.mp3",
+      "l": "audio/d2fbc2f4722f5e.mp3"
+     },
+     {
+      "fr": "nous prenons",
+      "a": "audio/b511e1639ad4bd.mp3",
+      "l": "audio/90d88e40cee1ff.mp3"
+     },
+     {
+      "fr": "vous prenez",
+      "a": "audio/eb434fb516923a.mp3",
+      "l": "audio/172ed5fd48e230.mp3"
+     }
+    ]
+   },
+   {
+    "son": "u / ou",
+    "conseil": {
+     "fr": "la rue, le bus : lèvres rondes et en avant [y]. Tout droit, au coin, pour : [u].",
+     "zh": "la rue、le bus 里的 u [y]：嘴唇圆、向前（像“ü”）；tout、pour 里的 ou [u]：像“乌”。rue（街）≠ roue（轮子）。"
+    },
+    "mots": [
+     {
+      "fr": "la rue",
+      "a": "audio/e4c29a2362059d.mp3",
+      "l": "audio/6bd7b1879c071f.mp3"
+     },
+     {
+      "fr": "le bus",
+      "a": "audio/e7a33db283f8b5.mp3",
+      "l": "audio/83906bc6dd12cb.mp3"
+     },
+     {
+      "fr": "tout droit",
+      "a": "audio/65cbddde270cb3.mp3",
+      "l": "audio/0f4b2e3dfb7efc.mp3"
+     },
+     {
+      "fr": "pour aller",
+      "a": "audio/01c585d66a2212.mp3",
+      "l": "audio/0837a773b8425b.mp3"
+     }
+    ]
+   },
+   {
+    "son": "r",
+    "conseil": {
+     "fr": "Le r se prononce au fond de la gorge.",
+     "zh": "r 在喉咙后面发音。多练：droite、tournez、traversez、la gare。"
+    },
+    "mots": [
+     {
+      "fr": "à droite",
+      "a": "audio/2ba1cc294a1361.mp3",
+      "l": "audio/7f6fe3ce706249.mp3"
+     },
+     {
+      "fr": "tournez",
+      "a": "audio/677bfde8a45eb3.mp3",
+      "l": "audio/10dcbf8327adbd.mp3"
+     },
+     {
+      "fr": "traversez",
+      "a": "audio/6e62c748f106b9.mp3",
+      "l": "audio/971041e87adc85.mp3"
+     },
+     {
+      "fr": "la gare",
+      "a": "audio/f66a886c7481ac.mp3",
+      "l": "audio/8efd6f351a2475.mp3"
+     }
+    ]
+   },
+   {
+    "son": "au / eau = [o]",
+    "conseil": {
+     "fr": "au, eau et o se prononcent pareil : [o].",
+     "zh": "au、eau、o 读音一样：[o]。gauche 读 [goʃ]。"
+    },
+    "mots": [
+     {
+      "fr": "à gauche",
+      "a": "audio/8a4467267439f4.mp3",
+      "l": "audio/94c610926e481f.mp3"
+     },
+     {
+      "fr": "au coin",
+      "a": "audio/5a959b1a07084d.mp3",
+      "l": "audio/ef7230b219100a.mp3"
+     },
+     {
+      "fr": "le métro",
+      "a": "audio/49596c5f674e87.mp3",
+      "l": "audio/9f30a07e2961e7.mp3"
+     },
+     {
+      "fr": "l'hôpital",
+      "a": "audio/b9f0d636aa2bd9.mp3",
+      "l": "audio/ebac5daa3db6ad.mp3"
+     }
+    ]
+   },
+   {
+    "son": "h muet",
+    "conseil": {
+     "fr": "Le h ne se prononce jamais : l'hôpital, l'hôtel (on fait l'élision).",
+     "zh": "h 永远不发音：l'hôpital、l'hôtel（前面的 le 要缩写成 l'）。"
+    },
+    "mots": [
+     {
+      "fr": "l'hôpital",
+      "a": "audio/b9f0d636aa2bd9.mp3",
+      "l": "audio/ebac5daa3db6ad.mp3"
+     },
+     {
+      "fr": "l'hôtel",
+      "a": "audio/310bcb05ae5092.mp3",
+      "l": "audio/caae207d8978a5.mp3"
+     },
+     {
+      "fr": "il y a",
+      "a": "audio/2fd961cb5a3390.mp3",
+      "l": "audio/de359bfdc7b80f.mp3"
+     }
+    ]
+   }
+  ],
+  "devoirs": [
+   {
+    "fr": "Chaque jour, 10 minutes : écoute les deux dialogues et répète les phrases de Lin.",
+    "zh": "每天 10 分钟：听两段对话，跟读琳的台词。"
+   },
+   {
+    "fr": "Récite à voix haute la conjugaison de prendre.",
+    "zh": "大声背出 prendre 的变位。"
+   },
+   {
+    "fr": "Dans l'application, fais les exercices « Compléter », « Écouter » et « Ordre ».",
+    "zh": "在应用里做“填空”“听力”和“排序”练习。"
+   },
+   {
+    "fr": "Avec le plan, explique à voix haute comment aller de l'étoile à la poste, au parc et au cinéma.",
+    "zh": "看地图，大声说出从星号走到邮局、公园和电影院的路线。"
+   },
+   {
+    "fr": "Envoie-moi un vocal WeChat : comment tu vas de chez toi à ton supermarché à Dubaï (transport, durée, directions — 5 phrases).",
+    "zh": "用微信给老师发一条语音：说说你在迪拜怎么从家去超市（交通工具、要多长时间、怎么走——5 个句子）。"
+   }
+  ]
  }
 ];
