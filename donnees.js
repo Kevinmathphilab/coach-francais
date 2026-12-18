@@ -7754,5 +7754,2599 @@ window.COURS = [
     "zh": "用微信给老师发一条语音：说说你在迪拜怎么从家去超市（交通工具、要多长时间、怎么走——5 个句子）。"
    }
   ]
+ },
+ {
+  "id": "c05",
+  "numero": 5,
+  "titre": {
+   "fr": "La politesse en France",
+   "zh": "法国的礼貌与尊重"
+  },
+  "resume": {
+   "fr": "Tu ou vous, saluer, remercier, s'excuser, se comporter dans un magasin, chez des amis et à table — avec pouvoir, on et il faut.",
+   "zh": "用 tu 还是 vous，怎么打招呼、道谢、道歉，在商店、朋友家和餐桌上怎么做才有礼貌。学习 pouvoir、on 和 il faut。"
+  },
+  "objectifs": [
+   {
+    "fr": "Choisir entre tu et vous, et accepter de se tutoyer.",
+    "zh": "会选择用 tu 还是 vous，知道什么时候可以改用 tu。"
+   },
+   {
+    "fr": "Saluer et dire au revoir au bon moment : bonjour, bonsoir, salut, bonne journée.",
+    "zh": "会在合适的时候打招呼和告别：bonjour、bonsoir、salut、bonne journée。"
+   },
+   {
+    "fr": "Remercier, s'excuser, et répondre : merci / je vous en prie, pardon / ce n'est pas grave.",
+    "zh": "会道谢、道歉，也会回答：merci / je vous en prie，pardon / ce n'est pas grave。"
+   },
+   {
+    "fr": "Demander poliment avec pouvoir : Vous pouvez… ? Vous pourriez… ?",
+    "zh": "会用 pouvoir 礼貌地请求：Vous pouvez… ?（您可以……吗？）Vous pourriez… ?（您能……吗？）"
+   },
+   {
+    "fr": "Connaître les gestes : dire bonjour en entrant, la bise, la poignée de main.",
+    "zh": "了解礼节：进门说 bonjour、贴面礼、握手。"
+   },
+   {
+    "fr": "Se tenir à table et parler à table : bon appétit, santé, c'est délicieux, non merci.",
+    "zh": "了解餐桌礼仪，会在饭桌上说话：bon appétit、santé、c'est délicieux、non merci。"
+   },
+   {
+    "fr": "Comparer la politesse en France et en Chine : en France, on… / il ne faut pas…",
+    "zh": "会比较法国和中国的礼貌习惯：en France, on…（在法国，人们……）/ il ne faut pas…（不应该……）"
+   }
+  ],
+  "vocab": [
+   {
+    "fr": "la politesse",
+    "zh": "礼貌",
+    "py": "lǐmào",
+    "a": "audio/19df19a0ddc289.mp3",
+    "l": "audio/3ea12bc629965b.mp3"
+   },
+   {
+    "fr": "poli / polie",
+    "dire": "poli, polie",
+    "zh": "有礼貌的",
+    "py": "yǒu lǐmào de",
+    "a": "audio/cbeb806d82f955.mp3",
+    "l": "audio/935f2435d98391.mp3"
+   },
+   {
+    "fr": "impoli / impolie",
+    "dire": "impoli, impolie",
+    "zh": "没礼貌的",
+    "py": "méi lǐmào de",
+    "a": "audio/9bedb0c3872cf4.mp3",
+    "l": "audio/1dfc5cdff8821e.mp3"
+   },
+   {
+    "fr": "le respect",
+    "zh": "尊重",
+    "py": "zūnzhòng",
+    "a": "audio/893d316ce4242f.mp3",
+    "l": "audio/96a556d1edcd3a.mp3"
+   },
+   {
+    "fr": "saluer",
+    "zh": "打招呼",
+    "py": "dǎ zhāohu",
+    "a": "audio/a334b9c948c6f8.mp3",
+    "l": "audio/5e287babecabb0.mp3"
+   },
+   {
+    "fr": "tutoyer",
+    "zh": "用 tu 称呼（以“你”相称）",
+    "py": "yòng tu chēnghu",
+    "a": "audio/ce630500e12c50.mp3",
+    "l": "audio/68b448ec8d8f36.mp3"
+   },
+   {
+    "fr": "vouvoyer",
+    "zh": "用 vous 称呼（以“您”相称）",
+    "py": "yòng vous chēnghu",
+    "a": "audio/8d83947a1b3b45.mp3",
+    "l": "audio/c537b9d58057be.mp3"
+   },
+   {
+    "fr": "remercier",
+    "zh": "感谢",
+    "py": "gǎnxiè",
+    "a": "audio/5b2573415aeae5.mp3",
+    "l": "audio/beed32a8b5c47f.mp3"
+   },
+   {
+    "fr": "s'excuser",
+    "zh": "道歉",
+    "py": "dàoqiàn",
+    "a": "audio/3f1a5f30eb912b.mp3",
+    "l": "audio/6b30fb632bd312.mp3"
+   },
+   {
+    "fr": "la bise",
+    "zh": "贴面礼",
+    "py": "tiēmiànlǐ",
+    "a": "audio/b2dccdfec37db3.mp3",
+    "l": "audio/8f539ca13547c8.mp3"
+   },
+   {
+    "fr": "serrer la main",
+    "zh": "握手",
+    "py": "wòshǒu",
+    "a": "audio/77f7112f8b2ced.mp3",
+    "l": "audio/b21405c5e1aa3a.mp3"
+   },
+   {
+    "fr": "un inconnu / une inconnue",
+    "dire": "un inconnu, une inconnue",
+    "zh": "陌生人",
+    "py": "mòshēngrén",
+    "a": "audio/e4afceec6b5630.mp3",
+    "l": "audio/3d0d3646198e1d.mp3"
+   },
+   {
+    "fr": "un invité / une invitée",
+    "dire": "un invité, une invitée",
+    "zh": "客人",
+    "py": "kèrén",
+    "a": "audio/6cf9e7bf1be07c.mp3",
+    "l": "audio/9ce44b18809701.mp3"
+   },
+   {
+    "fr": "un cadeau",
+    "zh": "礼物",
+    "py": "lǐwù",
+    "a": "audio/47364483b20217.mp3",
+    "l": "audio/81f2c97f102916.mp3"
+   },
+   {
+    "fr": "des fleurs",
+    "zh": "花",
+    "py": "huā",
+    "a": "audio/12ee1e2b6f1b47.mp3",
+    "l": "audio/44d1793145645a.mp3"
+   },
+   {
+    "fr": "être en retard",
+    "zh": "迟到",
+    "py": "chídào",
+    "a": "audio/05a5b1661d3bb9.mp3",
+    "l": "audio/f54bf260d84f01.mp3"
+   },
+   {
+    "fr": "être en avance",
+    "zh": "早到",
+    "py": "zǎo dào",
+    "a": "audio/9285e8b2e1547b.mp3",
+    "l": "audio/fb9d06f8e6d8be.mp3"
+   },
+   {
+    "fr": "être à l'heure",
+    "zh": "准时",
+    "py": "zhǔnshí",
+    "a": "audio/f7b2c5414cd2f8.mp3",
+    "l": "audio/3da95373865273.mp3"
+   },
+   {
+    "fr": "faire la queue",
+    "zh": "排队",
+    "py": "páiduì",
+    "a": "audio/5ba49dbce92054.mp3",
+    "l": "audio/1f3befb3a2e4bd.mp3"
+   },
+   {
+    "fr": "l'assiette",
+    "zh": "盘子",
+    "py": "pánzi",
+    "a": "audio/d3aed6437f9e52.mp3",
+    "l": "audio/0a19b369ab2c86.mp3"
+   },
+   {
+    "fr": "la fourchette",
+    "zh": "叉子",
+    "py": "chāzi",
+    "a": "audio/7bbecdce79b775.mp3",
+    "l": "audio/82489380c2bbd5.mp3"
+   },
+   {
+    "fr": "le couteau",
+    "zh": "刀",
+    "py": "dāo",
+    "a": "audio/f85e842edf460d.mp3",
+    "l": "audio/b3bef84e737f23.mp3"
+   },
+   {
+    "fr": "la cuillère",
+    "zh": "勺子",
+    "py": "sháozi",
+    "a": "audio/fb06d43131eac1.mp3",
+    "l": "audio/99c89e40109e64.mp3"
+   },
+   {
+    "fr": "le verre",
+    "zh": "杯子",
+    "py": "bēizi",
+    "a": "audio/67f71e36de3657.mp3",
+    "l": "audio/056a7ca03310fa.mp3"
+   },
+   {
+    "fr": "la serviette",
+    "zh": "餐巾",
+    "py": "cānjīn",
+    "a": "audio/7e0793f752fc7d.mp3",
+    "l": "audio/9bc47033eea1d2.mp3"
+   },
+   {
+    "fr": "servir",
+    "zh": "上菜；给别人倒（酒）、盛（菜）",
+    "py": "shàng cài; gěi biérén dào (jiǔ), chéng (cài)",
+    "a": "audio/b787f6dcc6e1eb.mp3",
+    "l": "audio/01035ff1ef4f35.mp3"
+   },
+   {
+    "fr": "trinquer",
+    "zh": "碰杯",
+    "py": "pèngbēi",
+    "a": "audio/91afac36a6ea28.mp3",
+    "l": "audio/9d9041bb2578e7.mp3"
+   },
+   {
+    "fr": "délicieux / délicieuse",
+    "dire": "délicieux, délicieuse",
+    "zh": "好吃的；美味的",
+    "py": "hǎochī de; měiwèi de",
+    "a": "audio/d8b261be7f324a.mp3",
+    "l": "audio/d9e9fb5f8baf71.mp3"
+   },
+   {
+    "fr": "la bouche pleine",
+    "zh": "嘴里有东西",
+    "py": "zuǐ li yǒu dōngxi",
+    "a": "audio/f3d8e35c81d119.mp3",
+    "l": "audio/cd8eb9209d0067.mp3"
+   },
+   {
+    "fr": "l'addition",
+    "zh": "账单",
+    "py": "zhàngdān",
+    "a": "audio/40f41cf355ab96.mp3",
+    "l": "audio/14b6b23b5a5a24.mp3"
+   }
+  ],
+  "notions": [
+   {
+    "titre": {
+     "fr": "Tu ou vous ? Qui tutoyer, qui vouvoyer",
+     "zh": "tu 还是 vous？对谁用“你”，对谁用“您”"
+    },
+    "texte": {
+     "fr": "Vous = respect et distance : un inconnu, un commerçant, une personne âgée, un chef. Tu = proximité : la famille, les amis, les enfants, souvent les jeunes collègues. En cas de doute, on vouvoie : c'est la personne la plus âgée (ou le chef) qui propose de se tutoyer.",
+     "zh": "vous 表示尊重和距离：对陌生人、店员、老人、上司。tu 表示亲近：对家人、朋友、孩子，年轻同事之间也常用。拿不准的时候就用 vous：一般由年长的人或者上司先提出改用 tu。"
+    },
+    "table": {
+     "entetes": [
+      "对谁",
+      "用什么",
+      "说明"
+     ],
+     "lignes": [
+      [
+       "家人、朋友、孩子",
+       "tu",
+       "Salut ! Tu vas bien ?"
+      ],
+      [
+       "年轻的同事、同学",
+       "常常用 tu",
+       "On se tutoie ?"
+      ],
+      [
+       "陌生人、店员、服务员",
+       "vous",
+       "Bonjour, madame. Vous avez… ?"
+      ],
+      [
+       "老人、朋友的父母",
+       "vous",
+       "等对方说 Tu peux me tutoyer."
+      ],
+      [
+       "上司、医生",
+       "vous",
+       "Bonjour, docteur. Comment allez-vous ?"
+      ]
+     ]
+    },
+    "exemples": [
+     {
+      "fr": "On se tutoie ?",
+      "zh": "我们用 tu 相称吧？",
+      "py": "wǒmen yòng tu xiāngchēng ba",
+      "a": "audio/a0e2b256f5957f.mp3",
+      "l": "audio/2309fd1f2088c9.mp3"
+     },
+     {
+      "fr": "Tu peux me tutoyer !",
+      "zh": "你可以用 tu 称呼我！",
+      "py": "nǐ kěyǐ yòng tu chēnghu wǒ",
+      "a": "audio/976c56ffc22c7b.mp3",
+      "l": "audio/046a8819a1e1d1.mp3"
+     },
+     {
+      "fr": "Je vous vouvoie ou je vous tutoie ?",
+      "zh": "我该用 vous 还是 tu 称呼您？",
+      "py": "wǒ gāi yòng vous háishi tu chēnghu nín",
+      "a": "audio/f02d2c06156f21.mp3",
+      "l": "audio/98c53aa3fb1b61.mp3"
+     },
+     {
+      "fr": "D'accord, avec plaisir !",
+      "zh": "好的，很乐意！",
+      "py": "hǎo de, hěn lèyì",
+      "a": "audio/487bda2196174d.mp3",
+      "l": "audio/794f91477d42f5.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Une phrase, deux formes : tu ou vous",
+     "zh": "同一句话的两种说法：tu 和 vous"
+    },
+    "texte": {
+     "fr": "Avec vous, le verbe change (vous pouvez, vous voulez, excusez-moi), et les petits mots aussi : te → vous, ton / ta → votre, tes → vos.",
+     "zh": "用 vous 的时候，动词要变（vous pouvez、vous voulez、excusez-moi），小词也要变：te → vous，ton / ta → votre，tes → vos。"
+    },
+    "table": {
+     "entetes": [
+      "tu（你）",
+      "vous（您）",
+      "中文"
+     ],
+     "lignes": [
+      [
+       "Salut !",
+       "Bonjour, madame !",
+       "你好！/ 您好！"
+      ],
+      [
+       "Ça va ?",
+       "Comment allez-vous ?",
+       "你好吗？/ 您好吗？"
+      ],
+      [
+       "Comment tu t'appelles ?",
+       "Comment vous vous appelez ?",
+       "你 / 您叫什么名字？"
+      ],
+      [
+       "Tu veux un café ?",
+       "Vous voulez un café ?",
+       "你 / 您想喝咖啡吗？"
+      ],
+      [
+       "s'il te plaît",
+       "s'il vous plaît",
+       "请"
+      ],
+      [
+       "Excuse-moi.",
+       "Excusez-moi.",
+       "对不起；打扰一下"
+      ],
+      [
+       "Je te remercie.",
+       "Je vous remercie.",
+       "谢谢你 / 谢谢您"
+      ],
+      [
+       "ton sac, ta valise",
+       "votre sac, votre valise",
+       "你的 / 您的"
+      ]
+     ]
+    },
+    "exemples": [
+     {
+      "forme": "tu",
+      "fr": "Tu peux m'aider, s'il te plaît ?",
+      "zh": "你可以帮我一下吗？",
+      "py": "nǐ kěyǐ bāng wǒ yíxià ma",
+      "a": "audio/56a05a98f7469e.mp3",
+      "l": "audio/c9c3ffce59893f.mp3"
+     },
+     {
+      "forme": "vous",
+      "fr": "Vous pouvez m'aider, s'il vous plaît ?",
+      "zh": "您可以帮我一下吗？",
+      "py": "nín kěyǐ bāng wǒ yíxià ma",
+      "a": "audio/e17e5288edc339.mp3",
+      "l": "audio/21f7f585c742b2.mp3"
+     },
+     {
+      "forme": "tu",
+      "fr": "Excuse-moi, je suis en retard.",
+      "zh": "对不起，我迟到了。（对朋友）",
+      "py": "duìbuqǐ, wǒ chídào le",
+      "a": "audio/6352495223a9b4.mp3",
+      "l": "audio/e82277d7636e2f.mp3"
+     },
+     {
+      "forme": "vous",
+      "fr": "Excusez-moi, je suis en retard.",
+      "zh": "对不起，我迟到了。（对“您”）",
+      "py": "duìbuqǐ, wǒ chídào le",
+      "a": "audio/a66bb10a0a5e31.mp3",
+      "l": "audio/89e939c42b8c87.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Saluer et dire au revoir",
+     "zh": "打招呼和告别"
+    },
+    "texte": {
+     "fr": "Bonjour : toute la journée. Bonsoir : à partir de 18 heures environ. Salut : seulement entre amis. On ajoute madame ou monsieur, sans le nom. Pour partir : au revoir, et souvent bonne journée ou bonne soirée.",
+     "zh": "Bonjour：白天都可以用。Bonsoir：大约从晚上六点开始用。Salut：只用于朋友之间（见面、告别都可以）。礼貌的时候加上 madame（女士）或 monsieur（先生），不加姓。告别时说 au revoir，常常再加一句 bonne journée（祝您今天愉快）或 bonne soirée（祝您晚上愉快）。"
+    },
+    "table": {
+     "entetes": [
+      "法语",
+      "什么时候",
+      "对谁"
+     ],
+     "lignes": [
+      [
+       "Bonjour, madame !",
+       "见面（白天）",
+       "所有人"
+      ],
+      [
+       "Bonsoir, monsieur !",
+       "见面（晚上）",
+       "所有人"
+      ],
+      [
+       "Salut !",
+       "见面或告别",
+       "只对朋友、家人"
+      ],
+      [
+       "Au revoir !",
+       "告别",
+       "所有人"
+      ],
+      [
+       "Bonne journée ! / Bonne soirée !",
+       "告别",
+       "所有人"
+      ],
+      [
+       "Bonne nuit !",
+       "睡觉前",
+       "家人、朋友"
+      ]
+     ]
+    },
+    "exemples": [
+     {
+      "fr": "Bonjour, madame !",
+      "zh": "您好，女士！",
+      "py": "nín hǎo, nǚshì",
+      "a": "audio/8e25086c43beac.mp3",
+      "l": "audio/2350053a67e39c.mp3"
+     },
+     {
+      "fr": "Bonsoir, monsieur !",
+      "zh": "晚上好，先生！",
+      "py": "wǎnshang hǎo, xiānsheng",
+      "a": "audio/79cc6fd794979b.mp3",
+      "l": "audio/51bcbdd4b24e55.mp3"
+     },
+     {
+      "fr": "Au revoir, bonne journée !",
+      "zh": "再见，祝您今天愉快！",
+      "py": "zàijiàn, zhù nín jīntiān yúkuài",
+      "a": "audio/b9d78e83fd1fb9.mp3",
+      "l": "audio/a0ea131ce01fb5.mp3"
+     },
+     {
+      "fr": "Salut, à demain !",
+      "zh": "拜拜，明天见！",
+      "py": "bàibai, míngtiān jiàn",
+      "a": "audio/a7f5da9b9f7e5c.mp3",
+      "l": "audio/1095c5289fab83.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Merci, pardon, désolé : remercier et s'excuser",
+     "zh": "谢谢、不好意思、对不起：道谢和道歉"
+    },
+    "texte": {
+     "fr": "Merci → De rien (entre amis) ou Je vous en prie (plus poli). Pardon : un petit accident, ou pour passer. Excusez-moi : avant de déranger quelqu'un. Je suis désolé(e) : une vraie excuse. Réponse : Ce n'est pas grave.",
+     "zh": "别人说 Merci（谢谢）→ 回答 De rien（不客气，朋友之间）或 Je vous en prie（不客气，更礼貌）。Pardon：小意外（碰到别人），或者请人让路。Excusez-moi：打扰别人、问问题之前。Je suis désolé(e)：真正的道歉。回答：Ce n'est pas grave（没关系）。"
+    },
+    "table": {
+     "entetes": [
+      "你说",
+      "什么时候",
+      "对方回答"
+     ],
+     "lignes": [
+      [
+       "Merci (beaucoup) !",
+       "道谢",
+       "De rien. / Je vous en prie."
+      ],
+      [
+       "Pardon !",
+       "碰到别人；请人让路",
+       "Ce n'est rien."
+      ],
+      [
+       "Excusez-moi…",
+       "打扰别人；问路",
+       "Oui ?"
+      ],
+      [
+       "Je suis désolée.",
+       "真正的道歉",
+       "Ce n'est pas grave."
+      ],
+      [
+       "Merci pour tout !",
+       "离开时道谢",
+       "Avec plaisir !"
+      ]
+     ]
+    },
+    "exemples": [
+     {
+      "fr": "Merci beaucoup !",
+      "zh": "非常感谢！",
+      "py": "fēicháng gǎnxiè",
+      "a": "audio/7a81a339a80a06.mp3",
+      "l": "audio/c682ba0f2cee52.mp3"
+     },
+     {
+      "fr": "Je vous en prie.",
+      "zh": "不客气。",
+      "py": "bú kèqi",
+      "a": "audio/78a3c4f7635409.mp3",
+      "l": "audio/9b3ae36b5b6d14.mp3"
+     },
+     {
+      "fr": "Pardon, je peux passer ?",
+      "zh": "不好意思，我可以过一下吗？",
+      "py": "bù hǎoyìsi, wǒ kěyǐ guò yíxià ma",
+      "a": "audio/db3d66830c6325.mp3",
+      "l": "audio/0098ff1ec3c730.mp3"
+     },
+     {
+      "fr": "Je suis désolée, je suis en retard.",
+      "zh": "对不起，我迟到了。",
+      "py": "duìbuqǐ, wǒ chídào le",
+      "a": "audio/06daf8145536db.mp3",
+      "l": "audio/812bc3f1adb73e.mp3"
+     },
+     {
+      "fr": "Ce n'est pas grave.",
+      "zh": "没关系。",
+      "py": "méi guānxi",
+      "a": "audio/70bfede3ba178b.mp3",
+      "l": "audio/fc78495d6f9964.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Le verbe pouvoir : demander poliment",
+     "zh": "动词 pouvoir（能、可以）：礼貌地请求"
+    },
+    "texte": {
+     "fr": "Pouvoir + infinitif pour demander quelque chose. Encore plus poli : je pourrais… ? vous pourriez… ? (comme je voudrais au Cours 3).",
+     "zh": "pouvoir（能、可以）+ 动词原形，用来请求。更客气的说法：je pourrais… ?（我可以……吗？）、vous pourriez… ?（您能……吗？），和第 3 课的 je voudrais 一样，是委婉的形式。"
+    },
+    "exemples": [
+     {
+      "forme": "je peux",
+      "fr": "Je peux entrer ?",
+      "zh": "我可以进来吗？",
+      "py": "wǒ kěyǐ jìnlái ma",
+      "a": "audio/5d20fc2816f4dd.mp3",
+      "l": "audio/c584f286d948d1.mp3"
+     },
+     {
+      "forme": "tu peux",
+      "fr": "Tu peux me passer le sel ?",
+      "zh": "你可以把盐递给我吗？",
+      "py": "nǐ kěyǐ bǎ yán dì gěi wǒ ma",
+      "a": "audio/23cc24261b74e4.mp3",
+      "l": "audio/41a6c1802af801.mp3"
+     },
+     {
+      "forme": "il / elle peut",
+      "fr": "Elle peut venir avec nous ?",
+      "zh": "她可以和我们一起来吗？",
+      "py": "tā kěyǐ hé wǒmen yìqǐ lái ma",
+      "a": "audio/a481940de7031d.mp3",
+      "l": "audio/a93883764f71b4.mp3"
+     },
+     {
+      "forme": "nous pouvons",
+      "fr": "Nous pouvons nous asseoir ici ?",
+      "zh": "我们可以坐这里吗？",
+      "py": "wǒmen kěyǐ zuò zhèlǐ ma",
+      "a": "audio/f6de7d0787cf1c.mp3",
+      "l": "audio/eecbe635c02bbe.mp3"
+     },
+     {
+      "forme": "vous pouvez",
+      "fr": "Vous pouvez répéter, s'il vous plaît ?",
+      "zh": "您可以再说一遍吗？",
+      "py": "nín kěyǐ zài shuō yí biàn ma",
+      "a": "audio/733c4055922670.mp3",
+      "l": "audio/a3e14ce9d6a350.mp3"
+     },
+     {
+      "forme": "ils / elles peuvent",
+      "fr": "Ils peuvent attendre un peu.",
+      "zh": "他们可以稍等一下。",
+      "py": "tāmen kěyǐ shāo děng yíxià",
+      "a": "audio/7f37758bcf9ba4.mp3",
+      "l": "audio/6b047251e223d0.mp3"
+     },
+     {
+      "forme": "je pourrais",
+      "fr": "Je pourrais avoir de l'eau, s'il vous plaît ?",
+      "zh": "我可以要一点水吗？",
+      "py": "wǒ kěyǐ yào yìdiǎn shuǐ ma",
+      "a": "audio/c877a4ec26ec6a.mp3",
+      "l": "audio/d54b9f170a26ad.mp3"
+     },
+     {
+      "forme": "vous pourriez",
+      "fr": "Vous pourriez fermer la porte, s'il vous plaît ?",
+      "zh": "您能把门关上吗？",
+      "py": "nín néng bǎ mén guānshang ma",
+      "a": "audio/2e3bcb41aa314f.mp3",
+      "l": "audio/f5ddfeb9863048.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "En France, on… : dire les règles",
+     "zh": "En France, on……：说规矩"
+    },
+    "texte": {
+     "fr": "On = les gens en général. Le verbe se conjugue comme avec il : on dit, on mange. Pour une règle : il faut + infinitif, il ne faut pas + infinitif (vu au Cours 4).",
+     "zh": "on = “人们、大家”，动词变位和 il 一样：on dit（大家说）、on mange（大家吃）。说规矩：il faut + 动词原形（应该……），il ne faut pas + 动词原形（不应该……）。（第 4 课学过 il faut。）"
+    },
+    "exemples": [
+     {
+      "fr": "En France, on dit bonjour en entrant dans un magasin.",
+      "zh": "在法国，进商店的时候要说“您好”。",
+      "py": "zài Fǎguó, jìn shāngdiàn de shíhou yào shuō “nín hǎo”",
+      "a": "audio/070b74e4aa8993.mp3",
+      "l": "audio/89686ec640dfaf.mp3"
+     },
+     {
+      "fr": "On ne parle pas la bouche pleine.",
+      "zh": "嘴里有东西的时候不说话。",
+      "py": "zuǐ li yǒu dōngxi de shíhou bù shuōhuà",
+      "a": "audio/f7a84b5958b1b9.mp3",
+      "l": "audio/04e3e564843a4d.mp3"
+     },
+     {
+      "fr": "Il faut dire merci.",
+      "zh": "要说谢谢。",
+      "py": "yào shuō xièxie",
+      "a": "audio/70c391cee8749b.mp3",
+      "l": "audio/72248236c094a7.mp3"
+     },
+     {
+      "fr": "Il ne faut pas arriver en avance.",
+      "zh": "不要早到。",
+      "py": "búyào zǎo dào",
+      "a": "audio/f2eaaed30109e2.mp3",
+      "l": "audio/99c101c1e66312.mp3"
+     },
+     {
+      "fr": "En Chine, on ne fait pas la bise.",
+      "zh": "在中国，人们不行贴面礼。",
+      "py": "zài Zhōngguó, rénmen bù xíng tiēmiànlǐ",
+      "a": "audio/2aac864a7f918f.mp3",
+      "l": "audio/fcc707612a4390.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "La bise ou la main ?",
+     "zh": "贴面礼还是握手？"
+    },
+    "texte": {
+     "fr": "Entre amis et en famille, on se fait la bise : joue contre joue, avec un petit bruit de baiser. À Paris et à Lyon, on fait deux bises ; dans d'autres régions, trois ou quatre. Au travail ou dans une situation officielle, on se serre la main. En cas de doute, on laisse l'autre faire le premier geste.",
+     "zh": "朋友和家人之间行贴面礼（la bise）：脸颊轻轻相贴，嘴里发出轻轻的亲吻声。在巴黎和里昂一般贴两下，其他地区可能三下或四下。工作或正式场合握手（se serrer la main）。拿不准的时候，等对方先做动作。"
+    },
+    "exemples": [
+     {
+      "fr": "On se fait la bise ?",
+      "zh": "我们贴个面吧？",
+      "py": "wǒmen tiē gè miàn ba",
+      "a": "audio/0b2349dd2c37bc.mp3",
+      "l": "audio/e08a3b9897a2cc.mp3"
+     },
+     {
+      "fr": "Ici, on fait deux bises ou trois ?",
+      "zh": "这里贴两下还是三下？",
+      "py": "zhèlǐ tiē liǎng xià háishi sān xià",
+      "a": "audio/9242a906929a55.mp3",
+      "l": "audio/7f9a879b6d5946.mp3"
+     },
+     {
+      "fr": "Enchantée, madame.",
+      "zh": "很高兴认识您，女士。（握手）",
+      "py": "hěn gāoxìng rènshi nín, nǚshì",
+      "a": "audio/cb8770ec875293.mp3",
+      "l": "audio/355e3b16e86747.mp3"
+     },
+     {
+      "fr": "Je préfère serrer la main.",
+      "zh": "我更习惯握手。",
+      "py": "wǒ gèng xíguàn wòshǒu",
+      "a": "audio/02a93d63a02916.mp3",
+      "l": "audio/d94f1bdc4b0358.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Invitée chez des amis",
+     "zh": "去朋友家做客"
+    },
+    "texte": {
+     "fr": "On n'arrive jamais en avance : 10 à 15 minutes de retard, c'est poli. On apporte un petit cadeau : des fleurs (pas de chrysanthèmes : ce sont les fleurs des morts), du vin, des chocolats ou un dessert. On ouvre un cadeau tout de suite et on dit merci. Le dîner commence vers 20 heures et il est long.",
+     "zh": "去朋友家千万别早到，晚到 10 到 15 分钟才算礼貌。带一份小礼物：花（不要送菊花：在法国菊花是献给逝者的）、葡萄酒、巧克力或者甜点。收到礼物要当面打开，并说谢谢。晚饭大约八点开始，吃得很久，一般按下面的顺序："
+    },
+    "table": {
+     "entetes": [
+      "顺序",
+      "法语",
+      "中文"
+     ],
+     "lignes": [
+      [
+       "1",
+       "l'apéritif",
+       "开胃酒和小点心"
+      ],
+      [
+       "2",
+       "l'entrée",
+       "前菜"
+      ],
+      [
+       "3",
+       "le plat principal",
+       "主菜"
+      ],
+      [
+       "4",
+       "le fromage",
+       "奶酪"
+      ],
+      [
+       "5",
+       "le dessert",
+       "甜点"
+      ],
+      [
+       "6",
+       "le café",
+       "咖啡"
+      ]
+     ]
+    },
+    "exemples": [
+     {
+      "fr": "Merci pour l'invitation !",
+      "zh": "谢谢您的邀请！",
+      "py": "xièxie nín de yāoqǐng",
+      "a": "audio/1a7d614bc5ba82.mp3",
+      "l": "audio/06b1627b42b3e9.mp3"
+     },
+     {
+      "fr": "C'est pour vous.",
+      "zh": "这是送给您的。",
+      "py": "zhè shì sòng gěi nín de",
+      "a": "audio/1bba8303923cc9.mp3",
+      "l": "audio/016ef9ee7947c6.mp3"
+     },
+     {
+      "fr": "Oh, c'est très gentil, merci !",
+      "zh": "啊，您太客气了，谢谢！",
+      "py": "a, nín tài kèqi le, xièxie",
+      "voix": "H",
+      "a": "audio/81f839214a70b9.mp3",
+      "l": "audio/47b798f2f66bbf.mp3"
+     },
+     {
+      "fr": "Je peux vous aider ?",
+      "zh": "我可以帮您吗？",
+      "py": "wǒ kěyǐ bāng nín ma",
+      "a": "audio/794ad2fde61de7.mp3",
+      "l": "audio/3c52ec453d051b.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "À table : les bonnes manières",
+     "zh": "餐桌礼仪"
+    },
+    "texte": {
+     "fr": "On commence à manger quand l'hôte dit « Bon appétit ». Les mains restent sur la table (pas les coudes). Le pain se pose sur la table, à côté de l'assiette, et on le casse avec les doigts. On mange sans bruit. Finir son assiette, c'est un compliment.",
+     "zh": "等主人说 Bon appétit（祝大家胃口好）以后再开始吃。两只手放在桌上（手腕靠着桌边，胳膊肘不放在桌上），不要放在腿上。面包直接放在桌上、盘子旁边，用手掰，不用刀切。吃东西不出声。把盘子里的菜吃完是对主人的称赞。"
+    },
+    "table": {
+     "entetes": [
+      "Il faut…（要）",
+      "Il ne faut pas…（不要）"
+     ],
+     "lignes": [
+      [
+       "attendre « Bon appétit »",
+       "commencer avant les autres"
+      ],
+      [
+       "garder les mains sur la table",
+       "mettre les coudes sur la table"
+      ],
+      [
+       "casser le pain avec les doigts",
+       "couper le pain avec le couteau"
+      ],
+      [
+       "finir son assiette",
+       "faire du bruit en mangeant"
+      ],
+      [
+       "regarder les yeux quand on trinque",
+       "parler la bouche pleine"
+      ],
+      [
+       "servir les autres avant soi",
+       "regarder son téléphone"
+      ]
+     ]
+    },
+    "exemples": [
+     {
+      "fr": "Bon appétit !",
+      "zh": "祝大家胃口好！",
+      "py": "zhù dàjiā wèikǒu hǎo",
+      "a": "audio/4586cc83fd1b81.mp3",
+      "l": "audio/74d9f5289187c4.mp3"
+     },
+     {
+      "fr": "À votre santé !",
+      "zh": "祝您健康！（碰杯时说）",
+      "py": "zhù nín jiànkāng",
+      "a": "audio/e852f679ae882e.mp3",
+      "l": "audio/00f37dd64c3d7d.mp3"
+     },
+     {
+      "fr": "Santé !",
+      "zh": "干杯！",
+      "py": "gānbēi",
+      "a": "audio/276c3d303a16e8.mp3",
+      "l": "audio/daf264d162db64.mp3"
+     },
+     {
+      "fr": "C'est délicieux !",
+      "zh": "真好吃！",
+      "py": "zhēn hǎochī",
+      "a": "audio/49db8eb9e5422d.mp3",
+      "l": "audio/954566b5d10919.mp3"
+     },
+     {
+      "fr": "Vous pouvez me passer le pain, s'il vous plaît ?",
+      "zh": "您可以把面包递给我吗？",
+      "py": "nín kěyǐ bǎ miànbāo dì gěi wǒ ma",
+      "a": "audio/b209d6ca85ed71.mp3",
+      "l": "audio/2b76dedbc774d8.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "France / Chine : quelques différences",
+     "zh": "法国和中国：一些不同的习惯"
+    },
+    "texte": {
+     "fr": "Il n'y a pas de bonne ou de mauvaise politesse : chaque pays a ses règles. Voici des différences fréquentes (elles changent selon les personnes et les régions).",
+     "zh": "礼貌没有对错之分，每个国家都有自己的规矩。下面是一些常见的不同（因人、因地而异）。"
+    },
+    "table": {
+     "entetes": [
+      "场合",
+      "在法国",
+      "在中国（常见）"
+     ],
+     "lignes": [
+      [
+       "进商店",
+       "一定要说 Bonjour, madame / monsieur，走时说 Au revoir",
+       "不一定和店员打招呼"
+      ],
+      [
+       "见面",
+       "朋友之间贴面礼，正式场合握手",
+       "点头或握手，很少有身体接触"
+      ],
+      [
+       "收到礼物",
+       "当面打开，马上说谢谢",
+       "常常不当面打开，有时先客气推辞"
+      ],
+      [
+       "被夸奖",
+       "直接说 Merci !",
+       "常常谦虚：“哪里哪里”"
+      ],
+      [
+       "吃饭",
+       "每人一个盘子，吃东西不出声",
+       "大家一起夹菜，吃面条可以出声"
+      ],
+      [
+       "剩饭",
+       "吃完表示好吃",
+       "留一点表示主人准备得很丰盛"
+      ],
+      [
+       "敬酒",
+       "开始时一起说 Santé !，看着对方的眼睛",
+       "常常多次敬酒，说“干杯”"
+      ],
+      [
+       "买单",
+       "朋友之间常常 AA（on partage l'addition）",
+       "常常一个人请客，大家抢着买单"
+      ],
+      [
+       "聊天",
+       "一般不问工资、年龄、体重",
+       "问年龄、工资比较常见"
+      ]
+     ]
+    }
+   }
+  ],
+  "groupes": [
+   {
+    "titre": {
+     "fr": "Les mots de la politesse",
+     "zh": "礼貌用语"
+    },
+    "voix": "F",
+    "items": [
+     {
+      "fr": "Bonjour, madame !",
+      "zh": "您好，女士！",
+      "py": "nín hǎo, nǚshì",
+      "a": "audio/8e25086c43beac.mp3",
+      "l": "audio/2350053a67e39c.mp3"
+     },
+     {
+      "fr": "Bonsoir, monsieur !",
+      "zh": "晚上好，先生！",
+      "py": "wǎnshang hǎo, xiānsheng",
+      "a": "audio/79cc6fd794979b.mp3",
+      "l": "audio/51bcbdd4b24e55.mp3"
+     },
+     {
+      "fr": "S'il vous plaît.",
+      "zh": "请。/ 劳驾。",
+      "py": "qǐng. / láojià",
+      "a": "audio/67afe71daa9def.mp3",
+      "l": "audio/739033fcf0d47e.mp3"
+     },
+     {
+      "fr": "Merci beaucoup !",
+      "zh": "非常感谢！",
+      "py": "fēicháng gǎnxiè",
+      "a": "audio/7a81a339a80a06.mp3",
+      "l": "audio/c682ba0f2cee52.mp3"
+     },
+     {
+      "fr": "Je vous en prie.",
+      "zh": "不客气。",
+      "py": "bú kèqi",
+      "a": "audio/78a3c4f7635409.mp3",
+      "l": "audio/9b3ae36b5b6d14.mp3"
+     },
+     {
+      "fr": "De rien !",
+      "zh": "不客气！（朋友之间）",
+      "py": "bú kèqi",
+      "a": "audio/9b75c72f30503e.mp3",
+      "l": "audio/1a541ad69ee63d.mp3"
+     },
+     {
+      "fr": "Pardon !",
+      "zh": "不好意思！",
+      "py": "bù hǎoyìsi",
+      "a": "audio/36aa9a15020535.mp3",
+      "l": "audio/a68f07ad7845b4.mp3"
+     },
+     {
+      "fr": "Excusez-moi, madame.",
+      "zh": "打扰一下，女士。",
+      "py": "dǎrǎo yíxià, nǚshì",
+      "a": "audio/b177237fd274cf.mp3",
+      "l": "audio/5c03b5e55c491f.mp3"
+     },
+     {
+      "fr": "Je suis vraiment désolée.",
+      "zh": "真的很抱歉。",
+      "py": "zhēn de hěn bàoqiàn",
+      "a": "audio/05980ee7338a11.mp3",
+      "l": "audio/1c083808b03ee3.mp3"
+     },
+     {
+      "fr": "Ce n'est pas grave.",
+      "zh": "没关系。",
+      "py": "méi guānxi",
+      "voix": "H",
+      "a": "audio/91ccd0bfebafa6.mp3",
+      "l": "audio/ce1c4c8054cd71.mp3"
+     },
+     {
+      "fr": "Au revoir, bonne journée !",
+      "zh": "再见，祝您今天愉快！",
+      "py": "zàijiàn, zhù nín jīntiān yúkuài",
+      "a": "audio/b9d78e83fd1fb9.mp3",
+      "l": "audio/a0ea131ce01fb5.mp3"
+     },
+     {
+      "fr": "Merci, vous aussi !",
+      "zh": "谢谢，您也是！",
+      "py": "xièxie, nín yě shì",
+      "a": "audio/5ff5addab6ef64.mp3",
+      "l": "audio/811dd5ebe74b96.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Tu ou vous ?",
+     "zh": "tu 还是 vous？"
+    },
+    "voix": "F",
+    "items": [
+     {
+      "fr": "Comment allez-vous ?",
+      "zh": "您好吗？",
+      "py": "nín hǎo ma",
+      "a": "audio/277aec04b7b201.mp3",
+      "l": "audio/5fbcf588c1f708.mp3"
+     },
+     {
+      "fr": "Et toi, ça va ?",
+      "zh": "你呢，还好吗？",
+      "py": "nǐ ne, hái hǎo ma",
+      "a": "audio/d57ffda01fd64c.mp3",
+      "l": "audio/2f54ffd5c7c6cd.mp3"
+     },
+     {
+      "fr": "Comment vous vous appelez ?",
+      "zh": "您叫什么名字？",
+      "py": "nín jiào shénme míngzi",
+      "a": "audio/3b21cb3246f974.mp3",
+      "l": "audio/544288e455e4cc.mp3"
+     },
+     {
+      "fr": "Je vous présente mon amie Lin.",
+      "zh": "我给您介绍一下我的朋友琳。",
+      "py": "wǒ gěi nín jièshào yíxià wǒ de péngyou Lín",
+      "voix": "F2",
+      "a": "audio/25efe967194f78.mp3",
+      "l": "audio/32ce8a01fcfd1f.mp3"
+     },
+     {
+      "fr": "Je te présente Camille.",
+      "zh": "我给你介绍一下卡米耶。",
+      "py": "wǒ gěi nǐ jièshào yíxià Kǎmǐyē",
+      "a": "audio/1556e3e685972a.mp3",
+      "l": "audio/cdf1206db8fe8d.mp3"
+     },
+     {
+      "fr": "On se tutoie ?",
+      "zh": "我们用 tu 相称吧？",
+      "py": "wǒmen yòng tu xiāngchēng ba",
+      "voix": "F2",
+      "a": "audio/9a7597d1126d02.mp3",
+      "l": "audio/b7215930b47810.mp3"
+     },
+     {
+      "fr": "Tu peux me tutoyer, tu sais !",
+      "zh": "你知道吗，你可以用 tu 称呼我！",
+      "py": "nǐ zhīdào ma, nǐ kěyǐ yòng tu chēnghu wǒ",
+      "voix": "H",
+      "a": "audio/bee6a520fb4520.mp3",
+      "l": "audio/c743234df409a4.mp3"
+     },
+     {
+      "fr": "Je vous vouvoie ou je vous tutoie ?",
+      "zh": "我该用 vous 还是 tu 称呼您？",
+      "py": "wǒ gāi yòng vous háishi tu chēnghu nín",
+      "a": "audio/f02d2c06156f21.mp3",
+      "l": "audio/98c53aa3fb1b61.mp3"
+     },
+     {
+      "fr": "D'accord, avec plaisir !",
+      "zh": "好的，很乐意！",
+      "py": "hǎo de, hěn lèyì",
+      "a": "audio/487bda2196174d.mp3",
+      "l": "audio/794f91477d42f5.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Chez des amis",
+     "zh": "在朋友家"
+    },
+    "voix": "F",
+    "items": [
+     {
+      "fr": "Entrez, entrez !",
+      "zh": "请进，请进！",
+      "py": "qǐng jìn, qǐng jìn",
+      "voix": "H",
+      "a": "audio/f776e81634b6b6.mp3",
+      "l": "audio/0840ff1eba4603.mp3"
+     },
+     {
+      "fr": "Merci pour l'invitation !",
+      "zh": "谢谢您的邀请！",
+      "py": "xièxie nín de yāoqǐng",
+      "a": "audio/1a7d614bc5ba82.mp3",
+      "l": "audio/06b1627b42b3e9.mp3"
+     },
+     {
+      "fr": "C'est pour vous.",
+      "zh": "这是送给您的。",
+      "py": "zhè shì sòng gěi nín de",
+      "a": "audio/1bba8303923cc9.mp3",
+      "l": "audio/016ef9ee7947c6.mp3"
+     },
+     {
+      "fr": "Qu'est-ce que je peux apporter ?",
+      "zh": "我可以带点什么？",
+      "py": "wǒ kěyǐ dài diǎn shénme",
+      "a": "audio/d16c7eb4fb4dd8.mp3",
+      "l": "audio/02cabcb92ae820.mp3"
+     },
+     {
+      "fr": "Je peux vous aider ?",
+      "zh": "我可以帮您吗？",
+      "py": "wǒ kěyǐ bāng nín ma",
+      "a": "audio/794ad2fde61de7.mp3",
+      "l": "audio/3c52ec453d051b.mp3"
+     },
+     {
+      "fr": "Vous avez une très belle maison !",
+      "zh": "您家真漂亮！",
+      "py": "nín jiā zhēn piàoliang",
+      "a": "audio/79c9982dfe5401.mp3",
+      "l": "audio/e0c333dcb41837.mp3"
+     },
+     {
+      "fr": "Fais comme chez toi !",
+      "zh": "别客气，就当在自己家！",
+      "py": "bié kèqi, jiù dāng zài zìjǐ jiā",
+      "voix": "H",
+      "a": "audio/d8f3ca02ef5cb8.mp3",
+      "l": "audio/23c45fb35fc831.mp3"
+     },
+     {
+      "fr": "Il est tard, je vais rentrer.",
+      "zh": "很晚了，我该回去了。",
+      "py": "hěn wǎn le, wǒ gāi huíqu le",
+      "a": "audio/c76cd65c969259.mp3",
+      "l": "audio/8910fdf3b5254a.mp3"
+     },
+     {
+      "fr": "Merci pour cette excellente soirée !",
+      "zh": "谢谢，今晚过得真愉快！",
+      "py": "xièxie, jīnwǎn guò de zhēn yúkuài",
+      "a": "audio/2e3f709283d44e.mp3",
+      "l": "audio/be9ee66c159d41.mp3"
+     },
+     {
+      "fr": "La prochaine fois, c'est chez moi !",
+      "zh": "下次来我家！",
+      "py": "xià cì lái wǒ jiā",
+      "a": "audio/075446668491d3.mp3",
+      "l": "audio/5b62fe8f8d470b.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "À table",
+     "zh": "在饭桌上"
+    },
+    "voix": "F",
+    "items": [
+     {
+      "fr": "Bon appétit !",
+      "zh": "祝大家胃口好！",
+      "py": "zhù dàjiā wèikǒu hǎo",
+      "a": "audio/4586cc83fd1b81.mp3",
+      "l": "audio/74d9f5289187c4.mp3"
+     },
+     {
+      "fr": "À votre santé !",
+      "zh": "祝您健康！（碰杯时说）",
+      "py": "zhù nín jiànkāng",
+      "a": "audio/e852f679ae882e.mp3",
+      "l": "audio/00f37dd64c3d7d.mp3"
+     },
+     {
+      "fr": "Santé !",
+      "zh": "干杯！",
+      "py": "gānbēi",
+      "a": "audio/276c3d303a16e8.mp3",
+      "l": "audio/daf264d162db64.mp3"
+     },
+     {
+      "fr": "C'est délicieux !",
+      "zh": "真好吃！",
+      "py": "zhēn hǎochī",
+      "a": "audio/49db8eb9e5422d.mp3",
+      "l": "audio/954566b5d10919.mp3"
+     },
+     {
+      "fr": "Vous pouvez me passer le pain, s'il vous plaît ?",
+      "zh": "您可以把面包递给我吗？",
+      "py": "nín kěyǐ bǎ miànbāo dì gěi wǒ ma",
+      "a": "audio/b209d6ca85ed71.mp3",
+      "l": "audio/2b76dedbc774d8.mp3"
+     },
+     {
+      "fr": "Vous en voulez encore un peu ?",
+      "zh": "您还要再来一点吗？",
+      "py": "nín hái yào zài lái yìdiǎn ma",
+      "voix": "H",
+      "a": "audio/b4006526d7b344.mp3",
+      "l": "audio/06c17083db051e.mp3"
+     },
+     {
+      "fr": "Oui, avec plaisir !",
+      "zh": "好的，很乐意！",
+      "py": "hǎo de, hěn lèyì",
+      "a": "audio/177c2850cd5fbd.mp3",
+      "l": "audio/927f1773e09f08.mp3"
+     },
+     {
+      "fr": "Non merci, je n'ai plus faim.",
+      "zh": "不用了，谢谢，我吃饱了。",
+      "py": "búyòng le, xièxie, wǒ chībǎo le",
+      "a": "audio/87642469b5337f.mp3",
+      "l": "audio/8593768d10a344.mp3"
+     },
+     {
+      "fr": "C'était excellent, bravo !",
+      "zh": "太好吃了，厨艺真棒！",
+      "py": "tài hǎochī le, chúyì zhēn bàng",
+      "a": "audio/6359ea79a791b5.mp3",
+      "l": "audio/ab6bd8403af3a7.mp3"
+     },
+     {
+      "fr": "Je peux avoir la recette ?",
+      "zh": "可以告诉我做法吗？",
+      "py": "kěyǐ gàosu wǒ zuòfǎ ma",
+      "a": "audio/dccf3a82d7482b.mp3",
+      "l": "audio/9e5e57586b7cd0.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Les bonnes manières en France",
+     "zh": "法国的礼仪规矩"
+    },
+    "voix": "H",
+    "items": [
+     {
+      "fr": "En France, on dit bonjour en entrant dans un magasin.",
+      "zh": "在法国，进商店的时候要说“您好”。",
+      "py": "zài Fǎguó, jìn shāngdiàn de shíhou yào shuō “nín hǎo”",
+      "a": "audio/17b22db247edd8.mp3",
+      "l": "audio/374f88f8f10b0d.mp3"
+     },
+     {
+      "fr": "On dit aussi bonjour au chauffeur de bus.",
+      "zh": "上公交车也要跟司机说“您好”。",
+      "py": "shàng gōngjiāochē yě yào gēn sījī shuō “nín hǎo”",
+      "a": "audio/f97d226592c510.mp3",
+      "l": "audio/12f0f57d066c37.mp3"
+     },
+     {
+      "fr": "On fait la queue et on attend son tour.",
+      "zh": "要排队，等轮到自己。",
+      "py": "yào páiduì, děng lúndào zìjǐ",
+      "a": "audio/438a657ccca9ce.mp3",
+      "l": "audio/5c062e224cef01.mp3"
+     },
+     {
+      "fr": "Dans le métro, on parle doucement.",
+      "zh": "在地铁里小声说话。",
+      "py": "zài dìtiě li xiǎoshēng shuōhuà",
+      "a": "audio/c26ff4920014fa.mp3",
+      "l": "audio/7947c6ac0793c9.mp3"
+     },
+     {
+      "fr": "Chez des amis, on n'arrive pas en avance.",
+      "zh": "去朋友家不要早到。",
+      "py": "qù péngyou jiā búyào zǎo dào",
+      "a": "audio/249461c8daba64.mp3",
+      "l": "audio/a2a70680ea5121.mp3"
+     },
+     {
+      "fr": "On apporte un petit cadeau.",
+      "zh": "带一份小礼物。",
+      "py": "dài yí fèn xiǎo lǐwù",
+      "a": "audio/19a8c283370dc2.mp3",
+      "l": "audio/7c5d3b375621e1.mp3"
+     },
+     {
+      "fr": "On garde les mains sur la table.",
+      "zh": "手放在桌子上。",
+      "py": "shǒu fàng zài zhuōzi shang",
+      "a": "audio/fc34dcaa5415e6.mp3",
+      "l": "audio/0c6f608e555f18.mp3"
+     },
+     {
+      "fr": "On pose le pain sur la table, à côté de l'assiette.",
+      "zh": "面包放在桌上，盘子旁边。",
+      "py": "miànbāo fàng zài zhuō shang, pánzi pángbiān",
+      "a": "audio/86452d4b8b9883.mp3",
+      "l": "audio/7cecb62672cf9d.mp3"
+     },
+     {
+      "fr": "On mange sans bruit.",
+      "zh": "吃东西不出声。",
+      "py": "chī dōngxi bù chūshēng",
+      "a": "audio/7af0d1bc1909c6.mp3",
+      "l": "audio/a6d197b1543311.mp3"
+     },
+     {
+      "fr": "On ne demande pas le salaire.",
+      "zh": "不问别人的工资。",
+      "py": "bú wèn biérén de gōngzī",
+      "a": "audio/031936ad636ccb.mp3",
+      "l": "audio/6c17c23f1fab84.mp3"
+     },
+     {
+      "fr": "Entre amis, on partage souvent l'addition.",
+      "zh": "朋友之间常常 AA 制。",
+      "py": "péngyou zhījiān chángcháng AA zhì",
+      "a": "audio/c4f72b17575280.mp3",
+      "l": "audio/26ffeecee32c40.mp3"
+     }
+    ]
+   }
+  ],
+  "dialogues": [
+   {
+    "titre": {
+     "fr": "À la boulangerie : bonjour d'abord !",
+     "zh": "在面包店：先说“您好”！"
+    },
+    "roles": {
+     "B": {
+      "nom": "Boulanger",
+      "voix": "H2"
+     },
+     "L": {
+      "nom": "Lin",
+      "voix": "F"
+     }
+    },
+    "eleve": "L",
+    "lignes": [
+     {
+      "qui": "L",
+      "fr": "Une baguette, s'il vous plaît.",
+      "zh": "请给我一根法棍。",
+      "py": "qǐng gěi wǒ yì gēn fǎgùn",
+      "a": "audio/ae395d1a6fc6bb.mp3",
+      "l": "audio/63392a0bd22fe9.mp3"
+     },
+     {
+      "qui": "B",
+      "fr": "Bonjour, madame !",
+      "zh": "您好，女士！",
+      "py": "nín hǎo, nǚshì",
+      "a": "audio/ecaf13f17c728c.mp3",
+      "l": "audio/5523717bb6a0b9.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Oh, pardon ! Bonjour, monsieur !",
+      "zh": "啊，不好意思！您好，先生！",
+      "py": "a, bù hǎoyìsi! nín hǎo, xiānsheng",
+      "a": "audio/92d339b7980a01.mp3",
+      "l": "audio/73a72e41045a12.mp3"
+     },
+     {
+      "qui": "B",
+      "fr": "Bonjour ! Qu'est-ce que je vous sers ?",
+      "zh": "您好！您要点什么？",
+      "py": "nín hǎo! nín yào diǎn shénme",
+      "a": "audio/64336a8b31ebb7.mp3",
+      "l": "audio/0ad8d6d57f9d17.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Je voudrais une baguette et deux croissants, s'il vous plaît.",
+      "zh": "我想要一根法棍和两个羊角面包。",
+      "py": "wǒ xiǎng yào yì gēn fǎgùn hé liǎng gè yángjiǎo miànbāo",
+      "a": "audio/3b30f005362b88.mp3",
+      "l": "audio/1315b06855ec89.mp3"
+     },
+     {
+      "qui": "B",
+      "fr": "Et avec ceci ?",
+      "zh": "还要别的吗？",
+      "py": "hái yào biéde ma",
+      "a": "audio/7c1187f57b5709.mp3",
+      "l": "audio/cc5a236806b804.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "C'est tout, merci.",
+      "zh": "就这些，谢谢。",
+      "py": "jiù zhèxiē, xièxie",
+      "a": "audio/65e42ae41dd2fa.mp3",
+      "l": "audio/c02b8a22a91b0d.mp3"
+     },
+     {
+      "qui": "B",
+      "fr": "Trois euros soixante, s'il vous plaît.",
+      "zh": "一共三欧元六十。",
+      "py": "yígòng sān ōuyuán liùshí",
+      "a": "audio/5179a20b291839.mp3",
+      "l": "audio/89e31adb72ae8c.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Voilà.",
+      "zh": "给您。",
+      "py": "gěi nín",
+      "a": "audio/49b1156215cc16.mp3",
+      "l": "audio/cffabcedc5ddcf.mp3"
+     },
+     {
+      "qui": "B",
+      "fr": "Merci. Et voilà votre monnaie.",
+      "zh": "谢谢。这是找您的零钱。",
+      "py": "xièxie. zhè shì zhǎo nín de língqián",
+      "a": "audio/564f4cf25962be.mp3",
+      "l": "audio/e4a5ff7fdfee43.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Merci beaucoup. Au revoir, monsieur !",
+      "zh": "非常感谢。再见，先生！",
+      "py": "fēicháng gǎnxiè. zàijiàn, xiānsheng",
+      "a": "audio/bd28759be9bf12.mp3",
+      "l": "audio/03de570c96c348.mp3"
+     },
+     {
+      "qui": "B",
+      "fr": "Au revoir, madame. Bonne journée !",
+      "zh": "再见，女士。祝您今天愉快！",
+      "py": "zàijiàn, nǚshì. zhù nín jīntiān yúkuài",
+      "a": "audio/3e5785698f3f41.mp3",
+      "l": "audio/16da738a5f0ccb.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Merci, vous aussi !",
+      "zh": "谢谢，您也是！",
+      "py": "xièxie, nín yě shì",
+      "a": "audio/5ff5addab6ef64.mp3",
+      "l": "audio/811dd5ebe74b96.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Chez les parents de Camille",
+     "zh": "在卡米耶的父母家"
+    },
+    "roles": {
+     "P": {
+      "nom": "Philippe",
+      "voix": "H"
+     },
+     "C": {
+      "nom": "Camille",
+      "voix": "F2"
+     },
+     "L": {
+      "nom": "Lin",
+      "voix": "F"
+     }
+    },
+    "eleve": "L",
+    "lignes": [
+     {
+      "qui": "P",
+      "fr": "Bonsoir ! Entrez, entrez !",
+      "zh": "晚上好！请进，请进！",
+      "py": "wǎnshang hǎo! qǐng jìn, qǐng jìn",
+      "a": "audio/1bc9aeab379c52.mp3",
+      "l": "audio/6cff17840b5f31.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Bonsoir, monsieur. Je suis Lin, une amie de Camille.",
+      "zh": "晚上好，先生。我是琳，卡米耶的朋友。",
+      "py": "wǎnshang hǎo, xiānsheng. wǒ shì Lín, Kǎmǐyē de péngyou",
+      "a": "audio/42138387a2c5c3.mp3",
+      "l": "audio/9f95c78cf197af.mp3"
+     },
+     {
+      "qui": "P",
+      "fr": "Enchanté, Lin ! Moi, c'est Philippe, le père de Camille.",
+      "zh": "很高兴认识你，琳！我是菲利普，卡米耶的爸爸。",
+      "py": "hěn gāoxìng rènshi nǐ, Lín! wǒ shì Fēilìpǔ, Kǎmǐyē de bàba",
+      "a": "audio/3286900597c2df.mp3",
+      "l": "audio/5c96f5d7c61c02.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Enchantée, monsieur. Merci pour l'invitation. C'est pour vous.",
+      "zh": "很高兴认识您，先生。谢谢您的邀请。这是送给您的。",
+      "py": "hěn gāoxìng rènshi nín, xiānsheng. xièxie nín de yāoqǐng. zhè shì sòng gěi nín de",
+      "a": "audio/caa2b7b84f3b51.mp3",
+      "l": "audio/0fcfbff6a912ed.mp3"
+     },
+     {
+      "qui": "P",
+      "fr": "Oh, des fleurs ! C'est très gentil, merci !",
+      "zh": "啊，是花！您太客气了，谢谢！",
+      "py": "a, shì huā! nín tài kèqi le, xièxie",
+      "a": "audio/b82007a34c5017.mp3",
+      "l": "audio/686dcd562dda21.mp3"
+     },
+     {
+      "qui": "C",
+      "fr": "Salut, Lin ! On se fait la bise ?",
+      "zh": "你好，琳！我们贴个面吧？",
+      "py": "nǐ hǎo, Lín! wǒmen tiē gè miàn ba",
+      "a": "audio/1bfa448b90c221.mp3",
+      "l": "audio/51e0dc93a86ed6.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Oui ! Ici, on fait deux bises ?",
+      "zh": "好啊！这里是贴两下吗？",
+      "py": "hǎo a! zhèlǐ shì tiē liǎng xià ma",
+      "a": "audio/9797925e3ec937.mp3",
+      "l": "audio/70022952aa1dce.mp3"
+     },
+     {
+      "qui": "C",
+      "fr": "Oui, deux, à Lyon. Et en Chine ?",
+      "zh": "对，在里昂是两下。在中国呢？",
+      "py": "duì, zài Lǐ'áng shì liǎng xià. zài Zhōngguó ne",
+      "a": "audio/a7c480721bd000.mp3",
+      "l": "audio/05eeb76b5a8a9e.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "En Chine, on ne fait pas la bise !",
+      "zh": "在中国，我们不行贴面礼！",
+      "py": "zài Zhōngguó, wǒmen bù xíng tiēmiànlǐ",
+      "a": "audio/59bac7e946603e.mp3",
+      "l": "audio/35a614c4c0d1b0.mp3"
+     },
+     {
+      "qui": "P",
+      "fr": "Lin, vous voulez boire quelque chose ?",
+      "zh": "琳，您想喝点什么吗？",
+      "py": "Lín, nín xiǎng hē diǎn shénme ma",
+      "a": "audio/0f6b508b5742b6.mp3",
+      "l": "audio/c7e7a6860134ee.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Oui, avec plaisir. Vous avez un jus de fruits ?",
+      "zh": "好的，谢谢。您有果汁吗？",
+      "py": "hǎo de, xièxie. nín yǒu guǒzhī ma",
+      "a": "audio/54fdebb9b4caab.mp3",
+      "l": "audio/e78d2d8cfd6c29.mp3"
+     },
+     {
+      "qui": "P",
+      "fr": "Bien sûr. Et tu peux me tutoyer, tu sais !",
+      "zh": "当然有。还有，你可以用 tu 称呼我！",
+      "py": "dāngrán yǒu. hái yǒu, nǐ kěyǐ yòng tu chēnghu wǒ",
+      "a": "audio/7a4a74104bf5ed.mp3",
+      "l": "audio/e5415a1c7bff36.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "D'accord, avec plaisir ! Merci, Philippe.",
+      "zh": "好的，很乐意！谢谢你，菲利普。",
+      "py": "hǎo de, hěn lèyì! xièxie nǐ, Fēilìpǔ",
+      "a": "audio/940fdd2012ba95.mp3",
+      "l": "audio/a28ce3e78f1d67.mp3"
+     },
+     {
+      "qui": "P",
+      "fr": "Fais comme chez toi !",
+      "zh": "别客气，就当在自己家！",
+      "py": "bié kèqi, jiù dāng zài zìjǐ jiā",
+      "a": "audio/d8f3ca02ef5cb8.mp3",
+      "l": "audio/23c45fb35fc831.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "À table !",
+     "zh": "开饭了！"
+    },
+    "image": "images/table_francaise.png",
+    "legende": {
+     "fr": "Le couvert à la française : la fourchette à gauche, le couteau et la cuillère à droite, le pain sur la table.",
+     "zh": "法式餐具摆法：叉子在左边，刀和勺子在右边，面包直接放在桌上。"
+    },
+    "roles": {
+     "P": {
+      "nom": "Philippe",
+      "voix": "H"
+     },
+     "C": {
+      "nom": "Camille",
+      "voix": "F2"
+     },
+     "L": {
+      "nom": "Lin",
+      "voix": "F"
+     }
+    },
+    "eleve": "L",
+    "lignes": [
+     {
+      "qui": "P",
+      "fr": "À table ! Bon appétit, tout le monde !",
+      "zh": "开饭了！祝大家胃口好！",
+      "py": "kāifàn le! zhù dàjiā wèikǒu hǎo",
+      "a": "audio/57fccb3cff4f67.mp3",
+      "l": "audio/e1b62963af7b9f.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Merci, bon appétit !",
+      "zh": "谢谢，祝大家胃口好！",
+      "py": "xièxie, zhù dàjiā wèikǒu hǎo",
+      "a": "audio/7786eac9583c41.mp3",
+      "l": "audio/24051b4314a158.mp3"
+     },
+     {
+      "qui": "C",
+      "fr": "Lin, tu peux me passer le pain, s'il te plaît ?",
+      "zh": "琳，你可以把面包递给我吗？",
+      "py": "Lín, nǐ kěyǐ bǎ miànbāo dì gěi wǒ ma",
+      "a": "audio/f0519ce0a4e702.mp3",
+      "l": "audio/0ce76ccb8456c4.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Bien sûr, voilà.",
+      "zh": "当然，给你。",
+      "py": "dāngrán, gěi nǐ",
+      "a": "audio/497edf467eec2b.mp3",
+      "l": "audio/0ccdd5088f0823.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Mmm, c'est délicieux ! Bravo, Philippe !",
+      "zh": "嗯，真好吃！菲利普，厨艺真棒！",
+      "py": "ng, zhēn hǎochī! Fēilìpǔ, chúyì zhēn bàng",
+      "a": "audio/cb325d911ada87.mp3",
+      "l": "audio/7c372d0328a3e7.mp3"
+     },
+     {
+      "qui": "P",
+      "fr": "Merci ! C'est une spécialité de Lyon.",
+      "zh": "谢谢！这是里昂的特色菜。",
+      "py": "xièxie! zhè shì Lǐ'áng de tèsè cài",
+      "a": "audio/c18ed49ac40ab6.mp3",
+      "l": "audio/5f6dbd0e5af609.mp3"
+     },
+     {
+      "qui": "P",
+      "fr": "À ta santé, Lin ! Bienvenue à Lyon !",
+      "zh": "琳，祝你健康！欢迎来到里昂！",
+      "py": "Lín, zhù nǐ jiànkāng! huānyíng lái dào Lǐ'áng",
+      "a": "audio/97466ce0c0d5d1.mp3",
+      "l": "audio/5d21ac458ecc54.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "À votre santé ! Oh pardon… à ta santé !",
+      "zh": "祝您健康！啊，不好意思……祝你健康！",
+      "py": "zhù nín jiànkāng! a, bù hǎoyìsi… zhù nǐ jiànkāng",
+      "a": "audio/7ce25c39691d9e.mp3",
+      "l": "audio/9abad28a07f28e.mp3"
+     },
+     {
+      "qui": "C",
+      "fr": "Regarde-nous dans les yeux, Lin ! En France, c'est important.",
+      "zh": "看着我们的眼睛，琳！在法国，这很重要。",
+      "py": "kànzhe wǒmen de yǎnjing, Lín! zài Fǎguó, zhè hěn zhòngyào",
+      "a": "audio/8942daac3d9cda.mp3",
+      "l": "audio/da2e6b925af04a.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "D'accord ! Santé !",
+      "zh": "好的！干杯！",
+      "py": "hǎo de! gānbēi",
+      "a": "audio/93d75a49c00333.mp3",
+      "l": "audio/ed656fa079b6d6.mp3"
+     },
+     {
+      "qui": "P",
+      "fr": "Tu en veux encore un peu ?",
+      "zh": "你还要再来一点吗？",
+      "py": "nǐ hái yào zài lái yìdiǎn ma",
+      "a": "audio/7040cb21636f1d.mp3",
+      "l": "audio/f384bdfadf00ff.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Non merci, c'était excellent, mais je n'ai plus faim.",
+      "zh": "不用了，谢谢，太好吃了，可是我吃饱了。",
+      "py": "búyòng le, xièxie, tài hǎochī le, kěshì wǒ chībǎo le",
+      "a": "audio/786686e123f34b.mp3",
+      "l": "audio/9faca83646bd6c.mp3"
+     },
+     {
+      "qui": "C",
+      "fr": "Attention, il y a encore le fromage et le dessert !",
+      "zh": "注意，还有奶酪和甜点呢！",
+      "py": "zhùyì, hái yǒu nǎilào hé tiándiǎn ne",
+      "a": "audio/d5b2fc9e0bfe71.mp3",
+      "l": "audio/860e73c117028d.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Encore ? En France, les repas sont longs !",
+      "zh": "还有？在法国，一顿饭吃得真久！",
+      "py": "hái yǒu? zài Fǎguó, yí dùn fàn chī de zhēn jiǔ",
+      "a": "audio/97519019341544.mp3",
+      "l": "audio/39d5cb329b5c32.mp3"
+     },
+     {
+      "qui": "L",
+      "fr": "Merci pour cette excellente soirée !",
+      "zh": "谢谢，今晚过得真愉快！",
+      "py": "xièxie, jīnwǎn guò de zhēn yúkuài",
+      "a": "audio/2e3f709283d44e.mp3",
+      "l": "audio/be9ee66c159d41.mp3"
+     },
+     {
+      "qui": "P",
+      "fr": "Avec plaisir, Lin. Reviens quand tu veux !",
+      "zh": "不客气，琳。随时欢迎你再来！",
+      "py": "bú kèqi, Lín. suíshí huānyíng nǐ zài lái",
+      "a": "audio/3bbed01ba8b6e8.mp3",
+      "l": "audio/f35eba134ab1f0.mp3"
+     }
+    ]
+   }
+  ],
+  "exercices": [
+   {
+    "titre": {
+     "fr": "Tu ou vous ?",
+     "zh": "tu 还是 vous？"
+    },
+    "consigne": {
+     "fr": "Regarde à qui tu parles (en chinois) et choisis la bonne forme.",
+     "zh": "看中文，注意你在和谁说话，选择正确的形式。"
+    },
+    "items": [
+     {
+      "fr": "▢ veux un café ?",
+      "rep": "Tu",
+      "opts": [
+       "Tu",
+       "Vous",
+       "Te",
+       "Toi"
+      ],
+      "zh": "（对朋友说）你想喝咖啡吗？",
+      "dire": "Tu veux un café ?",
+      "a": "audio/38ffdc8dd7bc71.mp3",
+      "l": "audio/95ede52575b983.mp3"
+     },
+     {
+      "fr": "▢, madame. Où est la gare ?",
+      "rep": "Excusez-moi",
+      "opts": [
+       "Excusez-moi",
+       "Excuse-moi",
+       "Salut",
+       "De rien"
+      ],
+      "zh": "（对陌生的女士说）打扰一下，女士。火车站在哪里？",
+      "dire": "Excusez-moi, madame. Où est la gare ?",
+      "a": "audio/e0d915f9bc3028.mp3",
+      "l": "audio/7a741b364e952a.mp3"
+     },
+     {
+      "fr": "Bonjour, docteur. Comment ▢ ?",
+      "rep": "allez-vous",
+      "opts": [
+       "allez-vous",
+       "vas-tu",
+       "tu vas",
+       "allons-nous"
+      ],
+      "zh": "（对医生说）您好，医生。您好吗？",
+      "dire": "Bonjour, docteur. Comment allez-vous ?",
+      "a": "audio/955c246c3dd2cf.mp3",
+      "l": "audio/99d70cd74b0327.mp3"
+     },
+     {
+      "fr": "Maman, tu peux m'aider, ▢ ?",
+      "rep": "s'il te plaît",
+      "opts": [
+       "s'il te plaît",
+       "s'il vous plaît",
+       "merci",
+       "pardon"
+      ],
+      "zh": "（对妈妈说）妈妈，你可以帮我吗？",
+      "note": {
+       "zh": "对家人用 tu → s'il te plaît。",
+       "fr": "En famille, on dit tu → s'il te plaît."
+      },
+      "dire": "Maman, tu peux m'aider, s'il te plaît ?",
+      "a": "audio/5e503bd641e34e.mp3",
+      "l": "audio/9691313adb7fbc.mp3"
+     },
+     {
+      "fr": "Madame, c'est ▢ sac ?",
+      "rep": "votre",
+      "opts": [
+       "votre",
+       "ton",
+       "ta",
+       "vos"
+      ],
+      "zh": "（对陌生的女士说）女士，这是您的包吗？",
+      "note": {
+       "zh": "对 vous 说“您的”：votre（单数）、vos（复数）。",
+       "fr": "Avec vous : votre (singulier), vos (pluriel)."
+      },
+      "dire": "Madame, c'est votre sac ?",
+      "a": "audio/ffb46adb346757.mp3",
+      "l": "audio/29139b15a21a30.mp3"
+     },
+     {
+      "fr": "Monsieur Martin, je ▢ présente mon amie Lin.",
+      "rep": "vous",
+      "opts": [
+       "vous",
+       "te",
+       "tu",
+       "toi"
+      ],
+      "zh": "（对朋友的爸爸说）马丁先生，我给您介绍我的朋友琳。",
+      "dire": "Monsieur Martin, je vous présente mon amie Lin.",
+      "a": "audio/0181e0771cea6e.mp3",
+      "l": "audio/cb99f023e1a42d.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Le verbe pouvoir",
+     "zh": "动词 pouvoir"
+    },
+    "consigne": {
+     "fr": "Choisis la bonne forme de pouvoir.",
+     "zh": "选择 pouvoir 的正确形式。"
+    },
+    "items": [
+     {
+      "fr": "Je ▢ entrer ?",
+      "rep": "peux",
+      "opts": [
+       "peux",
+       "peut",
+       "pouvons",
+       "peuvent"
+      ],
+      "zh": "我可以进来吗？",
+      "dire": "Je peux entrer ?",
+      "a": "audio/5d20fc2816f4dd.mp3",
+      "l": "audio/c584f286d948d1.mp3"
+     },
+     {
+      "fr": "Tu ▢ me passer le sel ?",
+      "rep": "peux",
+      "opts": [
+       "peux",
+       "peut",
+       "pouvez",
+       "peuvent"
+      ],
+      "zh": "你可以把盐递给我吗？",
+      "dire": "Tu peux me passer le sel ?",
+      "a": "audio/23cc24261b74e4.mp3",
+      "l": "audio/41a6c1802af801.mp3"
+     },
+     {
+      "fr": "Lin ▢ venir avec nous.",
+      "rep": "peut",
+      "opts": [
+       "peut",
+       "peux",
+       "peuvent",
+       "pouvons"
+      ],
+      "zh": "琳可以和我们一起来。",
+      "dire": "Lin peut venir avec nous.",
+      "a": "audio/b2e477248b3bba.mp3",
+      "l": "audio/e3f5e1094bee73.mp3"
+     },
+     {
+      "fr": "Nous ▢ nous asseoir ici ?",
+      "rep": "pouvons",
+      "opts": [
+       "pouvons",
+       "pouvez",
+       "peuvons",
+       "peuvent"
+      ],
+      "zh": "我们可以坐这里吗？",
+      "note": {
+       "zh": "nous pouvons（ou），不说 peuvons。",
+       "fr": "nous pouvons — « peuvons » n'existe pas."
+      },
+      "dire": "Nous pouvons nous asseoir ici ?",
+      "a": "audio/f6de7d0787cf1c.mp3",
+      "l": "audio/eecbe635c02bbe.mp3"
+     },
+     {
+      "fr": "Vous ▢ répéter, s'il vous plaît ?",
+      "rep": "pouvez",
+      "opts": [
+       "pouvez",
+       "peuvez",
+       "pouvons",
+       "peut"
+      ],
+      "zh": "您可以再说一遍吗？",
+      "note": {
+       "zh": "vous pouvez（ou），不说 peuvez。",
+       "fr": "vous pouvez — « peuvez » n'existe pas."
+      },
+      "dire": "Vous pouvez répéter, s'il vous plaît ?",
+      "a": "audio/733c4055922670.mp3",
+      "l": "audio/a3e14ce9d6a350.mp3"
+     },
+     {
+      "fr": "Ils ▢ arriver à huit heures.",
+      "rep": "peuvent",
+      "opts": [
+       "peuvent",
+       "pouvent",
+       "peut",
+       "pouvez"
+      ],
+      "zh": "他们可以八点到。",
+      "note": {
+       "zh": "ils peuvent 读 [pœv]，能听到 v。",
+       "fr": "ils peuvent [pœv] : on entend le v."
+      },
+      "dire": "Ils peuvent arriver à huit heures.",
+      "a": "audio/51130707fa4460.mp3",
+      "l": "audio/d31ee6bd718223.mp3"
+     },
+     {
+      "fr": "▢-vous fermer la porte, s'il vous plaît ?",
+      "rep": "Pourriez",
+      "opts": [
+       "Pourriez",
+       "Pourrais",
+       "Pouvoir",
+       "Peux"
+      ],
+      "zh": "您能把门关上吗？（很客气）",
+      "note": {
+       "zh": "vous pourriez = 更客气的 vous pouvez。",
+       "fr": "Vous pourriez = vous pouvez, en plus poli."
+      },
+      "dire": "Pourriez-vous fermer la porte, s'il vous plaît ?",
+      "a": "audio/b5d85ff72b10e2.mp3",
+      "l": "audio/3229834ab9d37a.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "La bonne formule",
+     "zh": "选择合适的说法"
+    },
+    "consigne": {
+     "fr": "Lis la situation en chinois et choisis la bonne formule.",
+     "zh": "看中文的情景，选择合适的说法。"
+    },
+    "items": [
+     {
+      "fr": "— Merci beaucoup ! — ▢",
+      "rep": "Je vous en prie.",
+      "opts": [
+       "Je vous en prie.",
+       "Pardon.",
+       "Bon appétit.",
+       "Au revoir."
+      ],
+      "zh": "——非常感谢！——不客气。",
+      "dire": "— Merci beaucoup ! — Je vous en prie.",
+      "a": "audio/2f706f0a524f3b.mp3",
+      "l": "audio/fb6a3e2ffd3e41.mp3"
+     },
+     {
+      "fr": "▢, madame !",
+      "rep": "Bonsoir",
+      "opts": [
+       "Bonsoir",
+       "Bonjour",
+       "Bonne nuit",
+       "Salut"
+      ],
+      "zh": "（晚上九点，走进一家药店）晚上好，女士！",
+      "note": {
+       "zh": "Bonne nuit 只在睡觉前说；Salut 只对朋友说。",
+       "fr": "Bonne nuit : avant de dormir. Salut : entre amis."
+      },
+      "dire": "Bonsoir, madame !",
+      "a": "audio/e365cffb7c19ea.mp3",
+      "l": "audio/5ab02a242b8abe.mp3"
+     },
+     {
+      "fr": "— Je suis désolée ! — Ce n'est pas ▢.",
+      "rep": "grave",
+      "opts": [
+       "grave",
+       "mauvais",
+       "bon",
+       "triste"
+      ],
+      "zh": "——对不起！——没关系。",
+      "dire": "— Je suis désolée ! — Ce n'est pas grave.",
+      "a": "audio/d61c2d6c7262d3.mp3",
+      "l": "audio/e1059baa2cfbf0.mp3"
+     },
+     {
+      "fr": "Tout le monde est servi. Bon ▢ !",
+      "rep": "appétit",
+      "opts": [
+       "appétit",
+       "voyage",
+       "courage",
+       "anniversaire"
+      ],
+      "zh": "大家都有菜了。祝大家胃口好！",
+      "dire": "Tout le monde est servi. Bon appétit !",
+      "a": "audio/4cdf582e5b9165.mp3",
+      "l": "audio/a40d184fbbc699.mp3"
+     },
+     {
+      "fr": "On trinque : à votre ▢ !",
+      "rep": "santé",
+      "opts": [
+       "santé",
+       "table",
+       "plaisir",
+       "verre"
+      ],
+      "zh": "碰杯：祝您健康！",
+      "dire": "On trinque : à votre santé !",
+      "a": "audio/6cd8a5459d9b66.mp3",
+      "l": "audio/18cce1fc1908a6.mp3"
+     },
+     {
+      "fr": "Au revoir, bonne ▢ !",
+      "rep": "soirée",
+      "opts": [
+       "soirée",
+       "matinée",
+       "appétit",
+       "santé"
+      ],
+      "zh": "（晚上六点离开商店）再见，祝您晚上愉快！",
+      "dire": "Au revoir, bonne soirée !",
+      "a": "audio/9bd4430ba94de5.mp3",
+      "l": "audio/18d135d9c7d10e.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Les bonnes manières",
+     "zh": "礼仪规矩"
+    },
+    "consigne": {
+     "fr": "Complète la règle française.",
+     "zh": "把法国的礼仪规矩补充完整。"
+    },
+    "items": [
+     {
+      "fr": "Dans un magasin, on ▢ bonjour.",
+      "rep": "dit",
+      "opts": [
+       "dit",
+       "ne dit pas",
+       "dis",
+       "dire"
+      ],
+      "zh": "在商店里，要说“您好”。",
+      "note": {
+       "zh": "on 的变位和 il 一样：on dit。",
+       "fr": "On se conjugue comme il : on dit."
+      },
+      "dire": "Dans un magasin, on dit bonjour.",
+      "a": "audio/55df8d7c20e40f.mp3",
+      "l": "audio/e341dc50e997c6.mp3"
+     },
+     {
+      "fr": "À table, on garde les mains ▢ la table.",
+      "rep": "sur",
+      "opts": [
+       "sur",
+       "sous",
+       "dans",
+       "derrière"
+      ],
+      "zh": "吃饭时，手放在桌子上。",
+      "note": {
+       "zh": "不要把手放在桌子下面（腿上）。",
+       "fr": "Pas les mains sous la table."
+      },
+      "dire": "À table, on garde les mains sur la table.",
+      "a": "audio/255fa64eb6e501.mp3",
+      "l": "audio/6796f0b910abc2.mp3"
+     },
+     {
+      "fr": "On pose le pain ▢ l'assiette.",
+      "rep": "à côté de",
+      "opts": [
+       "à côté de",
+       "dans",
+       "sous",
+       "derrière"
+      ],
+      "zh": "面包放在盘子旁边。",
+      "dire": "On pose le pain à côté de l'assiette.",
+      "a": "audio/74ff0c92326995.mp3",
+      "l": "audio/095817210169f9.mp3"
+     },
+     {
+      "fr": "On ne parle pas la bouche ▢.",
+      "rep": "pleine",
+      "opts": [
+       "pleine",
+       "vide",
+       "ouverte",
+       "fermée"
+      ],
+      "zh": "嘴里有东西的时候不说话。",
+      "dire": "On ne parle pas la bouche pleine.",
+      "a": "audio/f7a84b5958b1b9.mp3",
+      "l": "audio/04e3e564843a4d.mp3"
+     },
+     {
+      "fr": "Chez des amis, il ne faut pas arriver en ▢.",
+      "rep": "avance",
+      "opts": [
+       "avance",
+       "retard",
+       "voiture",
+       "bus"
+      ],
+      "zh": "去朋友家，不要早到。",
+      "note": {
+       "zh": "en avance = 早到。在法国，晚到 10–15 分钟更礼貌。",
+       "fr": "en avance = trop tôt. 10 à 15 minutes de retard, c'est poli."
+      },
+      "dire": "Chez des amis, il ne faut pas arriver en avance.",
+      "a": "audio/eddfa4439cfb6d.mp3",
+      "l": "audio/a8ba24e18c35ae.mp3"
+     },
+     {
+      "fr": "Quand on trinque, on regarde les autres dans les ▢.",
+      "rep": "yeux",
+      "opts": [
+       "yeux",
+       "mains",
+       "verres",
+       "cheveux"
+      ],
+      "zh": "碰杯的时候，看着别人的眼睛。",
+      "dire": "Quand on trinque, on regarde les autres dans les yeux.",
+      "a": "audio/7923aac230fe87.mp3",
+      "l": "audio/321e35273eb4ba.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Qu'est-ce que tu dis ?",
+     "zh": "你会怎么说？"
+    },
+    "consigne": {
+     "fr": "Lis la situation et dis la phrase en français.",
+     "zh": "看情景，用法语说出来。"
+    },
+    "voix": "H",
+    "items": [
+     {
+      "fr": "Tu entres dans une boulangerie.",
+      "zh": "你走进一家面包店。",
+      "rep": {
+       "fr": "Bonjour, madame !",
+       "zh": "您好，女士！",
+       "a": "audio/8e25086c43beac.mp3",
+       "l": "audio/2350053a67e39c.mp3"
+      },
+      "a": "audio/0c167933d8ccd7.mp3",
+      "l": "audio/edbb019c39ca33.mp3"
+     },
+     {
+      "fr": "Dans le métro, tu marches sur le pied d'un monsieur.",
+      "zh": "在地铁里，你踩到了一位先生的脚。",
+      "rep": {
+       "fr": "Oh, pardon, monsieur ! Je suis désolée.",
+       "zh": "啊，不好意思，先生！对不起。",
+       "a": "audio/dabcb510f47dd4.mp3",
+       "l": "audio/cb7f78eaadad19.mp3"
+      },
+      "a": "audio/e8ddfc979bdddf.mp3",
+      "l": "audio/cf0431a34539c2.mp3"
+     },
+     {
+      "fr": "Tu arrives chez des amis avec des fleurs.",
+      "zh": "你带着花到朋友家。",
+      "rep": {
+       "fr": "Bonsoir ! Merci pour l'invitation. C'est pour vous.",
+       "zh": "晚上好！谢谢您的邀请。这是送给您的。",
+       "a": "audio/c7715978ea4de4.mp3",
+       "l": "audio/d84a76bb4a7f49.mp3"
+      },
+      "a": "audio/64189b8a4f33f7.mp3",
+      "l": "audio/16ee19c0275c12.mp3"
+     },
+     {
+      "fr": "Tu veux le pain, mais il est loin de toi.",
+      "zh": "你想要面包，可是面包离你很远。",
+      "rep": {
+       "fr": "Vous pouvez me passer le pain, s'il vous plaît ?",
+       "zh": "您可以把面包递给我吗？",
+       "a": "audio/b209d6ca85ed71.mp3",
+       "l": "audio/2b76dedbc774d8.mp3"
+      },
+      "a": "audio/451872419e785e.mp3",
+      "l": "audio/dd64ede0ff11e6.mp3"
+     },
+     {
+      "fr": "On te propose encore du gâteau, mais tu n'as plus faim.",
+      "zh": "主人请你再吃点蛋糕，可是你吃饱了。",
+      "rep": {
+       "fr": "Non merci, c'était délicieux, mais je n'ai plus faim.",
+       "zh": "不用了，谢谢，很好吃，可是我吃饱了。",
+       "a": "audio/de6733b2ff9032.mp3",
+       "l": "audio/b3a7c25f1a361a.mp3"
+      },
+      "a": "audio/ad20ad5f491577.mp3",
+      "l": "audio/ec85a1b77bfb3b.mp3"
+     },
+     {
+      "fr": "Le père de ton amie dit : Tu peux me tutoyer !",
+      "zh": "你朋友的爸爸说：你可以用 tu 称呼我！",
+      "rep": {
+       "fr": "D'accord, avec plaisir !",
+       "zh": "好的，很乐意！",
+       "a": "audio/487bda2196174d.mp3",
+       "l": "audio/794f91477d42f5.mp3"
+      },
+      "a": "audio/7b2c415ba91a2f.mp3",
+      "l": "audio/a30914146ea6b5.mp3"
+     },
+     {
+      "fr": "Tu pars après le dîner.",
+      "zh": "晚饭后你要走了。",
+      "rep": {
+       "fr": "Merci pour cette excellente soirée ! Bonne soirée !",
+       "zh": "谢谢，今晚过得真愉快！祝你们晚上愉快！",
+       "a": "audio/765564478b33dc.mp3",
+       "l": "audio/e3fdb7d181c23d.mp3"
+      },
+      "a": "audio/00c88105cbd121.mp3",
+      "l": "audio/cc03d0deddc14f.mp3"
+     }
+    ]
+   },
+   {
+    "titre": {
+     "fr": "Du tu au vous",
+     "zh": "把 tu 改成 vous"
+    },
+    "consigne": {
+     "fr": "Tu parles à une dame âgée : dis la phrase avec vous.",
+     "zh": "你在和一位年长的女士说话：把句子改成 vous 的说法。"
+    },
+    "voix": "F2",
+    "items": [
+     {
+      "fr": "Salut !",
+      "zh": "你好！",
+      "rep": {
+       "fr": "Bonjour, madame !",
+       "zh": "您好，女士！",
+       "a": "audio/8e25086c43beac.mp3",
+       "l": "audio/2350053a67e39c.mp3"
+      },
+      "a": "audio/e9a8f6b5e650f0.mp3",
+      "l": "audio/8b41c58f7086d9.mp3"
+     },
+     {
+      "fr": "Tu peux m'aider ?",
+      "zh": "你可以帮我吗？",
+      "rep": {
+       "fr": "Vous pouvez m'aider ?",
+       "zh": "您可以帮我吗？",
+       "a": "audio/5134fab68351bd.mp3",
+       "l": "audio/59ad6754df7b7b.mp3"
+      },
+      "a": "audio/23ee97809657ae.mp3",
+      "l": "audio/0a9e101095220a.mp3"
+     },
+     {
+      "fr": "Excuse-moi.",
+      "zh": "对不起。",
+      "rep": {
+       "fr": "Excusez-moi.",
+       "zh": "对不起。（对“您”）",
+       "a": "audio/e48815ab66ab9c.mp3",
+       "l": "audio/b13494e032a3eb.mp3"
+      },
+      "a": "audio/accf6aac2b7fc2.mp3",
+      "l": "audio/fc1b3c73857efd.mp3"
+     },
+     {
+      "fr": "Comment tu t'appelles ?",
+      "zh": "你叫什么名字？",
+      "rep": {
+       "fr": "Comment vous vous appelez ?",
+       "zh": "您叫什么名字？",
+       "a": "audio/3b21cb3246f974.mp3",
+       "l": "audio/544288e455e4cc.mp3"
+      },
+      "a": "audio/76e1f14e04761d.mp3",
+      "l": "audio/e816da9071813a.mp3"
+     },
+     {
+      "fr": "Tu veux du café ?",
+      "zh": "你想喝咖啡吗？",
+      "rep": {
+       "fr": "Vous voulez du café ?",
+       "zh": "您想喝咖啡吗？",
+       "a": "audio/ee411a0ae2574e.mp3",
+       "l": "audio/7f6da4cb865357.mp3"
+      },
+      "a": "audio/013955391172e2.mp3",
+      "l": "audio/f85090046cdf63.mp3"
+     },
+     {
+      "fr": "C'est ton sac ?",
+      "zh": "这是你的包吗？",
+      "rep": {
+       "fr": "C'est votre sac ?",
+       "zh": "这是您的包吗？",
+       "a": "audio/691da218136923.mp3",
+       "l": "audio/6c1b9dde60cf81.mp3"
+      },
+      "a": "audio/00da96211eaa77.mp3",
+      "l": "audio/601062e752f3c6.mp3"
+     }
+    ]
+   }
+  ],
+  "prononciation": [
+   {
+    "son": "vous + voyelle",
+    "conseil": {
+     "fr": "Devant une voyelle, le s de vous se prononce [z] et se lie au mot suivant : vous avez [vuzave], je vous en prie [ʒəvuzɑ̃pʁi].",
+     "zh": "vous 后面是元音时，s 要读成 [z]，和后面连读：vous avez [vuzave]、je vous en prie [ʒəvuzɑ̃pʁi]。"
+    },
+    "mots": [
+     {
+      "fr": "vous avez",
+      "a": "audio/f34fef305d4955.mp3",
+      "l": "audio/5be75329196908.mp3"
+     },
+     {
+      "fr": "vous êtes",
+      "a": "audio/212e129ec6610d.mp3",
+      "l": "audio/447fa4275c3ed1.mp3"
+     },
+     {
+      "fr": "je vous en prie",
+      "a": "audio/d41089cc84ca01.mp3",
+      "l": "audio/0f0c33b8f75181.mp3"
+     },
+     {
+      "fr": "vous allez",
+      "a": "audio/cc92b591a663b5.mp3",
+      "l": "audio/9849f4529fa7fb.mp3"
+     }
+    ]
+   },
+   {
+    "son": "bon / bonne",
+    "conseil": {
+     "fr": "bon [bɔ̃] : son nasal. bonne [bɔn] : on entend le n. Bon appétit : avec la liaison, on entend le n [bɔnapeti] ; le t final ne se prononce pas.",
+     "zh": "bon [bɔ̃]：鼻化元音；bonne [bɔn]：能听到 n。bon appétit 连读，n 要发出来 [bɔnapeti]，appétit 最后的 t 不发音。"
+    },
+    "mots": [
+     {
+      "fr": "bon voyage",
+      "a": "audio/5e6a0140628384.mp3",
+      "l": "audio/978bf3432c479f.mp3"
+     },
+     {
+      "fr": "bonne journée",
+      "a": "audio/ec7292018a31d1.mp3",
+      "l": "audio/d91c0da5896ab5.mp3"
+     },
+     {
+      "fr": "bonne soirée",
+      "a": "audio/7be7973f0d4e9e.mp3",
+      "l": "audio/eff82cae2122ed.mp3"
+     },
+     {
+      "fr": "bon appétit",
+      "a": "audio/cc9e360256f6b8.mp3",
+      "l": "audio/f2f0abe00fb25d.mp3"
+     }
+    ]
+   },
+   {
+    "son": "s'il vous plaît",
+    "conseil": {
+     "fr": "Le t de plaît ne se prononce pas : [plɛ]. À l'oral rapide, on entend souvent [sivuplɛ].",
+     "zh": "plaît 的 t 不发音，读 [plɛ]。说得快的时候，常常听到 [si vu plɛ]。"
+    },
+    "mots": [
+     {
+      "fr": "s'il vous plaît",
+      "a": "audio/5b01090eb9da6b.mp3",
+      "l": "audio/9b2263c9752716.mp3"
+     },
+     {
+      "fr": "s'il te plaît",
+      "a": "audio/12510ba1cc0381.mp3",
+      "l": "audio/cdb71719817621.mp3"
+     },
+     {
+      "fr": "je vous remercie",
+      "a": "audio/1e6398cbe4620e.mp3",
+      "l": "audio/7a826af1f11775.mp3"
+     }
+    ]
+   },
+   {
+    "son": "peux / peuvent",
+    "conseil": {
+     "fr": "je peux, il peut [pø] : lèvres rondes, on n'entend ni x ni t. ils peuvent [pœv] : on entend le v. nous pouvons, vous pouvez : [u].",
+     "zh": "je peux、il peut 都读 [pø]：嘴唇圆，x 和 t 都不发音。ils peuvent 读 [pœv]：能听到 v。nous pouvons、vous pouvez 里是 ou [u]。"
+    },
+    "mots": [
+     {
+      "fr": "je peux",
+      "a": "audio/cd0ef2cffeadd8.mp3",
+      "l": "audio/bb2f65fb89a3c6.mp3"
+     },
+     {
+      "fr": "il peut",
+      "a": "audio/b6556e1dd88415.mp3",
+      "l": "audio/16742a069260bb.mp3"
+     },
+     {
+      "fr": "ils peuvent",
+      "a": "audio/350a5adea3d3e5.mp3",
+      "l": "audio/e8258d0dda1c08.mp3"
+     },
+     {
+      "fr": "vous pouvez",
+      "a": "audio/6781b4d79754d6.mp3",
+      "l": "audio/713163ffe453f5.mp3"
+     }
+    ]
+   },
+   {
+    "son": "é / è",
+    "conseil": {
+     "fr": "é [e] : bouche peu ouverte, comme un sourire (désolée, santé). è / ai / er + consonne [ɛ] : bouche plus ouverte (merci, excellent).",
+     "zh": "é [e]：嘴张得小，嘴角向两边，像微笑（désolée、santé）。è、ai、er + 辅音 [ɛ]：嘴张得大一点（merci、excellent）。"
+    },
+    "mots": [
+     {
+      "fr": "désolée",
+      "a": "audio/e6674e21836b89.mp3",
+      "l": "audio/61ad936d24f270.mp3"
+     },
+     {
+      "fr": "santé",
+      "a": "audio/abba3c16cd4fd5.mp3",
+      "l": "audio/bb7016383afdf2.mp3"
+     },
+     {
+      "fr": "merci",
+      "a": "audio/39dd7329992f85.mp3",
+      "l": "audio/edac65e0cd1278.mp3"
+     },
+     {
+      "fr": "excellent",
+      "a": "audio/8636215e8943b7.mp3",
+      "l": "audio/fd6a475299dc08.mp3"
+     }
+    ]
+   }
+  ],
+  "devoirs": [
+   {
+    "fr": "Chaque jour, 10 minutes : écoute les trois dialogues et répète les phrases de Lin.",
+    "zh": "每天 10 分钟：听三段对话，跟读琳的台词。"
+   },
+   {
+    "fr": "Récite à voix haute la conjugaison de pouvoir.",
+    "zh": "大声背出 pouvoir 的变位。"
+   },
+   {
+    "fr": "Dans l'application, fais les exercices « Compléter », « Écouter » et « Ordre ».",
+    "zh": "在应用里做“填空”“听力”和“排序”练习。"
+   },
+   {
+    "fr": "Entraîne-toi : à chaque fois que tu entres dans un magasin, dis dans ta tête « Bonjour, madame / monsieur » et en sortant « Merci, au revoir, bonne journée ! ».",
+    "zh": "练习：每次走进商店，在心里说 « Bonjour, madame / monsieur »，离开时说 « Merci, au revoir, bonne journée ! »。"
+   },
+   {
+    "fr": "Envoie-moi un vocal WeChat : compare la politesse en Chine et en France — ce qui est pareil, ce qui est différent (5 phrases avec En France, on… / En Chine, on…).",
+    "zh": "用微信给老师发一条语音：比较中国和法国的礼貌习惯——哪些一样，哪些不一样（用 En France, on… / En Chine, on… 说 5 个句子）。"
+   }
+  ]
  }
 ];
